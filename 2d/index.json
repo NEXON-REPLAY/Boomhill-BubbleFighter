@@ -1,0 +1,42 @@
+{
+ "about": "PC 온라인 3인칭 슈팅 게임 버블파이터의 2D 이미지: UI, 인게임 HUD와 조준선, 상점 아이템 아이콘, 맵 미리보기와 미니맵.",
+ "game": "bubblefighter",
+ "groups": [
+  {
+   "bytes": 82557073,
+   "count": 2275,
+   "frames": 5999,
+   "id": "010_ui",
+   "title": "UI"
+  },
+  {
+   "bytes": 24858533,
+   "count": 1794,
+   "frames": 2967,
+   "id": "020_ingame",
+   "title": "인게임 HUD, 조준, 아이템"
+  },
+  {
+   "bytes": 39930144,
+   "count": 2405,
+   "frames": 3665,
+   "id": "030_shop",
+   "title": "상점, 아이템 아이콘"
+  },
+  {
+   "bytes": 12779730,
+   "count": 416,
+   "frames": 417,
+   "id": "040_map",
+   "title": "맵 미리보기, 미니맵"
+  }
+ ],
+ "schema": "boomhill-open-assets/game/v1",
+ "source_kind": "PC 클라이언트 이미지(Images 폴더)와 스프라이트 세트(.smf) 프레임 정보",
+ "title": "버블파이터",
+ "title_en": "BubbleFighter",
+ "totals": {
+  "assets": 6890,
+  "frames": 13048
+ }
+}
