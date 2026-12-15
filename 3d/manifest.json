@@ -861,9 +861,9 @@
    "sha256": "7b41f40084e470227e537045c90c34e12631a5351ca0748975c63fdcbf8557e4"
   },
   {
-   "bytes": 142,
+   "bytes": 3064,
    "path": "010_character/NPC_Pig01__Default.webp",
-   "sha256": "9902ca0024fc5edb201169bec12ae0c9387e3c541ac579c6a5386d1e675e70c7"
+   "sha256": "0c506fb8db1cc7626455987586d6db72c182e406df4abcf96621cf262e5f933b"
   },
   {
    "bytes": 615896,
@@ -2256,9 +2256,9 @@
    "sha256": "1374fb59b6c73db3f099d2f77e39817cc43b6a00ee1b0bfc5ba2f48856746c31"
   },
   {
-   "bytes": 274,
+   "bytes": 2032,
    "path": "020_weapon/GiantCannon.webp",
-   "sha256": "6f04d5bbe6a30d713da5388aa1530b90118f17f9d27dbc88d4238decda978b64"
+   "sha256": "03bad276eaf37db0ed0dc9050dc79630b3448af8b42d6eb37d57fb20cecf003a"
   },
   {
    "bytes": 24876,
@@ -4026,9 +4026,9 @@
    "sha256": "25e5e20222fb523f7dfa0fb996d434cb70af7d5dba6c8fd18fdafa286b30c1f1"
   },
   {
-   "bytes": 130,
+   "bytes": 1578,
    "path": "020_weapon/Machinegun.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "c58da54bd5a75ecf442f973d979e59888017b88e3b9a4c1ab9bd1c69d41792a5"
   },
   {
    "bytes": 45344,
@@ -4036,9 +4036,9 @@
    "sha256": "25e5e20222fb523f7dfa0fb996d434cb70af7d5dba6c8fd18fdafa286b30c1f1"
   },
   {
-   "bytes": 130,
+   "bytes": 1578,
    "path": "020_weapon/Machinegun02.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "c58da54bd5a75ecf442f973d979e59888017b88e3b9a4c1ab9bd1c69d41792a5"
   },
   {
    "bytes": 62824,
@@ -4096,9 +4096,9 @@
    "sha256": "df0055bd9711e6b5f2ed8f67c1c804bfb7260aacde961f4ed20c5fd6a10cc3b1"
   },
   {
-   "bytes": 130,
+   "bytes": 1596,
    "path": "020_weapon/Pistol100.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "696764280ca99381dcc13bbba5d29644d7513642960238a5126d8591daa90f50"
   },
   {
    "bytes": 85788,
@@ -4156,9 +4156,9 @@
    "sha256": "0e0bdeacf3552525af432b2f0973a129a62fce5efa91c1e1ecdf5ef767b7fa82"
   },
   {
-   "bytes": 130,
+   "bytes": 2386,
    "path": "020_weapon/Pistol107.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "f7dd902a33c5b593f3e87c14af617f8c6139b826dd0b0720aa960672d23ddc76"
   },
   {
    "bytes": 75000,
@@ -4196,9 +4196,9 @@
    "sha256": "476212eba3f9a5b2a7dec7df0c572350d6deae8ade55b079db19f9f75cce6cfd"
   },
   {
-   "bytes": 130,
+   "bytes": 2456,
    "path": "020_weapon/Pistol111.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "6143afaceff3c6cc754da6cc422901eb959bb0f3c75e97d3220a8f570bbb77e5"
   },
   {
    "bytes": 105492,
@@ -4236,9 +4236,9 @@
    "sha256": "c6edc4e869ed33eeaf0974b787d9f44c4622b1167329b0d849c9d1827359adf6"
   },
   {
-   "bytes": 194,
+   "bytes": 1892,
    "path": "020_weapon/Pistol115.webp",
-   "sha256": "1ebbf8b733494749f8865f29ba7746f8ff9c523a2622b0ee8300fd39d99ff4eb"
+   "sha256": "22d53f70df9e9eb8cc7042e56e76ef0d7d43d764d15029517ff2dcb02a3deb36"
   },
   {
    "bytes": 115264,
@@ -4266,9 +4266,9 @@
    "sha256": "60750b60c01fa9dd423e1e1bfceb1b85ecce7ea005416de0420806f67f9fb63d"
   },
   {
-   "bytes": 130,
+   "bytes": 2288,
    "path": "020_weapon/Pistol118.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "30439e0c170697026918c8562c0bbc726408c6e03a72d88355cbdfc822096618"
   },
   {
    "bytes": 110136,
@@ -4286,9 +4286,9 @@
    "sha256": "4c42f997f3c91b9f0b17ec69ce42be2b12627a57024dd698f2562f20d29b2946"
   },
   {
-   "bytes": 130,
+   "bytes": 2006,
    "path": "020_weapon/Pistol12.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "3dbde45f1579b6a8697961c182eb7fecb40374cf7a57c44b3bfdd0b5661a970a"
   },
   {
    "bytes": 87260,
@@ -4316,9 +4316,9 @@
    "sha256": "dda7f673151c08eb662bf4d30bd44561b40fdbd504a70b7a4316f6bcef0c6e81"
   },
   {
-   "bytes": 130,
+   "bytes": 2368,
    "path": "020_weapon/Pistol122.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "a9ad5673a8b8d038b970d7d2e223f072da41f2b6376cdb280e6aee60e77b422c"
   },
   {
    "bytes": 80952,
@@ -4746,9 +4746,9 @@
    "sha256": "5a40cebf26425053d612cc6a149696cc46783bd4c920af07475906b04e775bc3"
   },
   {
-   "bytes": 130,
+   "bytes": 2214,
    "path": "020_weapon/Pistol310.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "be8b713ef0288d20492fbaf0f0a0ba0a61067457527f270888e32f1ec8193427"
   },
   {
    "bytes": 43188,
@@ -4956,9 +4956,9 @@
    "sha256": "8010418d8d4a016f8ffb4ce759f62057fa8bffe34f68e8592893add402d148f8"
   },
   {
-   "bytes": 130,
+   "bytes": 2796,
    "path": "020_weapon/Pistol63.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "54f728ee27e652ae40226e59068b1234b118c9b3d4d5178fe903af0fe61e282d"
   },
   {
    "bytes": 31876,
@@ -4986,9 +4986,9 @@
    "sha256": "631c01b81af93e848f6823d24aed556943091988d78c3c4793e080a7b7237d49"
   },
   {
-   "bytes": 130,
+   "bytes": 2196,
    "path": "020_weapon/Pistol66.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "bb6354e572458748709db9b6350a62732adff2972e9b985148b8ab440500399a"
   },
   {
    "bytes": 46548,
@@ -5156,9 +5156,9 @@
    "sha256": "d90a42f4843612e342e98b9aa08a9c2c65002954d55c6858cd4e24406c467ee6"
   },
   {
-   "bytes": 130,
+   "bytes": 2408,
    "path": "020_weapon/Pistol84.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "20768ae420cc7117938abe925c37dde6b96688eaeacbd5c4101800cfdb9053d4"
   },
   {
    "bytes": 39536,
@@ -5166,9 +5166,9 @@
    "sha256": "549b00dd94045823836db2f8e16a8b1757d049c845b34aad0ee6945aa89b7702"
   },
   {
-   "bytes": 256,
+   "bytes": 2158,
    "path": "020_weapon/Pistol85.webp",
-   "sha256": "78db92b5278eb4a93ad1ed5804c4899b8b3025b5b6da97b30712f2f8a68246e6"
+   "sha256": "d462e9ce14269a34c04d9e6890a8e54a7d8d4667e124447e1e8bb82295e3697e"
   },
   {
    "bytes": 57484,
@@ -5226,9 +5226,9 @@
    "sha256": "e1b535e7508aaf8e82080812ae0c8a31ef03269b2d76e049556ceea5d64a0dad"
   },
   {
-   "bytes": 130,
+   "bytes": 2484,
    "path": "020_weapon/Pistol91.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "b5280aa0b3eadb85c5b23b1644a902b05c1e5d525b5fbad649426e7d249258e3"
   },
   {
    "bytes": 58308,
@@ -5306,9 +5306,9 @@
    "sha256": "ccb2dbebc39ed9d972e4553b01c0a815180511a07a63d99c36cec22822746277"
   },
   {
-   "bytes": 476,
+   "bytes": 1812,
    "path": "020_weapon/Pistol99.webp",
-   "sha256": "2a406f24bad661c5b490b8ca19703d9ba93fd90cdefa7e9e933e2d6578853a18"
+   "sha256": "6997f202cc782e2f986903444a4dbefbce38c2bb382423b8c682082354ede376"
   },
   {
    "bytes": 29624,
@@ -5346,9 +5346,9 @@
    "sha256": "1a4964e101011bdff8c3086abe2755ddf7c59550833bf22f6cc78586ae4657f4"
   },
   {
-   "bytes": 130,
+   "bytes": 2278,
    "path": "020_weapon/Rifle100.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "683dc36e18cf9313359926e6a609d831f735c259ec1c82fcd2aab3f40343d8ac"
   },
   {
    "bytes": 45740,
@@ -5486,9 +5486,9 @@
    "sha256": "b3485049934fdac3a1a008aafd692652847c67983d60c03fbf72ac6e6c22fd50"
   },
   {
-   "bytes": 252,
+   "bytes": 2244,
    "path": "020_weapon/Rifle113.webp",
-   "sha256": "551d91e964cef621261a537882f4fef93882e55b7ba89e41966be8eb1af2a1c0"
+   "sha256": "2efb9f1d8d5594c32232665924ec32c3ba9abfa51d9592e8cf6bbe90f3394672"
   },
   {
    "bytes": 77800,
@@ -5506,9 +5506,9 @@
    "sha256": "aba393f845b073864b4455da59e0d97f07fdc460a69beec3d4316de4fdf9fe51"
   },
   {
-   "bytes": 130,
+   "bytes": 2818,
    "path": "020_weapon/Rifle116.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "976fd5929af42ffb9f3c6b89d6f4aeecaa82a4dee9cd0cdfa532f3dc4e46a560"
   },
   {
    "bytes": 29648,
@@ -5526,9 +5526,9 @@
    "sha256": "91ccf1f7fde25285ac8620babf17a162e9026483fc0d340e8648c281d7e643c0"
   },
   {
-   "bytes": 258,
+   "bytes": 2092,
    "path": "020_weapon/Rifle118.webp",
-   "sha256": "496712ea1edd000f050b940344c2bb358ba93fa9a4ae23b84af8dda9f2bf75bc"
+   "sha256": "3c5c645ab660b039f0aa3b2b49c54d37b8d5bfe2c57be9595976fac2e23b19af"
   },
   {
    "bytes": 57256,
@@ -5536,9 +5536,9 @@
    "sha256": "1b52ec503a7eedd0816afeb406c52cd99a0c5beec363384f830fe16c88f1135d"
   },
   {
-   "bytes": 488,
+   "bytes": 2044,
    "path": "020_weapon/Rifle119.webp",
-   "sha256": "b33c8fce1cac0362c6c3bbd65a65dee6b3bcd15145b341adfe8054ef0424ee49"
+   "sha256": "abd502d574a00e2b6bdada16e577b38123e477fbc267fd646f629c9a316ee151"
   },
   {
    "bytes": 74716,
@@ -5556,9 +5556,9 @@
    "sha256": "edf8290d369107e1aaa0b2eef0e553c60b331c068c21302c39eb903dfaa99727"
   },
   {
-   "bytes": 480,
+   "bytes": 2442,
    "path": "020_weapon/Rifle120.webp",
-   "sha256": "e594ca7771d59b4df9ed86f14f752f3b31e414a800b46bfcb5e38e7978a52ed6"
+   "sha256": "7569c18fa5dba5ffa91b02158bbe4e2426de117b1f8c100343d09dab03482460"
   },
   {
    "bytes": 36916,
@@ -5616,9 +5616,9 @@
    "sha256": "7528cd065b66fefe7a3aece59a25e4abcaa0f90b724dea3792504190ab65fbe2"
   },
   {
-   "bytes": 274,
+   "bytes": 2168,
    "path": "020_weapon/Rifle127.webp",
-   "sha256": "e6857a5567da839d96a3d1b92ec8f98dac674ab3ae98b805fde87446e0e92e5b"
+   "sha256": "10e28a4a30b04992aea419d3831c49a2c722cad5abfe31a80aed004c3d6d4074"
   },
   {
    "bytes": 42308,
@@ -5656,9 +5656,9 @@
    "sha256": "90a095f4d8d333a24ec1679aa74eb49d86d5aeb54372418f70cbcde3f77f72b6"
   },
   {
-   "bytes": 218,
+   "bytes": 1788,
    "path": "020_weapon/Rifle131.webp",
-   "sha256": "5d147e6d471bd633ca729cae8326a1c59e334a46c483e349dfceef387fd48a15"
+   "sha256": "c1076a71d06366f2389b4c87a312171af5f15ea43563ffd8c72118eb2aa9c981"
   },
   {
    "bytes": 59052,
@@ -5686,9 +5686,9 @@
    "sha256": "afa4c9055eeb79deddd3b154e9a335330a1527156082da7673d87a2f4f2c81dc"
   },
   {
-   "bytes": 302,
+   "bytes": 1378,
    "path": "020_weapon/Rifle134.webp",
-   "sha256": "c8d131a51d339f438717f16679950407e44c663b5a059cf9ca4813527eca32b5"
+   "sha256": "5297bcbc037916c04a7c78e8edbf9174e66176418b4b3ec6c97128b3554e3f15"
   },
   {
    "bytes": 58380,
@@ -5706,9 +5706,9 @@
    "sha256": "42cc20fa508abe513f8525113b6ad11488ce38ec76d0fc059359774d2248d668"
   },
   {
-   "bytes": 280,
+   "bytes": 1852,
    "path": "020_weapon/Rifle137.webp",
-   "sha256": "88f8ff8aaae8d3e013dd4c9d80357b776240a7fa4ce8f1a62d1d57cb3c0d72ff"
+   "sha256": "6de5f0cf774ef8e74cb15935bdfdb857fbb1f3fcf364e069532a52bec164eb48"
   },
   {
    "bytes": 41996,
@@ -5806,9 +5806,9 @@
    "sha256": "458088cd6203f95a8aba8e918c4e073a55acf28bf708909bfbff345d3e1ff68a"
   },
   {
-   "bytes": 130,
+   "bytes": 1780,
    "path": "020_weapon/Rifle149.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "a93f4bd4dff919c96abc6e063ec201bf0e0efbcece97623f8835b18c234cf6bd"
   },
   {
    "bytes": 71976,
@@ -5826,9 +5826,9 @@
    "sha256": "dd081bddf273f11f0a9983d889746e1635da576c72d2d65522941c59b7a909ed"
   },
   {
-   "bytes": 304,
+   "bytes": 1148,
    "path": "020_weapon/Rifle150.webp",
-   "sha256": "148c1d82b265711ad9528b80ea0b583301b88e03b075cc0b8732d08a96fd5afc"
+   "sha256": "145811bf7e32dd29f238ec355c8bec5a3810901a4f6d167fe8fc2868b2e791fc"
   },
   {
    "bytes": 55028,
@@ -5856,9 +5856,9 @@
    "sha256": "303be55635ae6cfe7885f4b856f7bb6568d3b93349366a981acb98cb5b142c16"
   },
   {
-   "bytes": 258,
+   "bytes": 1996,
    "path": "020_weapon/Rifle153.webp",
-   "sha256": "5b0abcd8044f3e40f94baf4b8d632c83b34432ffde703f94c52578e6adae3dd6"
+   "sha256": "d63a32aba5cc3229e0f23aac64264281993776d643d75d5be823c08c736afac4"
   },
   {
    "bytes": 76992,
@@ -5866,9 +5866,9 @@
    "sha256": "f83231545db15e95851701637d08cd461526f64a3bc5a9e3269887f3010198c4"
   },
   {
-   "bytes": 270,
+   "bytes": 1862,
    "path": "020_weapon/Rifle154.webp",
-   "sha256": "12827c1eb1d519eb5bb3ac3cb4fa8c931c0f03e15abb4b7f1f991669af8e0c12"
+   "sha256": "cf7e8102afb66ab46c1b1bf2c09f495023aa43ddea684dc0c5c7d2fd9aa396cc"
   },
   {
    "bytes": 83340,
@@ -5886,9 +5886,9 @@
    "sha256": "18ee3cc8d5113593a97537a932fa420e808f10940838560768c80ad499b870ba"
   },
   {
-   "bytes": 130,
+   "bytes": 1458,
    "path": "020_weapon/Rifle156.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "cb08b9df5f48c088e2dd539fc2de6a77276c1532443c14d1b8d061eca96ed136"
   },
   {
    "bytes": 87968,
@@ -5906,9 +5906,9 @@
    "sha256": "25ce9223f8737d53c1ad936f14a51ea418f4f72244f7072f3492ad8e19c2e657"
   },
   {
-   "bytes": 630,
+   "bytes": 2152,
    "path": "020_weapon/Rifle158.webp",
-   "sha256": "dedad5193ef5114895cbc2731b1dcb79667c2ef6cb2589315631b5474a2bb15e"
+   "sha256": "24913f0dab3422df8daec9a2860bdf94cc7f6ff4e1c6dc35c6aeaf68cb2a269d"
   },
   {
    "bytes": 125936,
@@ -5936,9 +5936,9 @@
    "sha256": "12a61d3257baa219535b2fd6127b877635f85826edcd108a63564f1092155722"
   },
   {
-   "bytes": 130,
+   "bytes": 2220,
    "path": "020_weapon/Rifle160.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "89a0aaac6b7b311b20066d3944950e9842708d5ef579930e1f08cbbea64fa088"
   },
   {
    "bytes": 72364,
@@ -5966,9 +5966,9 @@
    "sha256": "0d03a1132d5fd18385ae3044b3301486a80a7f8d33b8f1803d23a46e195acb12"
   },
   {
-   "bytes": 396,
+   "bytes": 1876,
    "path": "020_weapon/Rifle164.webp",
-   "sha256": "88429cbec96e2bbee9de52cf3ad9bafff19b8af0e9f052f6c21182a55d484e49"
+   "sha256": "742f552653393fde08a08ca6682c509d89a02c04d4fba73247b1e291a7f3c9bc"
   },
   {
    "bytes": 66056,
@@ -5976,9 +5976,9 @@
    "sha256": "7b1f0fa4b9738dc1f8d8cef51866dce179227eb2b9999123ca7eda87850dfd57"
   },
   {
-   "bytes": 462,
+   "bytes": 1846,
    "path": "020_weapon/Rifle165.webp",
-   "sha256": "6fe35037658321f1e35095a63164e7727af3fdcb55b5ab4b5a29867518fca0eb"
+   "sha256": "96c1ba74a408bcc310c783903cf177a286e56dd05d22c1069909ac6db28c032a"
   },
   {
    "bytes": 73968,
@@ -6146,9 +6146,9 @@
    "sha256": "1b425b097acb5de91a6accab406bb3a23993485a852675efd5bb86b94b46b17f"
   },
   {
-   "bytes": 356,
+   "bytes": 1962,
    "path": "020_weapon/Rifle181.webp",
-   "sha256": "5dfb57d85722a80a5fcd98e37627deb96fd0baa987024e4507e35c6a28161de8"
+   "sha256": "750f732aed56ab7eec2c7d21689defc1bda1c43816c3cfd7bfad3925319d9fc7"
   },
   {
    "bytes": 69280,
@@ -6186,9 +6186,9 @@
    "sha256": "6bf7fac395306c7a59ecbe969c30a943fdd32bfb950d5e2297c75c10f1674676"
   },
   {
-   "bytes": 130,
+   "bytes": 1754,
    "path": "020_weapon/Rifle185.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "3c0a7dd4abf8aa1b47dd3890a7f665cc06f1032f6a86bfc6645565459181b188"
   },
   {
    "bytes": 129880,
@@ -6236,9 +6236,9 @@
    "sha256": "d5c77f91c547e6027fd19f861bd4a79dc236e5416abd3d0d626d260116c37c56"
   },
   {
-   "bytes": 130,
+   "bytes": 1762,
    "path": "020_weapon/Rifle19.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "df4e0b03511646c13f775aba52e11cd32d8841fb9f088b335cc19e938b2fdac1"
   },
   {
    "bytes": 133392,
@@ -6276,9 +6276,9 @@
    "sha256": "8259b4896145cb2ce540e1217f2d191e22987f107bd2cb186d3d585582e9caf3"
   },
   {
-   "bytes": 130,
+   "bytes": 1804,
    "path": "020_weapon/Rifle193.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "36484703f35ec0e1aa12f3c92bdf6868476b49d1594e07fe8dd1ed0331ec9747"
   },
   {
    "bytes": 62524,
@@ -6286,9 +6286,9 @@
    "sha256": "a749d148b90cd54017f8bbfd6be48c02bebda3bb3f11ffa99381813d7d09e512"
   },
   {
-   "bytes": 130,
+   "bytes": 1738,
    "path": "020_weapon/Rifle194.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "978804ae008a70dd380a42e569359bd9c048a88174cb784678749261fd3eaf45"
   },
   {
    "bytes": 115600,
@@ -6416,9 +6416,9 @@
    "sha256": "97312f429af6aae4d76e85e9bd024034c09a7b0561ada262310d1e5ac6117033"
   },
   {
-   "bytes": 306,
+   "bytes": 2026,
    "path": "020_weapon/Rifle205.webp",
-   "sha256": "003722e1c0a9514da6c66be7cbc99fbc1b7686085da302dad3be0977a9a71676"
+   "sha256": "5fc7b2e5d691e94c6cf09f23692ec578e694ac66b038b9ef0072bc84ca2fe636"
   },
   {
    "bytes": 116156,
@@ -6456,9 +6456,9 @@
    "sha256": "fa87984163d8b29711263b3060226028740500dc92525ea5abbc2e5ee2d9e142"
   },
   {
-   "bytes": 130,
+   "bytes": 2114,
    "path": "020_weapon/Rifle21.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "4b619116712037f283a02af62b5788a570b40f31c2850a6f4f0ab3bb6fda57de"
   },
   {
    "bytes": 75572,
@@ -6916,9 +6916,9 @@
    "sha256": "e2711b4b03bce87518117ac650b16536af96eddfb602659361ee3852a3f2b8b3"
   },
   {
-   "bytes": 130,
+   "bytes": 2582,
    "path": "020_weapon/Rifle323.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "67662373a5d973937abb9ca86646732cad69ef00eea4c8b287d2edc210892d8f"
   },
   {
    "bytes": 74716,
@@ -7146,9 +7146,9 @@
    "sha256": "85131830522c4cd3e043328f167d554f6e5cea3f6e98a86f498780557c2d7e63"
   },
   {
-   "bytes": 130,
+   "bytes": 2172,
    "path": "020_weapon/Rifle55.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "4b2f3a7f092bb40c8a7bbe2962bf2b1a517daece5d9a0d01dea3cd94b8208572"
   },
   {
    "bytes": 35044,
@@ -7286,9 +7286,9 @@
    "sha256": "73e1067bb4efd133fb53464bf8c2975747e6211a6f5df98ff096087020395719"
   },
   {
-   "bytes": 130,
+   "bytes": 1568,
    "path": "020_weapon/Rifle73.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "177f5c3a1b7f23ce0e35ae1e56d86ed77ea4dfd68c4087e1b6c5a27fa8db83f1"
   },
   {
    "bytes": 34348,
@@ -7296,9 +7296,9 @@
    "sha256": "6bbfa1b6ade4c08885eaf70795835ffd64525b7ae1ba09de6c2354de118d8222"
   },
   {
-   "bytes": 130,
+   "bytes": 1552,
    "path": "020_weapon/Rifle74.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "ff702697284ee142fd8cb8e156ea5a9a82f71563a0330c47e5d026b7ea2a5fc0"
   },
   {
    "bytes": 34044,
@@ -7306,9 +7306,9 @@
    "sha256": "5559e423d277d82992d1293078319e24a9ed18878c132bfd88460f6e7d82b4e0"
   },
   {
-   "bytes": 130,
+   "bytes": 2260,
    "path": "020_weapon/Rifle75.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "04e00d605460a04599a7f54d1ca32f96675130ad16be2f6855099eb16459683d"
   },
   {
    "bytes": 51608,
@@ -7346,9 +7346,9 @@
    "sha256": "53bbe0e8c26a09c38fb88f50ea083619b626eda0913ec447152add341d7d1049"
   },
   {
-   "bytes": 130,
+   "bytes": 1970,
    "path": "020_weapon/Rifle79.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "cb73bf5b034b5de736a5e5acb03772ae82aa12cb0102d49afdcf064a337f54ec"
   },
   {
    "bytes": 30308,
@@ -7376,9 +7376,9 @@
    "sha256": "b7242213b471c671c8f03d39e8bf49ea02d77438b441334df45a89f9c4d9352e"
   },
   {
-   "bytes": 130,
+   "bytes": 1744,
    "path": "020_weapon/Rifle81.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "11fea6cca092d685c77beb96a9b0da901729787e35a50bf4d8fe18cc7cc05888"
   },
   {
    "bytes": 36436,
@@ -7516,9 +7516,9 @@
    "sha256": "13b19b35e38afce0a0abb2caea4fe4561e1f6acd22bd6c415e16ebe3028d3124"
   },
   {
-   "bytes": 130,
+   "bytes": 2196,
    "path": "020_weapon/Rifle96.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "66adca1b480d1b000f1d157afe036a934db8c442bce6ffeb4c05dfd23ff923d5"
   },
   {
    "bytes": 52552,
@@ -7526,9 +7526,9 @@
    "sha256": "51d50490faf86b35d4b57ed19a84f422738504463123f4dfdfe48f61dd24b299"
   },
   {
-   "bytes": 130,
+   "bytes": 2186,
    "path": "020_weapon/Rifle97.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "c6bd34dc3658ebd7f92b88fb74bd59c6af0dd983557517dd8333d892d77e5ad3"
   },
   {
    "bytes": 64548,
@@ -9596,9 +9596,9 @@
    "sha256": "f849755c327353215f2a158325999f1b85d657b9be8bdbf11bc824e14df10b90"
   },
   {
-   "bytes": 292,
+   "bytes": 1776,
    "path": "020_weapon/SniperRifle.webp",
-   "sha256": "5fbf09fe959b74a170a5edd2219c4e9be9b1d53b34238bd936a33792c3de42c1"
+   "sha256": "eb7f37fa8835be8e8d373d486e379f8413912d188b7acb8cb8e741ec295192f6"
   },
   {
    "bytes": 65332,
@@ -9606,9 +9606,9 @@
    "sha256": "ba3d144fc6079ceceb14d0f1a029eae6369c2a768d1a52a2c72f7bc175432940"
   },
   {
-   "bytes": 316,
+   "bytes": 2078,
    "path": "020_weapon/SniperRifle1.webp",
-   "sha256": "62bcb5ed0277f94c514e9fee858997a316a7684258d0a41ba73bfedd65dd8d88"
+   "sha256": "91f5438e96c9ddb90a9f879fa05b6e93956b98d4511170362dcb9f912e336c4a"
   },
   {
    "bytes": 67436,
@@ -9616,9 +9616,9 @@
    "sha256": "8a8c184c6190314dba738575437684b00aafde5393efd369be9a49cd26199720"
   },
   {
-   "bytes": 314,
+   "bytes": 1694,
    "path": "020_weapon/SniperRifle10.webp",
-   "sha256": "e2997d26bde665e30c0aaf1cd6832c1ab9f04516cbf7e1fd7f8c241564c85c0e"
+   "sha256": "d250303c87f8f5dbe5c2bdb4634104093243882fbf28204f04f8fb7151578b52"
   },
   {
    "bytes": 95824,
@@ -9626,9 +9626,9 @@
    "sha256": "f77deee2b678fbc18c1be34148ff450dd917f193eee6c8b535e6ff9ffa1f6a2b"
   },
   {
-   "bytes": 302,
+   "bytes": 2268,
    "path": "020_weapon/SniperRifle100.webp",
-   "sha256": "d437a105e64fa797a80fa688068554a191d97f220edb737cd33f57eee1e23a84"
+   "sha256": "affc5d0541c393e9086cf1f0dd1b578b2ae736f613ef1cac3c7b72d21431cfe3"
   },
   {
    "bytes": 59460,
@@ -9636,9 +9636,9 @@
    "sha256": "2af56779f661e9403259cf1c85d3a6a11821ff22c50678b207435d7864e320bf"
   },
   {
-   "bytes": 374,
+   "bytes": 1978,
    "path": "020_weapon/SniperRifle101.webp",
-   "sha256": "d48a851360b9b52111650384a5602f840f81beab48eafc912984fd16c2605f63"
+   "sha256": "0d70c8cfaedfda19138a7eca333dee72dedba5447f0bf439c2e1f5d26248d0dc"
   },
   {
    "bytes": 66676,
@@ -9646,9 +9646,9 @@
    "sha256": "5bdf4a6a406c7f9a496469ec6e8b9d7416b15f4875d0543776c7692811e462f0"
   },
   {
-   "bytes": 130,
+   "bytes": 2184,
    "path": "020_weapon/SniperRifle102.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "e73742564142a81b5dc1c7adde4d27f9563d40e55e0be4d5bce900cb6a9df7af"
   },
   {
    "bytes": 131580,
@@ -9656,9 +9656,9 @@
    "sha256": "fa09441f0ea61e873310b711d2c7f41011917bc0fe2a495129f25eca6302bfa3"
   },
   {
-   "bytes": 362,
+   "bytes": 1716,
    "path": "020_weapon/SniperRifle103.webp",
-   "sha256": "b4b0cfc2596ff967ce3b6ef76b21afccc07636776508a3bc362c499eeb224e70"
+   "sha256": "05d9f852dda887c1babbc729a6cbaeab96275c18f490ba2c428457eab63d36e7"
   },
   {
    "bytes": 73820,
@@ -9666,9 +9666,9 @@
    "sha256": "a039dcf664f73fe1d2df5cbfc132102602f2c0868f7b82c5c4f88344248de272"
   },
   {
-   "bytes": 320,
+   "bytes": 1416,
    "path": "020_weapon/SniperRifle104.webp",
-   "sha256": "eaac273b3b1fd325afebba4294a556c1d1b43aca72bcabb86b058acfed9edba8"
+   "sha256": "2960c87f055061656c66fb3b6039f0ffc881d2c4e5b4b111c0a2d74a296682e5"
   },
   {
    "bytes": 100548,
@@ -9676,9 +9676,9 @@
    "sha256": "b92ce2424715b2b066bbf6bc0449ed968c9279ce53806d12ac625d041f7c41fc"
   },
   {
-   "bytes": 308,
+   "bytes": 1290,
    "path": "020_weapon/SniperRifle105.webp",
-   "sha256": "2635116ce08b187a7401e4671cfc89f7a4994bc122ea5ce981ab8e7036c9b664"
+   "sha256": "bf055022d81fe35b27c8aeb80490eaa88f0c0448b5bf9ec26c4e07d603c1e2a6"
   },
   {
    "bytes": 115112,
@@ -9686,9 +9686,9 @@
    "sha256": "b7813bd0b4a794691d992486ced986a5b7bb988c0f2934dddcadced1e3acfe40"
   },
   {
-   "bytes": 286,
+   "bytes": 1620,
    "path": "020_weapon/SniperRifle106.webp",
-   "sha256": "9c32bf2e31bc146a9e0a6bca77cbdae3e3eedee465d77c34253ef9f190273e35"
+   "sha256": "6782edeed0826503acd8f73d124161f0f7f2c76d18b31bb7828c6878fd8d3007"
   },
   {
    "bytes": 73264,
@@ -9696,9 +9696,9 @@
    "sha256": "ad92cbc010ba66f5438fbe91f7ed66a03cf6ee5146f2e1d78527bc5184a27b88"
   },
   {
-   "bytes": 252,
+   "bytes": 1318,
    "path": "020_weapon/SniperRifle107.webp",
-   "sha256": "5445d54e0fb3c482a458243115a6b6197810832dc3e1aa744f5df129286e1aac"
+   "sha256": "48478b2813c8d866064bc39ef9a561932a3c392b9ba98c407d6514b0636bad3c"
   },
   {
    "bytes": 106012,
@@ -9706,9 +9706,9 @@
    "sha256": "94fa13a48429450419426a7ea34e9239502e9a260717c33741f7444a78bb4d82"
   },
   {
-   "bytes": 300,
+   "bytes": 1892,
    "path": "020_weapon/SniperRifle108.webp",
-   "sha256": "4be48a379d5f9b577c3e14da2649f41c6aa8ea02d6ca381cbf3be3acb387ec87"
+   "sha256": "6fed2b0bb7b51a6d9158cc02694540f25171042f974c495a2b79d10c499af026"
   },
   {
    "bytes": 123368,
@@ -9726,9 +9726,9 @@
    "sha256": "91c0b754b3f380ead7cc87b0ceb5ceee48ce64e2f58a7f6f1366b160dce59d10"
   },
   {
-   "bytes": 298,
+   "bytes": 1954,
    "path": "020_weapon/SniperRifle11.webp",
-   "sha256": "edbee2a210257fb1cc86c6037ceb63146436fda5e39130bb6f167579752e5ca7"
+   "sha256": "b4ae5e606abe5d84d6a438d14f245cfa074f25a57025dffe4eea16140d68b501"
   },
   {
    "bytes": 109336,
@@ -9736,9 +9736,9 @@
    "sha256": "c8b22575a0ad2bb5da12e0a9bbba0281973de2d507fe8c4a7cf6dae34e7139bf"
   },
   {
-   "bytes": 310,
+   "bytes": 1310,
    "path": "020_weapon/SniperRifle110.webp",
-   "sha256": "cc7edee9e634a5f1ced9c0d11f0a4b862c182dad6fc8314a81e1a3f03b8a6546"
+   "sha256": "ef72433301983d1f457cfcd1c0b7b9d3af364466733adcc0950d10e350dd1aca"
   },
   {
    "bytes": 83040,
@@ -9746,9 +9746,9 @@
    "sha256": "e204a9960b09d7d647d6cba7e4058782d6bbd2a0beb04a827d9ea0f4c695b40d"
   },
   {
-   "bytes": 250,
+   "bytes": 1674,
    "path": "020_weapon/SniperRifle111.webp",
-   "sha256": "a6f550923ed814f3c7b4716c8eb4e886bbfa77f0af9bec87505c9435356ebb8d"
+   "sha256": "56a3dcb16bdf95475b25c78181d66e75bee445f7839817ebdc428627a8c4c62f"
   },
   {
    "bytes": 98332,
@@ -9756,9 +9756,9 @@
    "sha256": "40e1fb46fbd8d622602da76727ba52f9a05baa989db4c293d2792033fd21128f"
   },
   {
-   "bytes": 130,
+   "bytes": 2010,
    "path": "020_weapon/SniperRifle112.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "c89e00dc67ca836ac25d42708ad257ff1ceb93ad3ea5d3ad9b82f320d3e4f1a0"
   },
   {
    "bytes": 68024,
@@ -9766,9 +9766,9 @@
    "sha256": "d078a599102583bee84b166af71269d87fc16b9ec5b56f3a3dfd1d0ad7ce174d"
   },
   {
-   "bytes": 264,
+   "bytes": 1268,
    "path": "020_weapon/SniperRifle113.webp",
-   "sha256": "40c1d88ccf6da59556b6b1072e958d46c150c0ffbebe0ea0c146dba3ca8956aa"
+   "sha256": "6753723f40b8543f917b169da7c64a4c74cc72984823582c56b6c62341f1646e"
   },
   {
    "bytes": 77696,
@@ -9776,9 +9776,9 @@
    "sha256": "7a5a725542cbb6a7d16da78c60db51c252046df964fe561161146402afae7c85"
   },
   {
-   "bytes": 292,
+   "bytes": 1610,
    "path": "020_weapon/SniperRifle114.webp",
-   "sha256": "ede3f9d9696c3b12bda65312e8a1f1daeed0537a0b593ad992fa6b7a8e9ac26b"
+   "sha256": "34c6fedb1320e2c9ae2498be2de8c75fa2b1b9ad877cdc96d50065f65fd81c76"
   },
   {
    "bytes": 97340,
@@ -9786,9 +9786,9 @@
    "sha256": "00e2d547e8d5f5df94bce2baf236e889a1be2d949c05979357a74755009a0e39"
   },
   {
-   "bytes": 284,
+   "bytes": 1824,
    "path": "020_weapon/SniperRifle115.webp",
-   "sha256": "046aa85145a9bbb9472517c07c99de68a394badc18686c5286cef0800ec227ae"
+   "sha256": "511538e292729cc1cd3c5c17dd10418a046eb2aaad65b5ca43dfe303522e59e2"
   },
   {
    "bytes": 98748,
@@ -9796,9 +9796,9 @@
    "sha256": "1db3b25c12eaed11e847548d1f42a0b1f120327bd0774e39efd0faa39d90480f"
   },
   {
-   "bytes": 304,
+   "bytes": 2098,
    "path": "020_weapon/SniperRifle116.webp",
-   "sha256": "96ecb73e93da1e4dee8cc90f111694993f7e37cc0f1ac308a24a4ca4d04a2115"
+   "sha256": "e983f7912ae62076158f7398badba6613a6db59be847eb30fc693c7ad83497c4"
   },
   {
    "bytes": 89036,
@@ -9806,9 +9806,9 @@
    "sha256": "5a6856095d1d432ec987bac18e53aaa9fdab1769c44e0391b4a7a54dfba165ed"
   },
   {
-   "bytes": 292,
+   "bytes": 1850,
    "path": "020_weapon/SniperRifle117.webp",
-   "sha256": "2dd450e654a659f9ccedbf57f58cc3c8eab3aa45c0374d5e96f3a0ae360fe1a7"
+   "sha256": "700d6d787239f61a008f99d8986434cf910f2165be09926471b834953a7dd836"
   },
   {
    "bytes": 104928,
@@ -9816,9 +9816,9 @@
    "sha256": "f68dc3e8b33c4318fb8628b8f1ce0d80f6ff303c22bbffbfaa14c3ca7e55bbae"
   },
   {
-   "bytes": 282,
+   "bytes": 1512,
    "path": "020_weapon/SniperRifle118.webp",
-   "sha256": "2436d123416221f14cf6516000ca5f8d00e46849627358cabc9c2cb9c9895460"
+   "sha256": "0ebb09743d40c45b4635d199eca77ee1e6b4a56fe549c63c88f1af5557e1bc9b"
   },
   {
    "bytes": 86784,
@@ -9826,9 +9826,9 @@
    "sha256": "2dd273acb61ed05418a08e7fe5286b5548b33b2b7cb11cc927730b6b5496ab44"
   },
   {
-   "bytes": 334,
+   "bytes": 2212,
    "path": "020_weapon/SniperRifle119.webp",
-   "sha256": "84c081a2926835907ae365559066a80bacb400932144262adbe1c20873fc12d8"
+   "sha256": "73551c7d64ffcb4b93daeead03de253af0db0bef5894c44f0dd5a1e192ab1a60"
   },
   {
    "bytes": 59908,
@@ -9836,9 +9836,9 @@
    "sha256": "96a9805c24661ddb9679f23225a42bb8bd084634aff260febf2c1f246fba1a1e"
   },
   {
-   "bytes": 298,
+   "bytes": 1802,
    "path": "020_weapon/SniperRifle12.webp",
-   "sha256": "e4265a5e50bc83f42d7bb571aded53750065ccf804efff235e204f93734003f4"
+   "sha256": "a38d5283579f0d0b1ac96395a4010360af074066773fc8bf441e06aee687ba89"
   },
   {
    "bytes": 102088,
@@ -9846,9 +9846,9 @@
    "sha256": "e8ef9677aed09085b21c873067a20e9ca0824383245dced52ca72b7992e5da33"
   },
   {
-   "bytes": 260,
+   "bytes": 2108,
    "path": "020_weapon/SniperRifle120.webp",
-   "sha256": "1602aff147f7afdb176ced4b09e5bdbbb11a2c001a747f9e21396403f370099c"
+   "sha256": "e523d8b3d81011c49448e9c620af105cabaeb9c132a7d67d6aed35f57a650be4"
   },
   {
    "bytes": 110168,
@@ -9856,9 +9856,9 @@
    "sha256": "af838170dc5668ee43f2a4c7f9c373dea3c1f08df275a6f63146f3a7b72729b0"
   },
   {
-   "bytes": 290,
+   "bytes": 1746,
    "path": "020_weapon/SniperRifle121.webp",
-   "sha256": "d02808ed40282eb523949adfa0144c88de9d6186325b6ff53916ca68bb0e1e3b"
+   "sha256": "859985de7ef347e7cc25dbc919bf2f9ff2756de259f618fe52b209d3b6b16a4a"
   },
   {
    "bytes": 89704,
@@ -9866,9 +9866,9 @@
    "sha256": "ee3c9fd7f9a1a8c3c6c148535a0cc895b5b3859dad03215838814f33319c15d3"
   },
   {
-   "bytes": 326,
+   "bytes": 1756,
    "path": "020_weapon/SniperRifle122.webp",
-   "sha256": "dffb151c28ff62dcd24c419294ec8bf917f4ba381221f052a4ba6eac94954f50"
+   "sha256": "601957200032a1654a552680b559182541a9ba6e289a2769d96ff294a83d3d80"
   },
   {
    "bytes": 105104,
@@ -9876,9 +9876,9 @@
    "sha256": "8d748e295d1975be4f27cd47034eb7b5c9c890467820734d3dac2d0d1dcb3bb1"
   },
   {
-   "bytes": 252,
+   "bytes": 1800,
    "path": "020_weapon/SniperRifle123.webp",
-   "sha256": "735437d1fd4e39ab7ba1fcce05d65099b19f4f4c71fea3661ccd918daed0fd40"
+   "sha256": "4dea277c67d28e5f524588fe6efb90a64cb40e9a4cd623446a8b7b9e38250e45"
   },
   {
    "bytes": 159068,
@@ -9886,9 +9886,9 @@
    "sha256": "a866c3d353e0a3914438d1d37b262dc07be1e3664838296defe54d905047c7cd"
   },
   {
-   "bytes": 286,
+   "bytes": 1928,
    "path": "020_weapon/SniperRifle124.webp",
-   "sha256": "17117d48f2015a4c0be89ef44acd69a80b4444bcd6447b4a21e091a0b5509807"
+   "sha256": "40a065817748db73565ea0e539e84d0a1e22f0836e9b5ad94104ef028c558e98"
   },
   {
    "bytes": 89196,
@@ -9896,9 +9896,9 @@
    "sha256": "eadb51be09d8b38191b006c6f1d3c1fdf9038ef5e0ed83f0dfb123b460daa650"
   },
   {
-   "bytes": 260,
+   "bytes": 1748,
    "path": "020_weapon/SniperRifle125.webp",
-   "sha256": "385ca31247828dc2038d0bf96f08897bdc78d8b4edbdb40f2f24025a61ceb48b"
+   "sha256": "a28580be9cd00d78b093fef4aa4eb81f129eea38c6713c24a831fbb3821b3573"
   },
   {
    "bytes": 90360,
@@ -9906,9 +9906,9 @@
    "sha256": "b5282a6e3e86f4703d01495e1be03d5eae40863613a128055fa7301446d8f4a3"
   },
   {
-   "bytes": 268,
+   "bytes": 1812,
    "path": "020_weapon/SniperRifle126.webp",
-   "sha256": "ac86233de68a7c281feed0a09084e8e1b78d37b5c772a3b62c5496d24243df63"
+   "sha256": "0c7215f0a11bc4eb5321521b47014c5264077e255161bd2eca1f1deaa2daa5c8"
   },
   {
    "bytes": 84696,
@@ -9916,9 +9916,9 @@
    "sha256": "093ae043dc8f67ada6162553c84151829a9c0474b0035dc898efff754bf646e6"
   },
   {
-   "bytes": 266,
+   "bytes": 1466,
    "path": "020_weapon/SniperRifle127.webp",
-   "sha256": "172061d3deaae057fd942df5136d84d9f9542b752d6bef2bc0cfc20362e781c5"
+   "sha256": "81c74785f81f03cc265f47845a44819f9fbcbe5d8eaaf5cba0cd3a13459bfa6b"
   },
   {
    "bytes": 173860,
@@ -9926,9 +9926,9 @@
    "sha256": "cb9893779b711e596a2dfd69b85815f90b697650ea92d7fc62972f8cd55fe575"
   },
   {
-   "bytes": 310,
+   "bytes": 1394,
    "path": "020_weapon/SniperRifle128.webp",
-   "sha256": "ed6f452ba31128ec8c11e4270a4bfdb18526c84adc5493633850700e79a4a17f"
+   "sha256": "ecb2c1bd5b83684ade9f21c6d19ecac66e6ac72a84069da4517dcea5d6536cda"
   },
   {
    "bytes": 71452,
@@ -9936,9 +9936,9 @@
    "sha256": "07fb19cdd1d9afc8be5f5fd124fdcf17e6093eb3d43fb6490325f219859bd021"
   },
   {
-   "bytes": 250,
+   "bytes": 1946,
    "path": "020_weapon/SniperRifle129.webp",
-   "sha256": "285df0371e06a076f9abf2a7f691ccd345a97c58916ebd7149a7768e5f5b67f0"
+   "sha256": "1cad66b70800251eaf956d191043d3c1bfed50f59fad7a7219260d9f741b3569"
   },
   {
    "bytes": 70636,
@@ -9946,9 +9946,9 @@
    "sha256": "cacbaa1f1e4d1643a51e5aaba3c1191806bf633f756d93f91dc7a9e2ead1cc0b"
   },
   {
-   "bytes": 272,
+   "bytes": 1726,
    "path": "020_weapon/SniperRifle13.webp",
-   "sha256": "30224b4b16f5a9eabc31ddf55fdd78451e8b0e65afa015fb4d0bed67eebcaa96"
+   "sha256": "29912f8f7bd2b716dfe41dfd3e2f50ca9946291adad4b5bd542d1031accbefef"
   },
   {
    "bytes": 151232,
@@ -9956,9 +9956,9 @@
    "sha256": "cccab558459b4c13916a3eba2d44cc6a6372cd70efd991f90c2965cd44e65320"
   },
   {
-   "bytes": 346,
+   "bytes": 2276,
    "path": "020_weapon/SniperRifle130.webp",
-   "sha256": "b56402a5ab15aeba40126acf9ba1e37c42049c2a738aece6e5f507249228b3ce"
+   "sha256": "1f4b7888156bb982063c8c780dafdc31902d9b238ec9035333c6b84251fd8730"
   },
   {
    "bytes": 77696,
@@ -9966,9 +9966,9 @@
    "sha256": "7a5a725542cbb6a7d16da78c60db51c252046df964fe561161146402afae7c85"
   },
   {
-   "bytes": 292,
+   "bytes": 1610,
    "path": "020_weapon/SniperRifle131.webp",
-   "sha256": "ede3f9d9696c3b12bda65312e8a1f1daeed0537a0b593ad992fa6b7a8e9ac26b"
+   "sha256": "34c6fedb1320e2c9ae2498be2de8c75fa2b1b9ad877cdc96d50065f65fd81c76"
   },
   {
    "bytes": 83248,
@@ -9976,9 +9976,9 @@
    "sha256": "d5523e32c233ea80e7c3de969fcd31d062d544822ad27a05b06ff3f4c9890072"
   },
   {
-   "bytes": 252,
+   "bytes": 1170,
    "path": "020_weapon/SniperRifle132.webp",
-   "sha256": "00511c6968b2bfce7f48a2543ddd6a5bd3d9b1c5725983b2b5758476c566c9ec"
+   "sha256": "e6cbffa129affacf040d0172c35306b49736f7efdbda2a3432df34570069c52b"
   },
   {
    "bytes": 97260,
@@ -9986,9 +9986,9 @@
    "sha256": "460b01dc9c92d9dbe36b1fafbf34ce73c06ffa928e7c7923d7ec4298871d49d5"
   },
   {
-   "bytes": 130,
+   "bytes": 1942,
    "path": "020_weapon/SniperRifle133.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "183b959c6cfd0239d557412ea8a2676921e4bc5d2e6a6186b2b3d119703c2d27"
   },
   {
    "bytes": 106504,
@@ -9996,9 +9996,9 @@
    "sha256": "8f39eb7caa6600f7fcad9a6203e4f4de6f5252ad0952d752b730f422838b6995"
   },
   {
-   "bytes": 418,
+   "bytes": 1878,
    "path": "020_weapon/SniperRifle134.webp",
-   "sha256": "7624b74c1972571537200c28f3d1b967ba1c7a38902587f90b5f1c0b876a1f48"
+   "sha256": "2a8367d7a814c47093212a624bcf8243bc416b3ef96c43c6770efa8f1a72e356"
   },
   {
    "bytes": 138680,
@@ -10026,9 +10026,9 @@
    "sha256": "5e2bcce42cd1da3648efb8f351d71036b0fb8b81eaca3cf46c3385b47eb1c730"
   },
   {
-   "bytes": 408,
+   "bytes": 930,
    "path": "020_weapon/SniperRifle138.webp",
-   "sha256": "d6bafd2c08f97ddf77157ec358d0cd30983721f3a324691e1183916fb687a315"
+   "sha256": "bd77933f137d5be542012aab503695852b5e9e192e9ac330a9f505624647e40f"
   },
   {
    "bytes": 123280,
@@ -10036,9 +10036,9 @@
    "sha256": "97fd2ede6d634085b40613dddee653ae0c0b0969638d1aa0e9a41b3217e8e35c"
   },
   {
-   "bytes": 130,
+   "bytes": 910,
    "path": "020_weapon/SniperRifle139.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "9e1517e1b0379428c18c77e572313861b7dcc5dbbac493154474708d014caa2a"
   },
   {
    "bytes": 64956,
@@ -10046,9 +10046,9 @@
    "sha256": "2e4dcd8549bd295233cf1e1b1f1cd3639613597ad3d3e28da2c1a4904ca44839"
   },
   {
-   "bytes": 270,
+   "bytes": 1772,
    "path": "020_weapon/SniperRifle14.webp",
-   "sha256": "ec4cbbdd7c355d489c425c0ef9e4870d77fac88b4a1fd86f2103289649a5a80b"
+   "sha256": "ba24c64ce401a3ce4e082392f52453f22608da19dcd1b2e1ac42cc2d66ee0d50"
   },
   {
    "bytes": 90668,
@@ -10056,9 +10056,9 @@
    "sha256": "872eb18a05456ed5587a456ba99d05985bd4509ebcdf05490104d1d6f5f121ce"
   },
   {
-   "bytes": 130,
+   "bytes": 1236,
    "path": "020_weapon/SniperRifle140.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "a0f04f992c85f3b64a7ad3b9ceddb6738fbb1ce7b271f06d5e43599c92a84516"
   },
   {
    "bytes": 111528,
@@ -10076,9 +10076,9 @@
    "sha256": "26f50ccfdc5d7995212f8c9164816b1a142df7d33c57be58d0e460af02332d32"
   },
   {
-   "bytes": 440,
+   "bytes": 1370,
    "path": "020_weapon/SniperRifle142.webp",
-   "sha256": "e45487eea6721cb70e417696fa968ebd02b530f90c1f3bec523301b03573754d"
+   "sha256": "d5ccf947214ab42d5d6cc7c1c911fc0002a5a905095c856659ac9f323e06a992"
   },
   {
    "bytes": 96900,
@@ -10086,9 +10086,9 @@
    "sha256": "065fbb58f38caf4d9235e187eb861c165a3e9853f8bf984920fb347c353914cb"
   },
   {
-   "bytes": 438,
+   "bytes": 1372,
    "path": "020_weapon/SniperRifle143.webp",
-   "sha256": "35c6a83d095696257f45414ac4d1b8dd69cfb6c5e9c5c620ccd4bac70a4f8f0e"
+   "sha256": "8452f4b6b460dcdb34b310aeb41feb0fc8e0e9485358820e43bc1d5ae7b04880"
   },
   {
    "bytes": 146104,
@@ -10096,9 +10096,9 @@
    "sha256": "1a1447784ab133b71030d75d9918054e0c2f1d10ea85519d0acb4d742f82f925"
   },
   {
-   "bytes": 130,
+   "bytes": 1252,
    "path": "020_weapon/SniperRifle144.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "edd2f87f5b681e4fd19d96bf87a0249f098868d65cadbde3d8cb88453856db66"
   },
   {
    "bytes": 143812,
@@ -10156,9 +10156,9 @@
    "sha256": "a5c286304d8c24f80860fd5cb77c81383c9b35697068162c7d4e5837efc6ea08"
   },
   {
-   "bytes": 268,
+   "bytes": 1928,
    "path": "020_weapon/SniperRifle15.webp",
-   "sha256": "281938cbb9f7d1e7fb5da29e8724b595b9066a603ab2fe1f6617b47f9d1ae372"
+   "sha256": "82ef6e0a93876b21a9e0aad7b7dbea15dd57028688d35452b1737ae91223af2a"
   },
   {
    "bytes": 160336,
@@ -10206,9 +10206,9 @@
    "sha256": "485dc7d703c06044bfc41f7758c18eecdb6b75afde47db508230753e3717abf3"
   },
   {
-   "bytes": 310,
+   "bytes": 1672,
    "path": "020_weapon/SniperRifle154.webp",
-   "sha256": "8337436c71eddeee60bf5819d2475843cde4605fea2d2f664248853ac95f0b80"
+   "sha256": "137a620d9b034b20350f2f5eb9633d734929d8e796877914c4198b0b8dbb2e58"
   },
   {
    "bytes": 91716,
@@ -10216,9 +10216,9 @@
    "sha256": "3d9b909228c3d6c79082f559e5a71f9c5f276c844a64ec34a2ecfff8b573885f"
   },
   {
-   "bytes": 416,
+   "bytes": 1232,
    "path": "020_weapon/SniperRifle155.webp",
-   "sha256": "3e4b3faaf9b1089264aca1665bce04d4b47e35e8a4f2cff12ff48afa2ecdb38e"
+   "sha256": "145515f00b60a19997718094fe321f9fa157ca494c101902f199b246026c0a57"
   },
   {
    "bytes": 112488,
@@ -10236,9 +10236,9 @@
    "sha256": "d8342a3a01efe80026704b720cd71f44bc80164ae94eeecee5197b896bb1c875"
   },
   {
-   "bytes": 436,
+   "bytes": 1386,
    "path": "020_weapon/SniperRifle157.webp",
-   "sha256": "cf5192d1166118132ab910739da2e7f053ddec3decefb646a24e528ba5fd3417"
+   "sha256": "aa35c7da511e100ddf3dc26665878749fa02d08ae8f5c944a822641d7fc3c594"
   },
   {
    "bytes": 165228,
@@ -10246,9 +10246,9 @@
    "sha256": "850ffc480dbe06901be7a35d736d739380d3b24b86f97cc1c25e5edcfaea1a6e"
   },
   {
-   "bytes": 130,
+   "bytes": 1246,
    "path": "020_weapon/SniperRifle158.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "b87770439fee1652c0afc791604d95296a5de01663b21a6f9ed31a7f7fd2b51d"
   },
   {
    "bytes": 93076,
@@ -10266,9 +10266,9 @@
    "sha256": "fc68e974c5288e370a5256f6ce37d78bc02c59079334cf1e45fe7f70a62d0809"
   },
   {
-   "bytes": 284,
+   "bytes": 2012,
    "path": "020_weapon/SniperRifle16.webp",
-   "sha256": "c153e58dd79e154c7421f5f1e1f3b9ffba78a5eab7ea94bd6ff8f7fd01997da1"
+   "sha256": "372a10cc56287c0ca06f29ddd8054ad5e663c48e359b30c964ea6a299ba5012f"
   },
   {
    "bytes": 150624,
@@ -10286,9 +10286,9 @@
    "sha256": "227e414f09a56de9021a79ec72328efc5396b3b64e8be6c4d0a7af6ceb1fbeee"
   },
   {
-   "bytes": 244,
+   "bytes": 1266,
    "path": "020_weapon/SniperRifle161.webp",
-   "sha256": "efee55abfce0969b27887937c2be84a4413e4ba37cdf575ef10acc197ab261ee"
+   "sha256": "37e79aa53a9b4afec62d020bd770efb1bb22a18173674ee6c34b121a1bd9d98e"
   },
   {
    "bytes": 186604,
@@ -10326,9 +10326,9 @@
    "sha256": "b5e7a2ff354fedd4ff2e9e861f4fcba536f33283821bfea28002a5ea240ed0bd"
   },
   {
-   "bytes": 130,
+   "bytes": 1606,
    "path": "020_weapon/SniperRifle165.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "6fd76b9eb467ed641294bccfb2b81d4c890d0c45b0d83d832dcd02adead1f4c6"
   },
   {
    "bytes": 316908,
@@ -10336,9 +10336,9 @@
    "sha256": "889005f401e5caddc3c415eaae815f9a11aa7f1e04d98edc30e663f25f752d5c"
   },
   {
-   "bytes": 130,
+   "bytes": 1374,
    "path": "020_weapon/SniperRifle167.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "eaec889731559957d428f6d19ceb2b80b065b09c33e867674417c108c1328e6b"
   },
   {
    "bytes": 196960,
@@ -10366,9 +10366,9 @@
    "sha256": "a7fc135a5b95c1b4eb3ffffc5514010ad5311a7c962a293c9502fd2b26094b17"
   },
   {
-   "bytes": 276,
+   "bytes": 2070,
    "path": "020_weapon/SniperRifle17.webp",
-   "sha256": "f2504ea78b4cf467d44458d6cf9febd3f1da3df3b9672308dbf8dcf532e03051"
+   "sha256": "2aed00ae19cdb93d6c8d4a19b75f3d00141c1e52f45a61a11e5338620510e7d8"
   },
   {
    "bytes": 168048,
@@ -10476,9 +10476,9 @@
    "sha256": "3dd49fca2a304a9091756942b6dc6857a0d49f1c5df3227fcb41676c9af994b5"
   },
   {
-   "bytes": 260,
+   "bytes": 2002,
    "path": "020_weapon/SniperRifle18.webp",
-   "sha256": "b101dc8c703b95ec533940e3a07aff41f8ae842e1cd1996d4c676ab9ad4278c7"
+   "sha256": "e64b93df11a022006fb1c8a2216b771253487551a9e73b07530801af74f3a2a4"
   },
   {
    "bytes": 159396,
@@ -10526,9 +10526,9 @@
    "sha256": "14fbaa26034a134c6a78296790180f61ba6c212d263387ce7df9beb755c71d6a"
   },
   {
-   "bytes": 496,
+   "bytes": 1644,
    "path": "020_weapon/SniperRifle184.webp",
-   "sha256": "dc89c2611d670487ed341f55f9a0757d3577bc35aa446557a45a47ddadce3cd8"
+   "sha256": "f4046b66f08f51e358c2c2101815320e88cb20fee57270c1c8995a5970671ec9"
   },
   {
    "bytes": 101476,
@@ -10536,9 +10536,9 @@
    "sha256": "122240315d482ab1447b830120dce603e5753a13a90ed52517a5d94b7c31c30c"
   },
   {
-   "bytes": 474,
+   "bytes": 1580,
    "path": "020_weapon/SniperRifle185.webp",
-   "sha256": "0b551ed5ba219b040cb0ec4f1244516aea38cfe6b3b7ec45e8b73d61c4ddd318"
+   "sha256": "3c7a1737102f841e8f56c0788d8f51f4654b2ba584f8169bdffc08566d778cf4"
   },
   {
    "bytes": 103284,
@@ -10546,9 +10546,9 @@
    "sha256": "50fbdc41fa27bc2051ddf998cc6fb3e2c3083af9759f234f36bd7521d6e9effc"
   },
   {
-   "bytes": 458,
+   "bytes": 1580,
    "path": "020_weapon/SniperRifle186.webp",
-   "sha256": "b99954f491678cb938932dda38ff7ee560a7dc4d6f4d067964a9f658b3d4a717"
+   "sha256": "38616d94399072682f1fc354229408afe5b3271a60f76e03e6b6ccc3a03fa275"
   },
   {
    "bytes": 80108,
@@ -10556,9 +10556,9 @@
    "sha256": "88a4daa8624b1c975d673d0ed7f41cb6400e2ed4b5353ec350bc838e95c43b35"
   },
   {
-   "bytes": 130,
+   "bytes": 1050,
    "path": "020_weapon/SniperRifle187.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "41d164754b966f0eb33018b8266527142c17eb30a5165c84a0008bb5258c2016"
   },
   {
    "bytes": 152780,
@@ -10586,9 +10586,9 @@
    "sha256": "2ec8727a0af3c055487ed9522dec0ba2d969e08bfc603ab9c9c2f53471baa16b"
   },
   {
-   "bytes": 286,
+   "bytes": 1924,
    "path": "020_weapon/SniperRifle190.webp",
-   "sha256": "0a5ff3cbd6b31c87774a41c8d2b5670dab8c31da1e45ef030303cb93ab2e070c"
+   "sha256": "d2cce30f279b346d930fde26f7a4f6ace4cff26038d76cb69072191fe214cca2"
   },
   {
    "bytes": 54464,
@@ -10596,9 +10596,9 @@
    "sha256": "4b7f9815f458e8525211b5bd05c45927a05cca322c7b6b22c9024c7586ea744d"
   },
   {
-   "bytes": 306,
+   "bytes": 1710,
    "path": "020_weapon/SniperRifle191.webp",
-   "sha256": "125bf3b4756e2fb4d87c730d08f3d2a888e215d53d81899191398c52c6106d26"
+   "sha256": "83bfdd8b217d250f80ca521bd2f6513a3e0cc2e029b7b42641b1dc66854ae6f1"
   },
   {
    "bytes": 270056,
@@ -10606,9 +10606,9 @@
    "sha256": "6532dea1f938bdbb2074875af23d8b6cc3bfa6e31c8394eae2cc51e028abe66b"
   },
   {
-   "bytes": 130,
+   "bytes": 1386,
    "path": "020_weapon/SniperRifle192.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "887712e53c97a767997470ffb85289c20f0f12da1fdfe4989095acf0d98c63e7"
   },
   {
    "bytes": 150224,
@@ -10656,9 +10656,9 @@
    "sha256": "7c7c0c684be26690f369fddf9b17b5c2a0bada9711ac633f1ddbf40b96ed9bd2"
   },
   {
-   "bytes": 326,
+   "bytes": 2178,
    "path": "020_weapon/SniperRifle2.webp",
-   "sha256": "c13cce78d4aaa90cfaf72bbe8402bc4598e81cd07531e855ef9abb9006228bfb"
+   "sha256": "076e787b9f5af8103599914584ae018a4e9f8e787887c2998c7e5275497ad24c"
   },
   {
    "bytes": 69016,
@@ -10666,9 +10666,9 @@
    "sha256": "b36f33fc7f8def505405ff94b422263401797565d496446ab3926f096b8b2dc7"
   },
   {
-   "bytes": 256,
+   "bytes": 1874,
    "path": "020_weapon/SniperRifle20.webp",
-   "sha256": "8ffa21a6fd216956f519f246691ba1e0b2b13c0f55f93b091928d64a895b651e"
+   "sha256": "7e55afaf70f050615e5b4fa566c83c5ac2fc2dd705918ae0d6de96c90b545d96"
   },
   {
    "bytes": 60316,
@@ -10686,9 +10686,9 @@
    "sha256": "552c24cf96fc18f117282a0aaf043bfcb9b290d8efddfdf0469a3bdc15ef1898"
   },
   {
-   "bytes": 294,
+   "bytes": 1872,
    "path": "020_weapon/SniperRifle21.webp",
-   "sha256": "0d5c9b37c2a5cbcf420b20ce5cf59d309556ef0833cde8493e6f82016803594b"
+   "sha256": "e046dbfee2918870b82422d72132898673c072eb1ddff9d378195203f0f934fd"
   },
   {
    "bytes": 53580,
@@ -10696,9 +10696,9 @@
    "sha256": "eca0294dd27679fecf5fe635ae7f1ca0e99ae4ae3862c5fc057d3192a7228071"
   },
   {
-   "bytes": 260,
+   "bytes": 1612,
    "path": "020_weapon/SniperRifle22.webp",
-   "sha256": "9693bacbef0da3a760e7447a19ad4252d5727c418948ac8ef34f1dac8b8e999e"
+   "sha256": "4010fc411e993244f445b1e6a89d6e19c20a5f232e1489355e5cad1e003d344f"
   },
   {
    "bytes": 53580,
@@ -10706,9 +10706,9 @@
    "sha256": "eca0294dd27679fecf5fe635ae7f1ca0e99ae4ae3862c5fc057d3192a7228071"
   },
   {
-   "bytes": 258,
+   "bytes": 1612,
    "path": "020_weapon/SniperRifle23.webp",
-   "sha256": "2bc0caae168ed5953c72c7bcdb5d0e89bae44d4a85aa3e30dcd0123cc09b20c6"
+   "sha256": "4010fc411e993244f445b1e6a89d6e19c20a5f232e1489355e5cad1e003d344f"
   },
   {
    "bytes": 53580,
@@ -10716,9 +10716,9 @@
    "sha256": "eca0294dd27679fecf5fe635ae7f1ca0e99ae4ae3862c5fc057d3192a7228071"
   },
   {
-   "bytes": 262,
+   "bytes": 1612,
    "path": "020_weapon/SniperRifle24.webp",
-   "sha256": "55fdf06845f1c0b5ee680e89699693bb88bcec27f6237ceda61255e413c674ff"
+   "sha256": "4010fc411e993244f445b1e6a89d6e19c20a5f232e1489355e5cad1e003d344f"
   },
   {
    "bytes": 53580,
@@ -10726,9 +10726,9 @@
    "sha256": "eca0294dd27679fecf5fe635ae7f1ca0e99ae4ae3862c5fc057d3192a7228071"
   },
   {
-   "bytes": 260,
+   "bytes": 1612,
    "path": "020_weapon/SniperRifle25.webp",
-   "sha256": "4e7ab81010058d225dd927d03a0968de4b996282d68b060b0feae0a4f53593b1"
+   "sha256": "4010fc411e993244f445b1e6a89d6e19c20a5f232e1489355e5cad1e003d344f"
   },
   {
    "bytes": 54692,
@@ -10736,9 +10736,9 @@
    "sha256": "7cd1315c64fadc83ce991f48756fa65f1fc8358e5c49232ca5150282c8d9e461"
   },
   {
-   "bytes": 286,
+   "bytes": 1966,
    "path": "020_weapon/SniperRifle26.webp",
-   "sha256": "f79e561f9c1c53135750a45502508800ab3bda8b47ab2c87efdb150d74e3af0d"
+   "sha256": "ccb8067b598550025ed3f90b66a6397decdacb40b9c816e5bd98dc53915285fc"
   },
   {
    "bytes": 57344,
@@ -10746,9 +10746,9 @@
    "sha256": "e7004ae765df37b5257e756ce72f5613264f762f9a280d8c2e91186b2ca47671"
   },
   {
-   "bytes": 282,
+   "bytes": 2390,
    "path": "020_weapon/SniperRifle27.webp",
-   "sha256": "ca420425855e408821f46d30aaa2bb5b78d402b11e09677529348601c43f1e0e"
+   "sha256": "97d05f4ea35c5a5677fbe19e05f1aaf6de91d24c9983fbbc58403a0b63a71343"
   },
   {
    "bytes": 63500,
@@ -10766,9 +10766,9 @@
    "sha256": "a6e7c768e2a695bdbcb0c9077396ef2f5eb6560cea4b11fa818e6361c692f70f"
   },
   {
-   "bytes": 268,
+   "bytes": 1638,
    "path": "020_weapon/SniperRifle29.webp",
-   "sha256": "07727a8b8835023d35152ae3a69ed9e6556e0ec58d5c5fe6b06b9c014c17df8b"
+   "sha256": "9c04ac7d933c409d7f34a62a2a23942335278da10714effdc0dbfede1882e133"
   },
   {
    "bytes": 53580,
@@ -10776,9 +10776,9 @@
    "sha256": "eca0294dd27679fecf5fe635ae7f1ca0e99ae4ae3862c5fc057d3192a7228071"
   },
   {
-   "bytes": 260,
+   "bytes": 1612,
    "path": "020_weapon/SniperRifle3.webp",
-   "sha256": "63f21ec714bc425086cd10207c176e5a131a90ace486944cbd2443d46ef2726a"
+   "sha256": "4010fc411e993244f445b1e6a89d6e19c20a5f232e1489355e5cad1e003d344f"
   },
   {
    "bytes": 63264,
@@ -10786,9 +10786,9 @@
    "sha256": "2414cc34a51be9daae1c84837c7524f00ee8593f656a1aa3497384e5451a7a2f"
   },
   {
-   "bytes": 296,
+   "bytes": 2086,
    "path": "020_weapon/SniperRifle309.webp",
-   "sha256": "cc7aba25710b9c62446d2df17534fbb060f31fac8f687ebc03bdf373d87c13f1"
+   "sha256": "e7af71a275b190aea3c9a20d5e671f3c48497e39ee22e9674f2f70f6942e8bd6"
   },
   {
    "bytes": 79808,
@@ -10796,9 +10796,9 @@
    "sha256": "17a16b11829e0a478f2891bc4604d3802e384a69fc8434d5677de5688f37caf8"
   },
   {
-   "bytes": 278,
+   "bytes": 1576,
    "path": "020_weapon/SniperRifle31.webp",
-   "sha256": "58f27841b0787edade5471692c6bdf7cfbbcb49b60b6f3e3f4e6552510fb8cf5"
+   "sha256": "964d2465a5831ae7278f57a8b8916ad86967675629878d237f2f5afa4321cbbb"
   },
   {
    "bytes": 61000,
@@ -10806,9 +10806,9 @@
    "sha256": "3e43bfa0283bb3f9f393650b89cef62bccc3539b5961a0b0b0cbf9c6ee2cbe96"
   },
   {
-   "bytes": 280,
+   "bytes": 1776,
    "path": "020_weapon/SniperRifle310.webp",
-   "sha256": "f7a4c15e8f640a2fad47f655012b551dde3e83ce819b3c0827d4245cc7e66b91"
+   "sha256": "5c98f324df181cbd2b6237aebf98b7cff5c5fca0bba21e9c7e138dfae7f63bf1"
   },
   {
    "bytes": 70636,
@@ -10816,9 +10816,9 @@
    "sha256": "cacbaa1f1e4d1643a51e5aaba3c1191806bf633f756d93f91dc7a9e2ead1cc0b"
   },
   {
-   "bytes": 272,
+   "bytes": 1726,
    "path": "020_weapon/SniperRifle32.webp",
-   "sha256": "470b78b64b9b6839efc7e38093d473966aa3c5dc9077a76669b7f701b74ed3b4"
+   "sha256": "29912f8f7bd2b716dfe41dfd3e2f50ca9946291adad4b5bd542d1031accbefef"
   },
   {
    "bytes": 63500,
@@ -10836,9 +10836,9 @@
    "sha256": "2a9f35e048a295e89103fda0a7bc157e1138876d7f1e4f10d83df340b7c4d0b9"
   },
   {
-   "bytes": 278,
+   "bytes": 2044,
    "path": "020_weapon/SniperRifle34.webp",
-   "sha256": "02b2f9a4db636de521342fc09286db7c48c0a83786b4b4bdf039b031687068ba"
+   "sha256": "3c5941ebc17c5fe7d947aa9644f4c6481856f7afe58f85bb1ad2f6bac7865f77"
   },
   {
    "bytes": 71968,
@@ -10846,9 +10846,9 @@
    "sha256": "56b75a717824329c09efc764ad885535d78ce6eef6a50b0d5a842fb2be19a916"
   },
   {
-   "bytes": 278,
+   "bytes": 2086,
    "path": "020_weapon/SniperRifle35.webp",
-   "sha256": "65555874d29431f063a945f9eaa9886866f93b8ea8ff73728a1c257b02a3a4aa"
+   "sha256": "71cb4557ab44d81ff966dfd03f3a95b89a2f684a67d8d6ae3809746505bd3bb4"
   },
   {
    "bytes": 72864,
@@ -10856,9 +10856,9 @@
    "sha256": "3c7c2dc115947e23539eafe0a6d2e848811ec5423b5cc64837462485733c2230"
   },
   {
-   "bytes": 310,
+   "bytes": 2042,
    "path": "020_weapon/SniperRifle36.webp",
-   "sha256": "c4156af97e315fbcc573cc6cef681538787a12c148b1b75e61d4ddd88632b47b"
+   "sha256": "bda371b5c4d28f74e5a7c1f1ae1ec8fd89acb2c4f484667a810e4039110253c0"
   },
   {
    "bytes": 62044,
@@ -10866,9 +10866,9 @@
    "sha256": "d6aaf0fed888d107cd16c7d77d51d4d70157933df33ed8c40c37aee619f5786a"
   },
   {
-   "bytes": 296,
+   "bytes": 1716,
    "path": "020_weapon/SniperRifle37.webp",
-   "sha256": "877f78b51ce7d54a310a1faf7ff2ea8a1792b13f1c85d06f74eeea8a68b2d411"
+   "sha256": "3729d351d1be20863a6d88a31b5009899b9646de281a7b1ebf3c5de2a24bb582"
   },
   {
    "bytes": 62040,
@@ -10876,9 +10876,9 @@
    "sha256": "a4149f4335ce29007f7efb2e5f7f8b7150f6bab649b691954cfd0ef8e3a4e9ce"
   },
   {
-   "bytes": 284,
+   "bytes": 1776,
    "path": "020_weapon/SniperRifle38.webp",
-   "sha256": "e8120250c04ab08c70128f1e436c88ed93b4b9ae308653fbab77eb8194b8dacf"
+   "sha256": "06606b07a376306603733c3b8280cbc0a24a6af2214adb697723e1d1768d79cf"
   },
   {
    "bytes": 64392,
@@ -10886,9 +10886,9 @@
    "sha256": "34aef7b4337d359069b767480e8c2322778adacaf6a34cefc0104f8dc176287d"
   },
   {
-   "bytes": 286,
+   "bytes": 1776,
    "path": "020_weapon/SniperRifle39.webp",
-   "sha256": "f81a3dd81a8de1f6e1c47a7443035d9a8e7ec641c301a7c37c1387c247e70a6e"
+   "sha256": "1c5038936cc48d12ab7922066f61018ce22152f99d9294033eafd44f07626a43"
   },
   {
    "bytes": 53292,
@@ -10896,9 +10896,9 @@
    "sha256": "669f200e333266afd8b93ff76f3bf1c08040c50c55e665306331fa4303fc8fdb"
   },
   {
-   "bytes": 316,
+   "bytes": 1710,
    "path": "020_weapon/SniperRifle4.webp",
-   "sha256": "179023999efa46a14ecd8fb1a0a5c6b1d6faef8c636eb8d6afbdb0fcadc24886"
+   "sha256": "365d3451d4fdadf2451e6a80a7fb8bee20dea38b1077eb1508174f3811aedf82"
   },
   {
    "bytes": 63172,
@@ -10906,9 +10906,9 @@
    "sha256": "317e6d035470847c2c0103dc3b74abbd033d72ce0a3861c2d75ec6f21b530b71"
   },
   {
-   "bytes": 288,
+   "bytes": 1446,
    "path": "020_weapon/SniperRifle40.webp",
-   "sha256": "7719dd943ec48559e6bddd0ff333b6647a747e384f19291e86f30869da2f8bc2"
+   "sha256": "37f640c0bfeb867ab05c4d64847240cac928697b504a180e9dfdc8cc16e513f1"
   },
   {
    "bytes": 64228,
@@ -10916,9 +10916,9 @@
    "sha256": "9a4abd90fd8dbcf130f6f75aed3823baa95cff00f0cf680060352e8c040fc0ee"
   },
   {
-   "bytes": 290,
+   "bytes": 1668,
    "path": "020_weapon/SniperRifle41.webp",
-   "sha256": "d21239e04f654a17df958001b36da30667336fc5bd002860fd804350ebde2e2b"
+   "sha256": "d543d5ce44c5d4f81a239118605fb583414739220a8496660e70956da8bfe8c3"
   },
   {
    "bytes": 63660,
@@ -10926,9 +10926,9 @@
    "sha256": "8888bc0209b741f9b27b6abe045c5621f9251419b048c7fdcd651b53dceedd4f"
   },
   {
-   "bytes": 272,
+   "bytes": 1568,
    "path": "020_weapon/SniperRifle43.webp",
-   "sha256": "1df1a66cb3484c17ffe2e77e4ce8cb8d9affd969245a9254e8ced131e11501e9"
+   "sha256": "4307f7ee7410c24b3ee9ece2d5fe612355700aa1c05ba65bff256c192b219108"
   },
   {
    "bytes": 72748,
@@ -10936,9 +10936,9 @@
    "sha256": "05816eec49285f146a8c39c4f388e748a316b47e75d473c9a8db3be277a45674"
   },
   {
-   "bytes": 288,
+   "bytes": 1932,
    "path": "020_weapon/SniperRifle44.webp",
-   "sha256": "f3703bca9166165b8110636889de7440fd1072c90b5221f7e527b93cc74968a4"
+   "sha256": "9b40a2bc26d2b1d210e2812c61f228d6df282abb10b8c5b65090db2c6b5c8062"
   },
   {
    "bytes": 64964,
@@ -10946,9 +10946,9 @@
    "sha256": "59b58b06341520e478b9cea0b487c3c8948b4ce07520852efe8899ad84940a90"
   },
   {
-   "bytes": 294,
+   "bytes": 1618,
    "path": "020_weapon/SniperRifle45.webp",
-   "sha256": "86f8ce62642ae64038a73ab3f2af77f4636859276ca2f931e893ea409a2236e8"
+   "sha256": "77393298cc04bf146f3c2ccba8d7b8b41990b594d7d5ced88752e249455350a5"
   },
   {
    "bytes": 74260,
@@ -10956,9 +10956,9 @@
    "sha256": "73f64e32c0988dfe66fee9772771b215fce9da3216c6886b5e8afef47b0b61d9"
   },
   {
-   "bytes": 276,
+   "bytes": 2024,
    "path": "020_weapon/SniperRifle46.webp",
-   "sha256": "37dce676b95dcf1904869d56df7ec544bc9e9fe096d6e4128404814bb2a1ef3f"
+   "sha256": "b1bd4017e60324281257ad9bf736a14b7a0483178dc19b6659b891fa98b909a7"
   },
   {
    "bytes": 86964,
@@ -10966,9 +10966,9 @@
    "sha256": "87ea5ee64616f4646100d3be12a838ee15706791a776f50231bc196adb66fc0b"
   },
   {
-   "bytes": 294,
+   "bytes": 2138,
    "path": "020_weapon/SniperRifle47.webp",
-   "sha256": "c615e405c8679c71ba37f2a95d3bd771561fa775c33394e11b2cd76ffe011170"
+   "sha256": "3419ac321530fbf5685425bf4da93c6e9657080810964fd97da32a08faa2bbf0"
   },
   {
    "bytes": 62272,
@@ -10976,9 +10976,9 @@
    "sha256": "ad68c01e0335a4bf25b819214681b5b017683529f51d709db57c4b5ec3fc1cdc"
   },
   {
-   "bytes": 302,
+   "bytes": 1784,
    "path": "020_weapon/SniperRifle5.webp",
-   "sha256": "2b3f76a971888bbf64d1fd1d63c5eec2403395d7355cbcd315b0c9ef05b3a761"
+   "sha256": "7f321c572f9bd64c11ae85e1922639d6d944d7d6875412a3888a5b9c27de796c"
   },
   {
    "bytes": 60832,
@@ -10986,9 +10986,9 @@
    "sha256": "8cea33deec7eb31d340d005da5ad668ee460f8eefb33e5c21cc3da379d1b3381"
   },
   {
-   "bytes": 272,
+   "bytes": 2144,
    "path": "020_weapon/SniperRifle50.webp",
-   "sha256": "166e9d7ce8408f0c2e90bc1785980131ce50345c7639ba259ae9ea61e427a87b"
+   "sha256": "fdc1b07571e39626b64241b3623d350749ddc96369f4281a7fd4a18d12978c0a"
   },
   {
    "bytes": 93000,
@@ -10996,9 +10996,9 @@
    "sha256": "515c11d531692d41f04b25c34f1cac404b8b4278f45edd141d44c000be7d44f6"
   },
   {
-   "bytes": 286,
+   "bytes": 2544,
    "path": "020_weapon/SniperRifle55.webp",
-   "sha256": "66441a762445d93e469fd3d8bf34f2646ef40f309d5640450a285ed4d4ad8476"
+   "sha256": "8e4e8025f03cb69cbbc5e45b5c6839eed6c040a21ed19ca550e52dce3fa71704"
   },
   {
    "bytes": 91372,
@@ -11006,9 +11006,9 @@
    "sha256": "5b22bd68ab7032a0b402f7b31969a087f20ad9274cb5d7bcc83d197abd7f096f"
   },
   {
-   "bytes": 266,
+   "bytes": 1804,
    "path": "020_weapon/SniperRifle56.webp",
-   "sha256": "cee185e060d6b6f13659d41be9c213fd5c052a454e30aeba41a67cfe87b00453"
+   "sha256": "fb85970d7de1986bfbcce54bba3be4ee22301868780200ce93d6a02ab3659261"
   },
   {
    "bytes": 66380,
@@ -11016,9 +11016,9 @@
    "sha256": "250a31b0dffba75c18bfd85e20106d75cf4c5a9184562d92e98134f63d749a85"
   },
   {
-   "bytes": 288,
+   "bytes": 1856,
    "path": "020_weapon/SniperRifle57.webp",
-   "sha256": "1c3d773124634a951db18aa4307c0698c9242ba72ac5336904125517902952bd"
+   "sha256": "15f8357476509f53357e9dd1190a68ec2b8d807a1fa935cb6053afecddc9e90a"
   },
   {
    "bytes": 76384,
@@ -11026,9 +11026,9 @@
    "sha256": "9b49b63f9855a009ed37ca4f083a9952573d584196fa6cab4612b9d52833e4b1"
   },
   {
-   "bytes": 276,
+   "bytes": 1664,
    "path": "020_weapon/SniperRifle58.webp",
-   "sha256": "ec8952c240e46d296dd096903e3a5a254b64acf07a427afaf1073cd8955cac3d"
+   "sha256": "ca43b588eee515523ecbd537795cded19da3d6d3e502cc3c286ebfb090059978"
   },
   {
    "bytes": 80768,
@@ -11036,9 +11036,9 @@
    "sha256": "d612a0a0b49b12b4c5b3e685990edf10dc9e28442881089b1f262c667321087c"
   },
   {
-   "bytes": 292,
+   "bytes": 1830,
    "path": "020_weapon/SniperRifle59.webp",
-   "sha256": "99f8cfce32c884db822eff9ae706185e689b3001d88348f8b23bd4eb89292609"
+   "sha256": "a5e577cde10ea02cf4898c380f6a8502170b5db140b6eea3a502850e8cec827e"
   },
   {
    "bytes": 63528,
@@ -11046,9 +11046,9 @@
    "sha256": "45744ba0c3f303a3ff90bf5ad9c66a70798368dd47331746f7f893e10e303af1"
   },
   {
-   "bytes": 276,
+   "bytes": 1766,
    "path": "020_weapon/SniperRifle6.webp",
-   "sha256": "24bbc5066e43b203318f8a190ef6a7e4076a6aaf6ca03c600051a718d92746d9"
+   "sha256": "264d269c34ed325cd136664bd5678babc89a3132359881e862a55a883278159a"
   },
   {
    "bytes": 62932,
@@ -11056,9 +11056,9 @@
    "sha256": "ee58f144c5094adb46fc09009479641906395a00ff16e6fb97f7a9bcd4caa8d8"
   },
   {
-   "bytes": 252,
+   "bytes": 2746,
    "path": "020_weapon/SniperRifle61.webp",
-   "sha256": "7dc585635f8d245c10f781fd4d00cf9550d58812b5dc9cb96acfbfb606815364"
+   "sha256": "fc22cef37bfc88213e6a73c233ba66cb343d5b40ec061db1be269c8249971744"
   },
   {
    "bytes": 63592,
@@ -11066,9 +11066,9 @@
    "sha256": "b69d9da7494baba27b6e07b58584cabc5a822d89eca03650ccfafad2468767f5"
   },
   {
-   "bytes": 282,
+   "bytes": 2088,
    "path": "020_weapon/SniperRifle62.webp",
-   "sha256": "2f99283d8ef0930e80902cf91ace7bfcecf3998f106b6769110f398647971d0a"
+   "sha256": "a634032ac2b6d5a2794d10c689d308c5eb21d43bce987c2a3c4a411f68fc7f22"
   },
   {
    "bytes": 72940,
@@ -11076,9 +11076,9 @@
    "sha256": "5819dfa22d2b1807602734ac55fd689de8d63536d38a440e391000d3ce5b0626"
   },
   {
-   "bytes": 288,
+   "bytes": 1934,
    "path": "020_weapon/SniperRifle63.webp",
-   "sha256": "5361c9e7d3ebf17c908687215e2a3f49d7492b13ba588541ff38b07c40650c43"
+   "sha256": "5ff6de79d4c35c46d3050924e6ea776b9aec1faa2f66c4d368b4ca5032df2dba"
   },
   {
    "bytes": 64492,
@@ -11086,9 +11086,9 @@
    "sha256": "105b60adf2b55e7266e88879aad75f2f248499aa119b9935b77fc8fb4427d27c"
   },
   {
-   "bytes": 296,
+   "bytes": 2058,
    "path": "020_weapon/SniperRifle64.webp",
-   "sha256": "077bbcf9bdae76cd0465de7d068dcb8c1a777ff567c08874700420abddb664e8"
+   "sha256": "f1d909119c69ac9d9f500ace32494471762967a79d749f37381bef5fd5861e32"
   },
   {
    "bytes": 65164,
@@ -11096,9 +11096,9 @@
    "sha256": "23b99883d6ca9ac18eb212270da5a20e279d295179a31ac71201ea3b98fd07cf"
   },
   {
-   "bytes": 286,
+   "bytes": 1686,
    "path": "020_weapon/SniperRifle65.webp",
-   "sha256": "ee1b5fba6dee7c281ba030fed75f71731ae4fa9e157d9d4ce5e58687857f161d"
+   "sha256": "6e45bee51e89957ccc6e651ca9afe37a8bb4a2bc1e9a8be2131e37364f7ee5fb"
   },
   {
    "bytes": 73476,
@@ -11106,9 +11106,9 @@
    "sha256": "4fd901e1c8c19ceb28a1499b6263500bfeb26f455c3e0fb965de692cae5b092a"
   },
   {
-   "bytes": 266,
+   "bytes": 2110,
    "path": "020_weapon/SniperRifle66.webp",
-   "sha256": "aeefe018e30b097d99c2c8231b5d87ae9d56063230c534a8e99488558df4e217"
+   "sha256": "f8454510ec8f68e1a1c3d6d811602ce20f61628b1dc05bc56966e73a8344ce20"
   },
   {
    "bytes": 80480,
@@ -11116,9 +11116,9 @@
    "sha256": "92db40455c522554c45f6eb2b01fdf3a7231af91efb549c6a9a9666388196eb7"
   },
   {
-   "bytes": 280,
+   "bytes": 1594,
    "path": "020_weapon/SniperRifle68.webp",
-   "sha256": "e89298a9710606de91ff6d888cb51c2785a5de4515f46dd3f166ad8bef3c5c14"
+   "sha256": "09262c91c30181fa2af4804498831103520b3eecab7f283e8aaca9cbd06e8bbf"
   },
   {
    "bytes": 73164,
@@ -11126,9 +11126,9 @@
    "sha256": "a02351a74c9057cb9f391813ec75bef31ef63c814299f2c59017325ab69d2800"
   },
   {
-   "bytes": 130,
+   "bytes": 1726,
    "path": "020_weapon/SniperRifle69.webp",
-   "sha256": "ad8583f0823f2052da294dce6375be46239ec62a34b670627bb82e7bb0261b91"
+   "sha256": "03158ae52852ace3a26c8367b77f16ff6554e0a6b7de558a90b9af83d741808c"
   },
   {
    "bytes": 52836,
@@ -11136,9 +11136,9 @@
    "sha256": "8d11a51606817878609c095f522b794edcc706011728df9bccfd6cc77a849383"
   },
   {
-   "bytes": 266,
+   "bytes": 1740,
    "path": "020_weapon/SniperRifle7.webp",
-   "sha256": "83bdd6945e4ca3e4c36519c77649539b59fdc7bec5be28244d888df787db54e8"
+   "sha256": "5bd0563371fb65f0aa028455240da96de30dc4a49d75aae58254cf2b1bf7278f"
   },
   {
    "bytes": 76328,
@@ -11146,9 +11146,9 @@
    "sha256": "d79f47d724e813a3c275fa76b8d3fce8e5f21903f4d115b5fb26700bf58e61d7"
   },
   {
-   "bytes": 242,
+   "bytes": 1652,
    "path": "020_weapon/SniperRifle73.webp",
-   "sha256": "ea1c721e83fe85bf85b0e8f2cb1602add9c642e7cd1e699a83a1bbde6eae3da9"
+   "sha256": "1f1aad4cfa1d6ec3198fa411ce1cf504f311d1a1d694ab4514d158dd21a51d2f"
   },
   {
    "bytes": 76448,
@@ -11156,9 +11156,9 @@
    "sha256": "064317f0de342e740e234519ccf9894c8a8a8c889a8b04a147c6694f208a70ef"
   },
   {
-   "bytes": 244,
+   "bytes": 1728,
    "path": "020_weapon/SniperRifle74.webp",
-   "sha256": "e67847b28b574072eddb6bdfc9d23c352edd4f0764e12ec7509b9ef806488f07"
+   "sha256": "812b2a8ee046a17ad0677db4e9caadcf7944fac6db36933a63c29ea2056fff11"
   },
   {
    "bytes": 76620,
@@ -11166,9 +11166,9 @@
    "sha256": "1260a3d23a4cd9e4fd757c3e188bd3ce4d9237f26cbe1f1f5f20f3dd4921532e"
   },
   {
-   "bytes": 290,
+   "bytes": 2198,
    "path": "020_weapon/SniperRifle75.webp",
-   "sha256": "e0139346760bfc3dd813be8b91f31afb3eac8a2306193629a07c5fade35a29e7"
+   "sha256": "45a214c7757a1d982e4ac450274fa74473c1293c639e0651452d655b3d88a990"
   },
   {
    "bytes": 75220,
@@ -11176,9 +11176,9 @@
    "sha256": "64fdc2c18606b068d238f2723092c657bfcb67af236cfcc732e2a9d7c2f20fa1"
   },
   {
-   "bytes": 260,
+   "bytes": 1500,
    "path": "020_weapon/SniperRifle76.webp",
-   "sha256": "c4a5f6955540922b8a7e4474beff6266afde9dfd5bd283660e83ea535548c3c5"
+   "sha256": "e5cd845173c200c843da60481926406209f4fe28dd8df4f0ed9e6d996c2ab57f"
   },
   {
    "bytes": 84936,
@@ -11186,9 +11186,9 @@
    "sha256": "d12aac3a1dd02a9464081209ec3e923257be4d09d5de6021c660c23e17a0efa9"
   },
   {
-   "bytes": 314,
+   "bytes": 1706,
    "path": "020_weapon/SniperRifle77.webp",
-   "sha256": "75c72edae2df01dc525c55cf00820dd20952fd6eccfe5752b1de2b6f5f9b7c28"
+   "sha256": "b20208f5aac86f7ad9780e5a0b6853ea1a903d41ccd901fcde826f776a72668f"
   },
   {
    "bytes": 70640,
@@ -11196,9 +11196,9 @@
    "sha256": "ad65bf90ded2455549a6dcba713180384da82a38a7077fd447d1072a66e3f5fe"
   },
   {
-   "bytes": 258,
+   "bytes": 1716,
    "path": "020_weapon/SniperRifle78.webp",
-   "sha256": "b7c8ddbf5c651a20894008869a369003cd2ff3565e8565f7b70a56933132faa5"
+   "sha256": "32bcad75e86e179067f60026d5adafe1ecd48dd2c4b818374ab74549075082b8"
   },
   {
    "bytes": 88596,
@@ -11206,9 +11206,9 @@
    "sha256": "9fdef49be2de217936437e4dfdc755599e4e1fe67a2f88ea91d2fae75ee00d07"
   },
   {
-   "bytes": 274,
+   "bytes": 1386,
    "path": "020_weapon/SniperRifle79.webp",
-   "sha256": "e9b83ffbf059ab61604b1fa51e14a3bf7880647a4c4be6105114ca9bee381e20"
+   "sha256": "8640981b0a3941a03b5369f4ad83f9de73356a1770e8dad97197032a713923fe"
   },
   {
    "bytes": 64680,
@@ -11216,9 +11216,9 @@
    "sha256": "0e03c076a53f1c597cd13dee7857888dbc96d53c92fa3f9fc44651f5232afdb1"
   },
   {
-   "bytes": 274,
+   "bytes": 2016,
    "path": "020_weapon/SniperRifle8.webp",
-   "sha256": "e542d653a4bc336fd040c23c1d7e3fee3aa61d4d92906dedfca3b14c0e6bf2b5"
+   "sha256": "d40bc8d72b060c15a3386368617e72a62ebde1a3322bb36dd8001eee37d8ebf1"
   },
   {
    "bytes": 66464,
@@ -11226,9 +11226,9 @@
    "sha256": "baaf68e308635f5b341e06f608a6caf0d4096bc438916e1e5e3b5ea6e39143d4"
   },
   {
-   "bytes": 316,
+   "bytes": 2174,
    "path": "020_weapon/SniperRifle80.webp",
-   "sha256": "725551bb1ff09a170c618b1b8ec9d8db93517660a46c76cc86b7bbdba466ece0"
+   "sha256": "63c21fe445ce35cad04a15c3fe3e77b950b68b829dad496a3e3438e2b033971d"
   },
   {
    "bytes": 96168,
@@ -11236,9 +11236,9 @@
    "sha256": "e71f3282a0e4c15353a04806a7e97d367e1fddc4ca993f5dbd73a13d086d40be"
   },
   {
-   "bytes": 272,
+   "bytes": 1876,
    "path": "020_weapon/SniperRifle81.webp",
-   "sha256": "5a2f277b36a2d9265a9d0f9e472463176cb1571c9869595e4f32336b55b2eb5a"
+   "sha256": "bb08ab058d9b917c77735e78b659d9fa2d0024e0d653dc6491228d1c872af77c"
   },
   {
    "bytes": 81948,
@@ -11246,9 +11246,9 @@
    "sha256": "bb19a5657430b058c07a52951bac29f417a8e4bb6515b4d659a8b4fcc58067ad"
   },
   {
-   "bytes": 264,
+   "bytes": 2206,
    "path": "020_weapon/SniperRifle82.webp",
-   "sha256": "9773b4302207113de14d218c892c33a0f8381c6f34448b1fa89d4acb708082fe"
+   "sha256": "c9e5e7bb6cbff3ad31231d418675b2386128726977cc2773d039a1df268fa7d4"
   },
   {
    "bytes": 76836,
@@ -11256,9 +11256,9 @@
    "sha256": "3f187999c42c32a35c00a6206e94bdc00c221d36e7175b636a8c049515564273"
   },
   {
-   "bytes": 296,
+   "bytes": 1288,
    "path": "020_weapon/SniperRifle83.webp",
-   "sha256": "4faf0a89d6078331219e59d99bc2055f465f7fcc8d2ca461ed0da56afbcefc47"
+   "sha256": "82107c0945cbc8860ceb85e2c9727c5e8e7a4309d1a1bca0aae93c59defbcd25"
   },
   {
    "bytes": 127860,
@@ -11266,9 +11266,9 @@
    "sha256": "f9988983797829722c7ba5e491697bd2c65c5a76b0e8c9347047ecd8b0b9c358"
   },
   {
-   "bytes": 402,
+   "bytes": 1824,
    "path": "020_weapon/SniperRifle84.webp",
-   "sha256": "6fe09f27f76bcde9cf34f7f05a0e33d719da6ee667af2a18c27de16cfb7300ef"
+   "sha256": "44a42905dd6b797c10608bf78bff7945bc8cf0cc38030a85ff01c31d2fccfe7d"
   },
   {
    "bytes": 53504,
@@ -11276,9 +11276,9 @@
    "sha256": "35bed40566caf3893202814604b86da3b26eec3ce06b756900a854a6bbc232c9"
   },
   {
-   "bytes": 308,
+   "bytes": 1812,
    "path": "020_weapon/SniperRifle85.webp",
-   "sha256": "4c8f60087b037d0cf4bf0ca9aff6189e08f8837da81002626d23b7e09026f3ca"
+   "sha256": "d677fe67219fefb02ad467e625db01318f0acbe2ffe46938fffefb8213c296a4"
   },
   {
    "bytes": 113124,
@@ -11286,9 +11286,9 @@
    "sha256": "8dec88e7b48fdc2e42fe31215f94fca3f9a14d5f288a48eb2f1d527997922c35"
   },
   {
-   "bytes": 284,
+   "bytes": 2100,
    "path": "020_weapon/SniperRifle86.webp",
-   "sha256": "c0ba98ead5a3129ebc51264c13f7389a7126c97558549bf6bfa83c4a1c366cfc"
+   "sha256": "cf61a9a4e525406d72bea4442611b7f919b9afe2978df318ba9b3ecbb86c07ef"
   },
   {
    "bytes": 92440,
@@ -11306,9 +11306,9 @@
    "sha256": "c0ef566bd587244eb9fd4cc0cb9235792437a041a94635320c159d8e1566b594"
   },
   {
-   "bytes": 306,
+   "bytes": 1652,
    "path": "020_weapon/SniperRifle88.webp",
-   "sha256": "8a6b30ef16ce9d3961907cd97669189d3ce8731a928064dae965f2ecd5926e1a"
+   "sha256": "c46a1685438f896202f0cc63271219088b356f68be4137fb06a3485caf657687"
   },
   {
    "bytes": 90464,
@@ -11316,9 +11316,9 @@
    "sha256": "e32d39e569d2ed98294cca6336ef9752996a6578b3818ad45895df238ee6d9fc"
   },
   {
-   "bytes": 304,
+   "bytes": 1898,
    "path": "020_weapon/SniperRifle89.webp",
-   "sha256": "da70705777ca3d78450e1787847e5ea259907f4a6b326b805e462be353f213c7"
+   "sha256": "4fc16a44648fb5400213e1b906b4d3cd71c2fc409594c691a0f67542b8283e0e"
   },
   {
    "bytes": 54792,
@@ -11326,9 +11326,9 @@
    "sha256": "8727d90b52ff25776673f8069b2c4aa6b294240bd44b468be7ca65de26e776f2"
   },
   {
-   "bytes": 298,
+   "bytes": 1912,
    "path": "020_weapon/SniperRifle9.webp",
-   "sha256": "d1dc5e6c1cbe93dd31baa36fa6e9eb1d56bb28f0a03f162f14ba8e767c975782"
+   "sha256": "061cf2ebfa79e32b2764d21a82ca05d25edd37e511f4b780e279bfea99be96c2"
   },
   {
    "bytes": 89756,
@@ -11336,9 +11336,9 @@
    "sha256": "85fb432b3328e428365721af3a2a4c46f8f5390105d0854ca01d0311d260e104"
   },
   {
-   "bytes": 258,
+   "bytes": 2148,
    "path": "020_weapon/SniperRifle90.webp",
-   "sha256": "feb2ce96ea2a4eaa80e949ad474883d59f63b1552bf943be10c249d014bf33df"
+   "sha256": "b7dd0ac306c6f9de1d7a398982f9e3e30cb98b9d2cf05e9c1ed073b96dbcb3d1"
   },
   {
    "bytes": 121344,
@@ -11346,9 +11346,9 @@
    "sha256": "cc05f2bf08770f55bc538323cae195aede7d92d33300003447958accff03e388"
   },
   {
-   "bytes": 282,
+   "bytes": 2378,
    "path": "020_weapon/SniperRifle91.webp",
-   "sha256": "3a6c465f82dbbf30586463ef31b0da1d3ca91eb17baaa5770ef792ce950e96fb"
+   "sha256": "a5eeb127532977708e607347c9854dc53ecae6102107ca8695d02b08d3703696"
   },
   {
    "bytes": 92324,
@@ -11356,9 +11356,9 @@
    "sha256": "37557283c0087a4e43ca3c967086795115285e122dde4568d8f4ec51b0f395fc"
   },
   {
-   "bytes": 288,
+   "bytes": 2084,
    "path": "020_weapon/SniperRifle92.webp",
-   "sha256": "d118844538482f6872c94561e7f02d5860d08a60ba7b59b84cb607fca4c028f5"
+   "sha256": "ee887fbf00f88884170445567c5b93be652505a520a117c8c9b9dec0f466cfe5"
   },
   {
    "bytes": 101120,
@@ -11366,9 +11366,9 @@
    "sha256": "df48d8794729d8f6c3bf8d0708ea6a20330c1244d26f7fa4f196d31702850012"
   },
   {
-   "bytes": 280,
+   "bytes": 1908,
    "path": "020_weapon/SniperRifle93.webp",
-   "sha256": "a66de951de0180abb3ed6256cb3a4dbd00861af99d668bf9774f6f379df82f5f"
+   "sha256": "98695f4f1aad2ae852886a839732cc6e00aa3fee7933f27a524b1dd42fdae277"
   },
   {
    "bytes": 91568,
@@ -11376,9 +11376,9 @@
    "sha256": "87ce25680259be6050733c73856a1e73ef2b23927334e935fae1f6595c2aa16d"
   },
   {
-   "bytes": 268,
+   "bytes": 1584,
    "path": "020_weapon/SniperRifle94.webp",
-   "sha256": "245d710e1fae10f1d949251ea9e947ebed8e8ead79ce3fcff820d2735b83468e"
+   "sha256": "9f629618866a687ddf300c8e53e4b5c2dfc89977db9d904e7d7ae806fb1496d8"
   },
   {
    "bytes": 75568,
@@ -11386,9 +11386,9 @@
    "sha256": "ce3be525b79b4e08d33150489ab7e26393147c85a994b8a6e360686fb6a09c18"
   },
   {
-   "bytes": 274,
+   "bytes": 2156,
    "path": "020_weapon/SniperRifle96.webp",
-   "sha256": "da2d84b4b5a04ddf6dbe725df11fbe7416d0e87ffede7c4e1d41ee932cf6c70f"
+   "sha256": "e18c7bcfb0c13a8360a9d9bc98b6e3815df577dde6813b121178f9f28e1508e5"
   },
   {
    "bytes": 109092,
@@ -11396,9 +11396,9 @@
    "sha256": "3f7e03765119b1738c3370b65d7ade253bcc6520c7af076b4aecbdc255b08f3f"
   },
   {
-   "bytes": 290,
+   "bytes": 2108,
    "path": "020_weapon/SniperRifle97.webp",
-   "sha256": "56855f4b6f8b763b99afe07071e479e56254142f6c4c0ae8336335440c3180ac"
+   "sha256": "4e18794881f3628ad5ca7de20619cfb53d2aa86d3f0777567cb6ca98d4f8164b"
   },
   {
    "bytes": 67720,
@@ -11406,9 +11406,9 @@
    "sha256": "482fcc1c5b6c066865bb833382a99e7709fdbc90deb99e626d78eacd4ae4ab80"
   },
   {
-   "bytes": 402,
+   "bytes": 1922,
    "path": "020_weapon/SniperRifle98.webp",
-   "sha256": "5e23c1b8562a8527a53b0a970ba5bd8ce5d72875e51ea4701333d8f70f4d729a"
+   "sha256": "e0c656dfb8197e5df0e6c26572f46fc63d0b3f98b10fc7125eaeca11003065c4"
   },
   {
    "bytes": 124100,
@@ -11416,9 +11416,9 @@
    "sha256": "48945566a3278fe2c95fc3a0bf269c2ecc624a9b3d76a3717db0e7044670a81b"
   },
   {
-   "bytes": 310,
+   "bytes": 1858,
    "path": "020_weapon/SniperRifle99.webp",
-   "sha256": "000dddbc3aa5dbe9cfd58cff3a7f7ee909e71eb7ecb1385e6400cfc9a5ca634f"
+   "sha256": "039e9d9bef80171b5115da05e02ec74418a5df13acc2de904005aeef61cb7cf7"
   },
   {
    "bytes": 36840,
@@ -16026,9 +16026,9 @@
    "sha256": "0b087ae716c9a72c7c151fe3219f21b901cffdf5535cd8dd8542d4d07be70394"
   },
   {
-   "bytes": 622,
+   "bytes": 1546,
    "path": "060_map/rel_Gravity02_SpaceStation.webp",
-   "sha256": "217e44eb1edbb193f8c3205d7f896137f90cc9c635a4d3922abbd3b79a938877"
+   "sha256": "48bae309d9a59b157b6e0e70ed87493d9a46a86b3a37ef72ecc2674b98e0bcd0"
   },
   {
    "bytes": 291148,
@@ -16266,9 +16266,9 @@
    "sha256": "b04f907d0b089bd5c4333dcf1f42aeab1657c7708c83dd17ebadeb710bab043c"
   },
   {
-   "bytes": 614,
+   "bytes": 1604,
    "path": "060_map/rel_Space02_Station.webp",
-   "sha256": "2b724be77e2ee2a1f07fab55dca7320a9c499fe83038338e0f5e402809bc056f"
+   "sha256": "784fe9eac030c6618c8ab7d8edafae52544d326050283ebfc88b097d9b31a42b"
   },
   {
    "bytes": 297108,
@@ -17406,9 +17406,9 @@
    "sha256": "0b087ae716c9a72c7c151fe3219f21b901cffdf5535cd8dd8542d4d07be70394"
   },
   {
-   "bytes": 622,
+   "bytes": 2622,
    "path": "060_map/rel_zombieSpeed06_station.webp",
-   "sha256": "dea21e3b32bdf2fa5b6c7d82f7bd338fee1ad74e4c750c2f64499218c587f8cd"
+   "sha256": "d5d944c38c37e97a840cfb5df1c161069ee2dafac33384ba351352a14cb169a3"
   },
   {
    "bytes": 290084,
@@ -17561,9 +17561,9 @@
    "sha256": "d5451f6361711c0b4c415c1a347c69e0edd8111f95c3b4ae89add500a2784fb7"
   },
   {
-   "bytes": 378,
+   "bytes": 1180,
    "path": "070_scene/result_Forest_Fall.webp",
-   "sha256": "c9589b1c02c1e314264e6382e2e58fa92282b282373f6340be422fb78ab09495"
+   "sha256": "f291fbafa03073de6eb5801f18ded4aa1f201164b9b016d8453ae27d8e7aa679"
   },
   {
    "bytes": 178764,
@@ -37273,13 +37273,13 @@
   {
    "bytes": 1203,
    "path": "index.json",
-   "sha256": "99e5efb18dd4d587c6020e86287ce1b87e6ab01ac16b0658cdc3ad4ebc947ccf"
+   "sha256": "61fbf6bb1df3900f153e84f7b891ea423c5dde1016a158c61bc861c3e7c90c2e"
   }
  ],
  "game": "bubblefighter",
  "schema": "boomhill-open-assets/manifest/v1",
  "totals": {
-  "bytes": 258318641,
+  "bytes": 258626053,
   "files": 7456,
   "models": 1637
  }

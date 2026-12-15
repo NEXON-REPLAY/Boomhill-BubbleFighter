@@ -1,7 +1,7 @@
 {
  "categories": [
   {
-   "bytes": 86224556,
+   "bytes": 86227478,
    "count": 153,
    "dir": "010_character",
    "id": "3d_character",
@@ -9,7 +9,7 @@
    "title": "캐릭터"
   },
   {
-   "bytes": 62426724,
+   "bytes": 62726498,
    "count": 923,
    "dir": "020_weapon",
    "id": "3d_weapon",
@@ -41,7 +41,7 @@
    "title": "기타 오브젝트"
   },
   {
-   "bytes": 52026035,
+   "bytes": 52029949,
    "count": 123,
    "dir": "060_map",
    "id": "3d_map",
@@ -49,7 +49,7 @@
    "title": "맵"
   },
   {
-   "bytes": 2955277,
+   "bytes": 2956079,
    "count": 19,
    "dir": "070_scene",
    "id": "3d_scene",
