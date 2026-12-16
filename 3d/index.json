@@ -1,7 +1,7 @@
 {
  "categories": [
   {
-   "bytes": 86227478,
+   "bytes": 86229948,
    "count": 153,
    "dir": "010_character",
    "id": "3d_character",
@@ -9,7 +9,7 @@
    "title": "캐릭터"
   },
   {
-   "bytes": 62726498,
+   "bytes": 62726450,
    "count": 923,
    "dir": "020_weapon",
    "id": "3d_weapon",
@@ -17,7 +17,7 @@
    "title": "무기"
   },
   {
-   "bytes": 15300049,
+   "bytes": 15300101,
    "count": 392,
    "dir": "030_item",
    "id": "3d_item",
@@ -25,7 +25,7 @@
    "title": "장비, 아이템"
   },
   {
-   "bytes": 4759170,
+   "bytes": 4762852,
    "count": 11,
    "dir": "040_npc",
    "id": "3d_npc",

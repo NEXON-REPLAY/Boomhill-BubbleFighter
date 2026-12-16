@@ -876,9 +876,9 @@
    "sha256": "7b41f40084e470227e537045c90c34e12631a5351ca0748975c63fdcbf8557e4"
   },
   {
-   "bytes": 304,
+   "bytes": 2774,
    "path": "010_character/NPC_Pig02__Default.webp",
-   "sha256": "105b5df455455d8514dd12184fed401187b5e90740bf33d9042faa7c70792e9a"
+   "sha256": "3011abf0f57bae26ca7de8999396c2889e5d0472034ba5689c856f7585dd6bd0"
   },
   {
    "bytes": 281700,
@@ -2316,9 +2316,9 @@
    "sha256": "13b7ff1edbdb64a79206734e0466c2b9d125c11362c19eda6e551849d2a520f0"
   },
   {
-   "bytes": 2748,
+   "bytes": 2732,
    "path": "020_weapon/Grenade14.webp",
-   "sha256": "f0003bd7a9416589be8b74abf221400f5b1d87a4e3b0948b9f8b8088318d3a40"
+   "sha256": "296c93d538263f336809d966c624c319b6dfc771f666edd18fa36651ea36b673"
   },
   {
    "bytes": 23336,
@@ -2326,9 +2326,9 @@
    "sha256": "13b7ff1edbdb64a79206734e0466c2b9d125c11362c19eda6e551849d2a520f0"
   },
   {
-   "bytes": 2748,
+   "bytes": 2732,
    "path": "020_weapon/Grenade15.webp",
-   "sha256": "f0003bd7a9416589be8b74abf221400f5b1d87a4e3b0948b9f8b8088318d3a40"
+   "sha256": "296c93d538263f336809d966c624c319b6dfc771f666edd18fa36651ea36b673"
   },
   {
    "bytes": 16028,
@@ -2356,9 +2356,9 @@
    "sha256": "13b7ff1edbdb64a79206734e0466c2b9d125c11362c19eda6e551849d2a520f0"
   },
   {
-   "bytes": 2748,
+   "bytes": 2732,
    "path": "020_weapon/Grenade2.webp",
-   "sha256": "f0003bd7a9416589be8b74abf221400f5b1d87a4e3b0948b9f8b8088318d3a40"
+   "sha256": "296c93d538263f336809d966c624c319b6dfc771f666edd18fa36651ea36b673"
   },
   {
    "bytes": 22728,
@@ -13691,9 +13691,9 @@
    "sha256": "08d87de5e3e77b9e4181fbd6f2591b6c4542fcdc4b855e6a7764761ad8bcc1e2"
   },
   {
-   "bytes": 1224,
+   "bytes": 1276,
    "path": "030_item/102100_102114.webp",
-   "sha256": "7a434e503435f7ece01bc7be24bd2ca06fbc5ba90a3b1a43de7fbedaa7b41990"
+   "sha256": "ffaf1a6a99e81e07725ec719a8a517edd17562a7dfc5679f135dacbfbadfd30d"
   },
   {
    "bytes": 75384,
@@ -15376,9 +15376,9 @@
    "sha256": "bff528ec0ccfc8fcfcd8a9a2a87cfdc4564af424a2ecc6d0907c22bd4ffcc1a6"
   },
   {
-   "bytes": 1350,
+   "bytes": 3570,
    "path": "040_npc/BossBear.webp",
-   "sha256": "2c37984e34c32a90a8e7171585a88236a5f541c2ad94ba5bd1f627e3bdb630ce"
+   "sha256": "d1e80dddcbdcfc8c5734b01bb2507cff939ff4e6c7c875c021e47f870793033e"
   },
   {
    "bytes": 105920,
@@ -15406,9 +15406,9 @@
    "sha256": "15a9f5456d8a5cd0bf1c4d87afc22ea6f3a7eb9c7d88d51e7159c3f4d55a4a3d"
   },
   {
-   "bytes": 2300,
+   "bytes": 2278,
    "path": "040_npc/Pig.webp",
-   "sha256": "f98417d83b0196459dddcb2ba0f4991e8a124a80970650390445b0d518df9db6"
+   "sha256": "795bef1266bd810fb5d3b73a2c4ea993c3c37c3f4c5dd1bd128a7f000c79f124"
   },
   {
    "bytes": 677608,
@@ -15426,9 +15426,9 @@
    "sha256": "1e6d582cbf27f88b2db6ec5e757a5c3cc25977ef503e7b8cd27fdcabf73f4ffb"
   },
   {
-   "bytes": 780,
+   "bytes": 2264,
    "path": "040_npc/PigJump.webp",
-   "sha256": "507f57365f63d37a4e938036ee8711d65f1b691c387db4a2bf613a8b2638c1d3"
+   "sha256": "da8db4578dc1e895d33f68678c7d1d088e92f9e67d10befea3054e9de5e20731"
   },
   {
    "bytes": 483284,
@@ -37273,13 +37273,13 @@
   {
    "bytes": 1203,
    "path": "index.json",
-   "sha256": "61fbf6bb1df3900f153e84f7b891ea423c5dde1016a158c61bc861c3e7c90c2e"
+   "sha256": "91ba8dc65b25a39cc6960ca450afcbc80134f5980ac8f8fafaf958349a8bb318"
   }
  ],
  "game": "bubblefighter",
  "schema": "boomhill-open-assets/manifest/v1",
  "totals": {
-  "bytes": 258626053,
+  "bytes": 258632209,
   "files": 7456,
   "models": 1637
  }
