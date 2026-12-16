@@ -1,0 +1,924 @@
+id	name	class	size	triangles	file
+AirStrike	공중폭격탄	throw	1.77 x 3.53 x 3.25	280	020_weapon/AirStrike.glb
+Bazooka	바주카	launcher	12.86 x 5.02 x 4.66	655	020_weapon/Bazooka.glb
+BazookaPVE	바주카-좀비PVE	launcher	12.86 x 5.02 x 4.66	655	020_weapon/BazookaPVE.glb
+BazookaS	바주카-개인전	launcher	12.86 x 5.02 x 4.66	655	020_weapon/BazookaS.glb
+GiantCannon	자이언트 물폭탄	launcher	4.48 x 5.12 x 3.4	654	020_weapon/GiantCannon.glb
+Grenade	프로토 G-13	throw	3.08 x 2.66 x 3.08	512	020_weapon/Grenade.glb
+Grenade10	EIZ 유도물폭탄	throw	3.36 x 3.31 x 3.36	332	020_weapon/Grenade10.glb
+Grenade11	사과 폭탄	throw	3 x 3.33 x 3	204	020_weapon/Grenade11.glb
+Grenade12		throw	3.36 x 3.31 x 3.36	332	020_weapon/Grenade12.glb
+Grenade13	아쿠아뱅E01 매력	throw		536	020_weapon/Grenade13.glb
+Grenade14	아쿠아뱅E01 무제한	throw	2.93 x 3.24 x 3.21	456	020_weapon/Grenade14.glb
+Grenade15		throw	2.93 x 3.24 x 3.21	456	020_weapon/Grenade15.glb
+Grenade17	아쿠아뱅 E00	throw	2.6 x 2.38 x 2.6	110	020_weapon/Grenade17.glb
+Grenade19	눈사람 폭탄	throw	3.13 x 3.53 x 2.86	286	020_weapon/Grenade19.glb
+Grenade2	아쿠아뱅 E01	throw	2.93 x 3.24 x 3.21	456	020_weapon/Grenade2.glb
+Grenade20	드래곤 물폭탄	throw	2.95 x 3.6 x 2.94	354	020_weapon/Grenade20.glb
+Grenade200	좀비-일반	throw	2.96 x 3.06 x 3.21	436	020_weapon/Grenade200.glb
+Grenade201	사탕 폭탄	throw	3.42 x 3.18 x 3.59	172	020_weapon/Grenade201.glb
+Grenade202	송편폭탄	throw	2.01 x 2.66 x 1.42	248	020_weapon/Grenade202.glb
+Grenade203	송편폭탄b	throw	2.01 x 2.66 x 1.42	248	020_weapon/Grenade203.glb
+Grenade204	송편폭탄c	throw	2.01 x 2.66 x 1.42	248	020_weapon/Grenade204.glb
+Grenade21	독주머니 좀비 독폭탄	throw		1	020_weapon/Grenade21.glb
+Grenade22	아쿠아뱅E00+	throw	2.67 x 2.68 x 2.67	174	020_weapon/Grenade22.glb
+Grenade23	크래시뱅 C01	throw	2.24 x 4.35 x 2.34	170	020_weapon/Grenade23.glb
+Grenade24	국경쾌락 E02	throw	2.79 x 3.28 x 2.78	210	020_weapon/Grenade24.glb
+Grenade26	X-MAS 루돌프 물폭탄	throw	3.3 x 3.78 x 3.74	372	020_weapon/Grenade26.glb
+Grenade28	실드캔슬 물폭탄	throw	3.07 x 3.21 x 3.06	334	020_weapon/Grenade28.glb
+Grenade3	아쿠아뱅 E02	throw	3.13 x 4.11 x 3.41	616	020_weapon/Grenade3.glb
+Grenade301	NPC2boss01-grenade	throw	2.9 x 3.63 x 2.89	312	020_weapon/Grenade301.glb
+Grenade3012	너굴탄 L1-2	throw	2.93 x 3.33 x 2.92	165	020_weapon/Grenade3012.glb
+Grenade3013	너굴탄 L1-1	throw	2.93 x 3.33 x 2.92	165	020_weapon/Grenade3013.glb
+Grenade302		throw	2.93 x 3.33 x 2.92	165	020_weapon/Grenade302.glb
+Grenade31	산타선물폭탄	throw	2.54 x 2.62 x 2.52	300	020_weapon/Grenade31.glb
+Grenade310	레드 터렛	throw	3.77 x 3.22 x 3.22	188	020_weapon/Grenade310.glb
+Grenade311	블루 터렛	throw	3.77 x 3.22 x 3.22	188	020_weapon/Grenade311.glb
+Grenade318	해적침공 해적용 지뢰	throw	1.23 x 3.34 x 3.34	116	020_weapon/Grenade318.glb
+Grenade32	농구공물폭탄	throw	2.75 x 3.28 x 2.8	341	020_weapon/Grenade32.glb
+Grenade33	사랑의 폭탄	throw	3.05 x 2.39 x 1.33	271	020_weapon/Grenade33.glb
+Grenade34	케이크 폭탄	throw	3.04 x 2.53 x 2.91	348	020_weapon/Grenade34.glb
+Grenade35	슈퍼 드래곤 물폭탄	throw	2.94 x 4.11 x 2.94	1186	020_weapon/Grenade35.glb
+Grenade36	키스뱅	throw	2.55 x 2.58 x 3.01	496	020_weapon/Grenade36.glb
+Grenade37	야구공 폭탄	throw	3.09 x 3.3 x 3.32	264	020_weapon/Grenade37.glb
+Grenade4	감폭탄	throw	2.96 x 3.06 x 3.21	436	020_weapon/Grenade4.glb
+Grenade40	파우더 뱅	throw	3.01 x 4.16 x 2.98	500	020_weapon/Grenade40.glb
+Grenade41	아쿠아마인 SF02	throw	2.53 x 3.72 x 2.52	268	020_weapon/Grenade41.glb
+Grenade42	크래시뱅 C02	throw	2.88 x 4.34 x 2.52	418	020_weapon/Grenade42.glb
+Grenade43	클랜전용 폭탄(더미)	throw	2.86 x 4.02 x 2.19	734	020_weapon/Grenade43.glb
+Grenade44	파우더뱅 F02	throw	2.72 x 3.55 x 2.72	336	020_weapon/Grenade44.glb
+Grenade45	치료물약	throw	1.54 x 3.17 x 1.5	52	020_weapon/Grenade45.glb
+Grenade46	부비트랩	throw	1.76 x 5.76 x 1.55	114	020_weapon/Grenade46.glb
+Grenade49	눈싸움용눈폭탄	throw	2.67 x 2.68 x 2.68	120	020_weapon/Grenade49.glb
+Grenade5	스티키뱅	throw	3.42 x 3.31 x 3.2	532	020_weapon/Grenade5.glb
+Grenade50	눈싸움용물폭탄	throw	3 x 3.27 x 3	264	020_weapon/Grenade50.glb
+Grenade51	고스트마인 G01	throw	1.95 x 3.71 x 3.64	174	020_weapon/Grenade51.glb
+Grenade52	아쿠아뱅E03	throw	2.93 x 3.13 x 2.93	480	020_weapon/Grenade52.glb
+Grenade54	폭탄가방	throw	2.43 x 3.17 x 2.05	176	020_weapon/Grenade54.glb
+Grenade55	상어 고무 물폭탄	throw	2.82 x 3.2 x 2.81	268	020_weapon/Grenade55.glb
+Grenade56	변신물약	throw	2.54 x 3.62 x 2.54	188	020_weapon/Grenade56.glb
+Grenade57	고스트물약	throw	2.84 x 3.78 x 2.82	76	020_weapon/Grenade57.glb
+Grenade58		throw	3.43 x 2.81 x 2.85	906	020_weapon/Grenade58.glb
+Grenade59	투탑 크래시뱅C02	throw	4.41 x 4.55 x 4.72	1603	020_weapon/Grenade59.glb
+Grenade6	아쿠아마인 M01	throw	1.23 x 3.34 x 3.34	116	020_weapon/Grenade6.glb
+Grenade60	아쿠아뱅 E02	throw	4.95 x 4.42 x 4.19	1996	020_weapon/Grenade60.glb
+Grenade61	케피 샤크탱탱볼	throw	5.07 x 4.14 x 4.49	906	020_weapon/Grenade61.glb
+Grenade63	홍시폭탄E02	throw	3.12 x 2.76 x 2.94	450	020_weapon/Grenade63.glb
+Grenade64	해적 대침공 폭탄	throw	2.9 x 3.63 x 2.89	312	020_weapon/Grenade64.glb
+Grenade65	레드 기프트뱅	throw	2.53 x 2.62 x 2.53	300	020_weapon/Grenade65.glb
+Grenade67	슈퍼메디팩	throw	1.54 x 3.16 x 1.5	52	020_weapon/Grenade67.glb
+Grenade68	BNB물폭탄	throw	2.93 x 3.2 x 2.93	264	020_weapon/Grenade68.glb
+Grenade69	광복절 기념 폭탄	throw	2.77 x 2.91 x 2.42	239	020_weapon/Grenade69.glb
+Grenade7	아쿠아마인 SF01	throw	2.46 x 3.72 x 2.46	158	020_weapon/Grenade7.glb
+Grenade8	아쿠아마인 M03	throw	2.46 x 3.72 x 2.46	158	020_weapon/Grenade8.glb
+Grenade9	야구공 폭탄	throw	2.88 x 3.33 x 2.91	307	020_weapon/Grenade9.glb
+Hammer	연습 뿅망치	melee	5.47 x 7.53 x 3.32	270	020_weapon/Hammer.glb
+Hammer100	다람쥐 돌진	melee	3.08 x 9.81 x 0.92	722	020_weapon/Hammer100.glb
+Hammer103	너구리 나무칼L1-1	melee	3.18 x 8.77 x 2.17	234	020_weapon/Hammer103.glb
+Hammer1032	너구리 나무칼L1-2	melee	3.18 x 8.77 x 2.17	234	020_weapon/Hammer1032.glb
+Hammer1033	너구리 나무칼L1-3	melee	3.18 x 8.77 x 2.17	234	020_weapon/Hammer1033.glb
+Hammer104	캡틴쉐도우 망치	melee	5.57 x 8.81 x 3.31	1400	020_weapon/Hammer104.glb
+Hammer105	금수저 뿅망치	melee	1.82 x 8.11 x 2.78	528	020_weapon/Hammer105.glb
+Hammer107	인피니티 해머	melee	5.28 x 6.72 x 2.35	2556	020_weapon/Hammer107.glb
+Hammer108	버블컵 트로피 망치	melee	5.46 x 9.87 x 1.61	1166	020_weapon/Hammer108.glb
+Hammer109	파이팅 막대풍선	melee	2.29 x 9.77 x 0.97	778	020_weapon/Hammer109.glb
+Hammer110	축구대전블루바톤	melee	1.55 x 4.4 x 0.79	28	020_weapon/Hammer110.glb
+Hammer111	축구대전레드바톤	melee	1.55 x 4.4 x 0.79	28	020_weapon/Hammer111.glb
+Hammer113	좀비킹 망치	melee	5.51 x 7.68 x 3.52	1954	020_weapon/Hammer113.glb
+Hammer114	냥냥우산 뿅망치	melee	2.67 x 11.36 x 2.53	976	020_weapon/Hammer114.glb
+Hammer115	커맨더호크 해머	melee	6.57 x 8.39 x 3.91	2134	020_weapon/Hammer115.glb
+Hammer116	커맨더다크 해머	melee	7.11 x 9.04 x 3.81	2282	020_weapon/Hammer116.glb
+Hammer13	초콜렛 뿅망치	melee	6.29 x 8.62 x 1.65	224	020_weapon/Hammer13.glb
+Hammer14	삼지창1	melee	4.9 x 11.01 x 2.15	534	020_weapon/Hammer14.glb
+Hammer15	삼지창2	melee	4.9 x 11.01 x 2.15	534	020_weapon/Hammer15.glb
+Hammer16	너굴단 나무칼	melee	3.16 x 8.77 x 2.17	234	020_weapon/Hammer16.glb
+Hammer17	인더스트 뿅망치	melee	5.89 x 7.64 x 3.85	158	020_weapon/Hammer17.glb
+Hammer18	코튼 버블샷 해머	melee	6.44 x 7.71 x 3.89	444	020_weapon/Hammer18.glb
+Hammer19	세이버 임팩트 해머	melee	6.51 x 7.94 x 3.14	450	020_weapon/Hammer19.glb
+Hammer2	버블헤드 뿅망치	melee	7.07 x 7.81 x 5.48	416	020_weapon/Hammer2.glb
+Hammer20	도레미 종망치 <낮은 도>	melee	5.09 x 7.78 x 5.11	400	020_weapon/Hammer20.glb
+Hammer200	좀비 망치	melee		46	020_weapon/Hammer200.glb
+Hammer201	좀비 망치(좀비니)	melee	7.7 x 8.63 x 4.8	282	020_weapon/Hammer201.glb
+Hammer203	돼지 주머니	melee	4.89 x 4.87 x 7.68	326	020_weapon/Hammer203.glb
+Hammer204	워킹좀비망치	melee	3.88 x 10.11 x 4.11	219	020_weapon/Hammer204.glb
+Hammer205	몸빵좀비	melee	8 x 21.62 x 8	324	020_weapon/Hammer205.glb
+Hammer206	좀비보스 망치-레벨1	melee		46	020_weapon/Hammer206.glb
+Hammer209	서큐버스 낫	melee	16.34 x 22.98 x 2.17	1158	020_weapon/Hammer209.glb
+Hammer21	도레미 종망치 <레>	melee	5.09 x 7.78 x 5.11	400	020_weapon/Hammer21.glb
+Hammer210	서큐버스 낫(피버)	melee	16.34 x 22.98 x 2.17	1158	020_weapon/Hammer210.glb
+Hammer211	좀비니1 망치	melee	4.75 x 7.13 x 2.52	136	020_weapon/Hammer211.glb
+Hammer212	제이쑨 망치	melee	6.76 x 9.2 x 4.72	1896	020_weapon/Hammer212.glb
+Hammer213	좀비니5 망치	melee		8	020_weapon/Hammer213.glb
+Hammer22	도레미 종망치 <미>	melee	5.09 x 7.78 x 5.11	400	020_weapon/Hammer22.glb
+Hammer23	도레미 종망치 <파>	melee	5.09 x 7.78 x 5.11	400	020_weapon/Hammer23.glb
+Hammer24	도레미 종망치 <솔>	melee	5.09 x 7.78 x 5.11	400	020_weapon/Hammer24.glb
+Hammer25	도레미 종망치 <라>	melee	5.09 x 7.78 x 5.11	400	020_weapon/Hammer25.glb
+Hammer26	도레미 종망치 <시>	melee	5.09 x 7.78 x 5.11	400	020_weapon/Hammer26.glb
+Hammer27	도레미 종망치 <높은 도>	melee	5.09 x 7.78 x 5.11	400	020_weapon/Hammer27.glb
+Hammer28	드래곤 해머	melee	5.44 x 7.09 x 3.33	498	020_weapon/Hammer28.glb
+Hammer29	붐힐 스쿨짱 뚫어뻥	melee	4.65 x 7.15 x 4.67	290	020_weapon/Hammer29.glb
+Hammer3	꽃망치	melee	5.53 x 9.14 x 5.65	641	020_weapon/Hammer3.glb
+Hammer30	레드 인더스트 뿅망치	melee	4.78 x 7.65 x 3.42	158	020_weapon/Hammer30.glb
+Hammer31	그린 인더스트 뿅망치	melee	4.78 x 7.65 x 3.42	158	020_weapon/Hammer31.glb
+Hammer32	인더스트 뿅망치-2	melee	4.78 x 7.65 x 3.42	158	020_weapon/Hammer32.glb
+Hammer33	인더스트 뿅망치-3	melee	4.78 x 7.65 x 3.42	158	020_weapon/Hammer33.glb
+Hammer34	인더스트 뿅망치-4	melee	4.78 x 7.65 x 3.42	158	020_weapon/Hammer34.glb
+Hammer35	절구망치	melee	4.29 x 13.49 x 3.4	176	020_weapon/Hammer35.glb
+Hammer36	드래곤 해머 HC	melee	5.54 x 7.35 x 3.31	722	020_weapon/Hammer36.glb
+Hammer37	워킹좀비 삽	melee	3.89 x 10.11 x 4.12	219	020_weapon/Hammer37.glb
+Hammer38	몸빵 좀비 망치	melee	5.38 x 11.23 x 5.38	324	020_weapon/Hammer38.glb
+Hammer39	아누비스 망치	melee	4.5 x 10.31 x 2.41	470	020_weapon/Hammer39.glb
+Hammer4	버닝헤드 뿅망치	melee	5.71 x 7.52 x 4.48	374	020_weapon/Hammer4.glb
+Hammer41	하트 커플 망치	melee	6 x 8.23 x 2.5	272	020_weapon/Hammer41.glb
+Hammer42	언월도	melee	3.24 x 10.55 x 2.02	752	020_weapon/Hammer42.glb
+Hammer43	어린왕자 별망치	melee	4.16 x 9.38 x 0.88	314	020_weapon/Hammer43.glb
+Hammer44	앨리스 홍학 망치	melee	5.45 x 9.52 x 3.47	884	020_weapon/Hammer44.glb
+Hammer45	대나무 뿅망치	melee	6.42 x 7.54 x 2.75	258	020_weapon/Hammer45.glb
+Hammer47	장미 뿅망치	melee	5.23 x 8.21 x 2.28	190	020_weapon/Hammer47.glb
+Hammer48	나는 오동나무 뿅망치	melee	6.06 x 9.5 x 3.43	332	020_weapon/Hammer48.glb
+Hammer5	마비니 뿅망치	melee	6.81 x 8.42 x 4.88	158	020_weapon/Hammer5.glb
+Hammer50	복어 뿅망치	melee	6.62 x 9.35 x 4.79	1110	020_weapon/Hammer50.glb
+Hammer52	우산 뿅망치	melee	5.61 x 12.03 x 5.62	264	020_weapon/Hammer52.glb
+Hammer53	곤봉 뿅망치	melee	2.72 x 12.69 x 1.79	240	020_weapon/Hammer53.glb
+Hammer54	BF슈터즈 빅토리 뿅망치	melee	2.75 x 11.98 x 2.39	96	020_weapon/Hammer54.glb
+Hammer55	수능대박 삼지창	melee	4.9 x 11.01 x 2.15	534	020_weapon/Hammer55.glb
+Hammer56	스네이크 뿅망치	melee	5.12 x 8.95 x 5.85	850	020_weapon/Hammer56.glb
+Hammer58	블루 바톤	melee	2.22 x 6.28 x 1.12	28	020_weapon/Hammer58.glb
+Hammer59	레드 바톤	melee	2.22 x 6.28 x 1.12	28	020_weapon/Hammer59.glb
+Hammer6	파인애플 뿅망치	melee	6.78 x 7.03 x 4.02	333	020_weapon/Hammer6.glb
+Hammer61	캡틴크로우 뿅망치	melee	6.23 x 8.5 x 3.08	1062	020_weapon/Hammer61.glb
+Hammer62	낚시대	melee	1.69 x 12.2 x 0.58	36	020_weapon/Hammer62.glb
+Hammer63	로두마니 갈고리	melee	3.41 x 8.81 x 3.51	230	020_weapon/Hammer63.glb
+Hammer64	크리스마스 뿅망치	melee	3.66 x 10.5 x 0.74	144	020_weapon/Hammer64.glb
+Hammer65	낚시대UP	melee	3.29 x 14.15 x 3.62	298	020_weapon/Hammer65.glb
+Hammer66	물고기 등불 망치	melee	5.46 x 13 x 2.61	504	020_weapon/Hammer66.glb
+Hammer67	캡틴 스컬 해머	melee	6.16 x 8.04 x 3.67	916	020_weapon/Hammer67.glb
+Hammer68	우가우가 망치	melee	4.34 x 8.02 x 4.35	166	020_weapon/Hammer68.glb
+Hammer69	코튼 버블샷 해머HC	melee	6.27 x 8.17 x 4.08	856	020_weapon/Hammer69.glb
+Hammer7	아이언마이트	melee	5.56 x 7.44 x 4.64	536	020_weapon/Hammer7.glb
+Hammer70	세이버 임팩트 해머HC	melee	6.77 x 8.52 x 3.19	412	020_weapon/Hammer70.glb
+Hammer71	참치캔 뿅망치	melee	4.45 x 8.25 x 2.7	364	020_weapon/Hammer71.glb
+Hammer72	작살 뿅망치	melee	2.03 x 8.53 x 0.89	490	020_weapon/Hammer72.glb
+Hammer73	몽당연필 뿅망치	melee	5.02 x 6.51 x 2.41	280	020_weapon/Hammer73.glb
+Hammer74	저팔계 쇠스랑	melee	3.64 x 7.94 x 6.25	386	020_weapon/Hammer74.glb
+Hammer75	글로리 해머	melee	4.67 x 9.13 x 4.4	784	020_weapon/Hammer75.glb
+Hammer76	골드 매직바늘 뿅망치	melee	4.31 x 7.99 x 2.2	224	020_weapon/Hammer76.glb
+Hammer77	우든 뿅망치(생존)	melee	5.27 x 7.14 x 3.01	182	020_weapon/Hammer77.glb
+Hammer78	카키 뿅망치(생존)	melee	5.37 x 7.39 x 3.11	332	020_weapon/Hammer78.glb
+Hammer79	백기망치	melee	6.21 x 9.75 x 0.76	68	020_weapon/Hammer79.glb
+Hammer8	절구망치	melee	4.29 x 13.49 x 3.4	176	020_weapon/Hammer8.glb
+Hammer80	회복키트	melee	5.76 x 4.06 x 3.52	104	020_weapon/Hammer80.glb
+Hammer81	멜로디 치킨 뿅망치	melee	4.23 x 8.24 x 3.62	728	020_weapon/Hammer81.glb
+Hammer82	아이스워터멜론 뿅망치	melee	4.2 x 8.26 x 1.35	114	020_weapon/Hammer82.glb
+Hammer85	발키리 해머	melee	4.78 x 10.38 x 4.78	630	020_weapon/Hammer85.glb
+Hammer89	삼장법사 뿅망치	melee	5.06 x 11.48 x 1.67	698	020_weapon/Hammer89.glb
+Hammer90	콜라캔 뿅망치	melee	3.42 x 8.15 x 3.37	354	020_weapon/Hammer90.glb
+Hammer91	드라큘라 소드	melee	4 x 9.84 x 1.05	662	020_weapon/Hammer91.glb
+Hammer93	왕자의 라켓	melee	3.5 x 10.19 x 3.54	436	020_weapon/Hammer93.glb
+Hammer94	근두운 뿅망치	melee	3.07 x 10.36 x 1.09	404	020_weapon/Hammer94.glb
+Hammer96	꽥꽥이 뿅망치 HC	melee	4.37 x 7.56 x 3.84	1040	020_weapon/Hammer96.glb
+Hammer97	딸기봉봉 우산망치	melee	2.55 x 9.44 x 2.7	502	020_weapon/Hammer97.glb
+Hammer98	아이스죠스 뿅망치	melee	4.5 x 9.75 x 5.31	612	020_weapon/Hammer98.glb
+Hammer99	도깨비 백운검	melee	3.08 x 9.81 x 0.92	722	020_weapon/Hammer99.glb
+Machinegun	머신건	machinegun	16.18 x 7.61 x 12.13	1030	020_weapon/Machinegun.glb
+Machinegun02	좀비PVE머신건	machinegun	16.18 x 7.61 x 12.13	1030	020_weapon/Machinegun02.glb
+Machinegun04	초능력전염력포	machinegun	10.08 x 4.71 x 4.69	1536	020_weapon/Machinegun04.glb
+Machinegun05	머신건	machinegun	10.97 x 5.55 x 4.96	1550	020_weapon/Machinegun05.glb
+Pistol	연습 피스톨	pistol	4.32 x 3.19 x 1.88	361	020_weapon/Pistol.glb
+Pistol1	연습 피스톨 L2	pistol	4.32 x 3.41 x 1.93	375	020_weapon/Pistol1.glb
+Pistol10	브루트 피스톨 L2	pistol	5.78 x 4.17 x 2.88	650	020_weapon/Pistol10.glb
+Pistol100	캡틴 쉐도우 피스톨	pistol	6.27 x 3.82 x 2.11	1266	020_weapon/Pistol100.glb
+Pistol102	코튼 피스톨 L4 HC	pistol	5.49 x 4.3 x 2.42	1178	020_weapon/Pistol102.glb
+Pistol103	컴뱃 피스톨 HC	pistol	5.76 x 3.89 x 1.34	794	020_weapon/Pistol103.glb
+Pistol104	코튼 피스톨 L4 MC	pistol	5.49 x 4.3 x 2.42	1178	020_weapon/Pistol104.glb
+Pistol105	세이버 피스톨 S4 HC	pistol	5.74 x 3.74 x 1.84	803	020_weapon/Pistol105.glb
+Pistol106	세이버 피스톨 S4 MC	pistol	5.74 x 3.74 x 1.84	803	020_weapon/Pistol106.glb
+Pistol107	버스트 피스톨 L4 MC	pistol	6.3 x 4.49 x 2.14	1194	020_weapon/Pistol107.glb
+Pistol108	브루트 피스톨 L4	pistol	5.74 x 3.8 x 2.01	809	020_weapon/Pistol108.glb
+Pistol11	세이버 피스톨 S1	pistol	5.26 x 3.42 x 2.88	506	020_weapon/Pistol11.glb
+Pistol110	브루트 피스톨 L4 MC	pistol	5.74 x 3.8 x 2.01	809	020_weapon/Pistol110.glb
+Pistol111	버스트 피스톨 L4	pistol	6.3 x 4.49 x 2.14	1194	020_weapon/Pistol111.glb
+Pistol112	리볼버 피스톨 L4 HC	pistol	5.48 x 4.06 x 2.05	914	020_weapon/Pistol112.glb
+Pistol113	리볼버 피스톨 L4 MC	pistol	5.48 x 4.06 x 2.05	914	020_weapon/Pistol113.glb
+Pistol114	골든 퍼피 피스톨 HC	pistol	4.97 x 3.64 x 2.78	1108	020_weapon/Pistol114.glb
+Pistol115	연습 피스톨 L4	pistol	5.28 x 3.18 x 2.42	912	020_weapon/Pistol115.glb
+Pistol116	슈팅스타 피스톨 L4 HC	pistol	5.43 x 3.68 x 2.08	1082	020_weapon/Pistol116.glb
+Pistol117	블레이드 피스톨 L4 HC	pistol	5.45 x 3.7 x 2.26	1484	020_weapon/Pistol117.glb
+Pistol118	인피니티 피스톨 L4 HC	pistol	5.69 x 3.81 x 1.47	2086	020_weapon/Pistol118.glb
+Pistol119	이탈리안 피스톨 L4 HC	pistol	5.78 x 4.18 x 1.88	1796	020_weapon/Pistol119.glb
+Pistol12	세이버 피스톨 S2	pistol	5.64 x 3.41 x 2.91	860	020_weapon/Pistol12.glb
+Pistol120	코튼 피스톨 L4 S	pistol	5.49 x 4.3 x 2.42	1178	020_weapon/Pistol120.glb
+Pistol121	세이버 피스톨 S4 S	pistol	5.74 x 3.74 x 1.84	803	020_weapon/Pistol121.glb
+Pistol122	버스트 피스톨 L4 S	pistol	6.3 x 4.49 x 2.14	1194	020_weapon/Pistol122.glb
+Pistol123	브루트 피스톨 L4 S	pistol	5.74 x 3.8 x 2.01	809	020_weapon/Pistol123.glb
+Pistol124	리볼버 피스톨 L4 S	pistol	5.48 x 4.06 x 2.05	914	020_weapon/Pistol124.glb
+Pistol125	메가샤크 피스톨 L4 HC	pistol	5.95 x 3.84 x 2.37	1002	020_weapon/Pistol125.glb
+Pistol126	플래닛 피스톨 L4 HC	pistol	6.15 x 4.08 x 2.68	1679	020_weapon/Pistol126.glb
+Pistol127	타임슬립 리볼버 피스톨 L4 HC	pistol	6.15 x 4.43 x 2.67	1866	020_weapon/Pistol127.glb
+Pistol128	데인저울프 피스톨 L4 HC	pistol	5.77 x 4.58 x 2.54	1880	020_weapon/Pistol128.glb
+Pistol129	시티캅 피스톨 L4 HC	pistol	5.83 x 3.89 x 1.82	1804	020_weapon/Pistol129.glb
+Pistol13	코튼 피스톨 L2 HC	pistol	5.33 x 4.63 x 2.78	589	020_weapon/Pistol13.glb
+Pistol130	커맨더호크 피스톨 L4 HC	pistol	5.48 x 3.74 x 1.81	3358	020_weapon/Pistol130.glb
+Pistol131	캡틴옥토 피스톨 L4 HC	pistol	6.47 x 5.14 x 2.57	2355	020_weapon/Pistol131.glb
+Pistol132	엔틱 보우 피스톨 L4 HC	pistol	5.57 x 4.56 x 2.85	2536	020_weapon/Pistol132.glb
+Pistol133	스윔덕 피스톨	pistol	4.74 x 4.59 x 3.02	1790	020_weapon/Pistol133.glb
+Pistol134	커맨더다크 피스톨	pistol	5.35 x 3.84 x 1.82	1653	020_weapon/Pistol134.glb
+Pistol135	폭주기관차 피스톨 L4HC	pistol	5.75 x 4.12 x 2.17	2848	020_weapon/Pistol135.glb
+Pistol136	로두마니 피스톨 L4HC	pistol	5.88 x 3.57 x 1.93	870	020_weapon/Pistol136.glb
+Pistol137	캡틴스컬 피스톨 L4HC	pistol	5.06 x 3.74 x 2.04	1012	020_weapon/Pistol137.glb
+Pistol138	다크 랩터 피스톨 L4HC	pistol	5.11 x 3.62 x 1.64	564	020_weapon/Pistol138.glb
+Pistol139	코튼 피스톨 L5	pistol	5.46 x 4.72 x 2.4	1594	020_weapon/Pistol139.glb
+Pistol14	드래곤 피스톨 L1	pistol	4.92 x 3.71 x 2.32	540	020_weapon/Pistol14.glb
+Pistol140	버스트 피스톨 L5	pistol	6.44 x 4.45 x 3.66	1396	020_weapon/Pistol140.glb
+Pistol141	세이버 피스톨 L5	pistol	5.75 x 4.24 x 1.88	1200	020_weapon/Pistol141.glb
+Pistol142	브루트 피스톨 L5	pistol	5.84 x 4.1 x 2.13	1645	020_weapon/Pistol142.glb
+Pistol15	코튼 피스톨 L1 매력	pistol	5.38 x 4.33 x 2.65	441	020_weapon/Pistol15.glb
+Pistol16	버스트 피스톨 L1 매력	pistol	4.32 x 3.19 x 1.88	361	020_weapon/Pistol16.glb
+Pistol17	리볼버 피스톨 R1 매력	pistol	4.32 x 3.19 x 1.88	361	020_weapon/Pistol17.glb
+Pistol18	브루트 피스톨 L1 매력	pistol	4.32 x 3.19 x 1.88	361	020_weapon/Pistol18.glb
+Pistol19	세이버 피스톨 S1 매력	pistol	4.32 x 3.19 x 1.88	361	020_weapon/Pistol19.glb
+Pistol2	밸런스 피스톨	pistol	5.28 x 4.98 x 3.5	413	020_weapon/Pistol2.glb
+Pistol20	랩터 피스톨	pistol	5.12 x 3.61 x 1.64	558	020_weapon/Pistol20.glb
+Pistol21	해적왕 캡틴스컬 피스톨	pistol	5.06 x 3.74 x 2.04	1012	020_weapon/Pistol21.glb
+Pistol23	코튼 피스톨 L3	pistol	5.66 x 4.67 x 2.68	1022	020_weapon/Pistol23.glb
+Pistol24	코튼 피스톨 L3 HC	pistol	5.66 x 4.67 x 2.68	1022	020_weapon/Pistol24.glb
+Pistol25	버스트 피스톨 L3	pistol	6.06 x 4.91 x 2.3	576	020_weapon/Pistol25.glb
+Pistol26	브루트 피스톨 L3	pistol	6 x 4.33 x 2.88	780	020_weapon/Pistol26.glb
+Pistol27	세이버 피스톨 S3	pistol	5.73 x 3.48 x 2.95	697	020_weapon/Pistol27.glb
+Pistol28	캡틴스컬 레전드 피스톨	pistol	5.06 x 3.74 x 2.04	1012	020_weapon/Pistol28.glb
+Pistol29	코튼 피스톨 L2 HC	pistol	5.33 x 4.63 x 2.78	589	020_weapon/Pistol29.glb
+Pistol3	코튼 피스톨 L1	pistol	5.38 x 4.33 x 2.65	441	020_weapon/Pistol3.glb
+Pistol30	코튼 피스톨 L2 레드	pistol	5.32 x 4.63 x 2.78	589	020_weapon/Pistol30.glb
+Pistol308	버스트 피스톨 L2 레드	pistol	5.47 x 4.9 x 2.28	515	020_weapon/Pistol308.glb
+Pistol309	버스트 피스톨 L2 HC	pistol	5.47 x 4.9 x 2.28	515	020_weapon/Pistol309.glb
+Pistol31	코튼 피스톨 L2 블루	pistol	5.33 x 4.64 x 2.78	589	020_weapon/Pistol31.glb
+Pistol310		pistol	5.07 x 3.73 x 2.04	1012	020_weapon/Pistol310.glb
+Pistol32	코튼 피스톨 L2 골드	pistol	5.33 x 4.63 x 2.78	589	020_weapon/Pistol32.glb
+Pistol33	세이버 피스톨 S2 레드	pistol	5.65 x 3.41 x 2.91	770	020_weapon/Pistol33.glb
+Pistol34	세이버 피스톨 S2 블루	pistol	5.65 x 3.41 x 2.91	770	020_weapon/Pistol34.glb
+Pistol35	세이버 피스톨 S2 골드	pistol	5.65 x 3.41 x 2.92	770	020_weapon/Pistol35.glb
+Pistol36	세이버 피스톨 S2 HC	pistol	5.65 x 3.41 x 2.92	770	020_weapon/Pistol36.glb
+Pistol37	브루트 피스톨 L3 HC	pistol	6.01 x 4.33 x 2.88	780	020_weapon/Pistol37.glb
+Pistol38	랩터 피스톨	pistol	5.12 x 3.61 x 1.64	558	020_weapon/Pistol38.glb
+Pistol39	버스트 피스톨 L3 HC	pistol	6.05 x 4.91 x 2.31	576	020_weapon/Pistol39.glb
+Pistol4	버스트 피스톨 L1	pistol	4.97 x 5.4 x 1.88	429	020_weapon/Pistol4.glb
+Pistol40	세이버 피스톨 S3 HC	pistol	5.71 x 3.51 x 2.96	697	020_weapon/Pistol40.glb
+Pistol41	브루트 피스톨 L2 HC	pistol	5.77 x 4.17 x 2.88	650	020_weapon/Pistol41.glb
+Pistol42	드래곤 피스톨	pistol	4.9 x 3.91 x 2.32	676	020_weapon/Pistol42.glb
+Pistol43	슈퍼 드래곤 피스톨	pistol	5.07 x 3.96 x 2.58	986	020_weapon/Pistol43.glb
+Pistol5	리볼버 피스톨 R1	pistol	5.39 x 3.53 x 2	464	020_weapon/Pistol5.glb
+Pistol50	슈팅스타 피스톨 HC	pistol	5.41 x 3.93 x 3.29	644	020_weapon/Pistol50.glb
+Pistol51	해적왕 캡틴스컬 피스톨G	pistol	5.41 x 3.93 x 3.29	644	020_weapon/Pistol51.glb
+Pistol52	데빌 피스톨 HC	pistol	4.83 x 4.57 x 6.99	916	020_weapon/Pistol52.glb
+Pistol59	코튼 피스톨 L3 HC 골드	pistol	5.65 x 4.67 x 2.73	1022	020_weapon/Pistol59.glb
+Pistol6	브루트 피스톨 L1	pistol	5.24 x 4.03 x 2.26	492	020_weapon/Pistol6.glb
+Pistol62	버스트 피스톨 L3 MC	pistol	6.05 x 4.91 x 2.3	576	020_weapon/Pistol62.glb
+Pistol63	버스트 피스톨 L3 HC 골드	pistol	6.06 x 4.92 x 2.33	598	020_weapon/Pistol63.glb
+Pistol64	브루트 피스톨 L3 HC 골드	pistol	6.01 x 4.33 x 2.88	780	020_weapon/Pistol64.glb
+Pistol65	브루트 피스톨 L3 MC	pistol	6.01 x 4.33 x 2.88	780	020_weapon/Pistol65.glb
+Pistol66	세이버 피스톨 S3 HC 골드	pistol	5.71 x 3.49 x 2.95	697	020_weapon/Pistol66.glb
+Pistol67	세이버 피스톨 S3 MC	pistol	5.71 x 3.51 x 2.96	697	020_weapon/Pistol67.glb
+Pistol68	코튼 피스톨 L3 MC	pistol	5.66 x 4.67 x 2.72	1022	020_weapon/Pistol68.glb
+Pistol69	캡틴크로우 레전드 피스톨	pistol	6.18 x 4.13 x 2.17	1474	020_weapon/Pistol69.glb
+Pistol7	코튼 피스톨 L2	pistol	5.33 x 4.63 x 2.67	475	020_weapon/Pistol7.glb
+Pistol70	리볼버 피스톨 R3	pistol	5.93 x 4.24 x 2.46	868	020_weapon/Pistol70.glb
+Pistol73	리볼버 피스톨 R3 HC	pistol	5.93 x 4.24 x 2.46	868	020_weapon/Pistol73.glb
+Pistol74	리볼버 피스톨 R3 MC	pistol	5.93 x 4.24 x 2.46	868	020_weapon/Pistol74.glb
+Pistol75	리볼버 피스톨 R3 HC 골드	pistol	5.93 x 4.24 x 2.46	868	020_weapon/Pistol75.glb
+Pistol76	연습 피스톨 L3	pistol	5.14 x 3.98 x 1.83	427	020_weapon/Pistol76.glb
+Pistol77	랩터 피스톨 HC	pistol	5.11 x 3.62 x 1.64	564	020_weapon/Pistol77.glb
+Pistol79	슈퍼 드래곤 피스톨 플래티넘(기존)	pistol	5.12 x 3.95 x 2.62	977	020_weapon/Pistol79.glb
+Pistol8	버스트 피스톨 L2	pistol	5.47 x 4.9 x 2.28	515	020_weapon/Pistol8.glb
+Pistol80	로두마니 피스톨 HC	pistol	5.88 x 3.57 x 1.93	870	020_weapon/Pistol80.glb
+Pistol81	오동나무 피스톨	pistol	5.84 x 4.97 x 2.98	1150	020_weapon/Pistol81.glb
+Pistol82	해바라기 피스톨	pistol	5.15 x 4.65 x 4.46	908	020_weapon/Pistol82.glb
+Pistol83	호리병 피스톨	pistol	5.63 x 3.85 x 2.77	1150	020_weapon/Pistol83.glb
+Pistol84	이블에그 피스톨	pistol	5.61 x 4.25 x 4.59	767	020_weapon/Pistol84.glb
+Pistol85	엔지니어 피스톨	pistol	6.04 x 4.78 x 2.47	941	020_weapon/Pistol85.glb
+Pistol87	새벽종 피스톨	pistol	5.65 x 4.13 x 2.12	1508	020_weapon/Pistol87.glb
+Pistol88	스팅거 피스톨	pistol	6.28 x 4.21 x 1.64	932	020_weapon/Pistol88.glb
+Pistol89	좀비콩 피스톨	pistol	5.79 x 5.57 x 5.29	1278	020_weapon/Pistol89.glb
+Pistol9	리볼버 피스톨 R2	pistol	5.91 x 3.97 x 2.3	734	020_weapon/Pistol9.glb
+Pistol90	리볼버 피스톨 S	pistol	5.93 x 4.24 x 2.46	868	020_weapon/Pistol90.glb
+Pistol91	코튼 피스톨 S	pistol	5.63 x 4.63 x 2.75	1022	020_weapon/Pistol91.glb
+Pistol92	브루트 피스톨 S	pistol	6.01 x 4.33 x 2.88	780	020_weapon/Pistol92.glb
+Pistol93	세이버 피스톨 S	pistol	5.71 x 3.49 x 2.95	697	020_weapon/Pistol93.glb
+Pistol94	버스트 피스톨 S	pistol	6.05 x 4.9 x 2.31	576	020_weapon/Pistol94.glb
+Pistol95	발키리 피스톨	pistol	5.84 x 4.18 x 1.82	589	020_weapon/Pistol95.glb
+Pistol96	헤르메스 피스톨 HC	pistol	5.98 x 4.14 x 3.58	812	020_weapon/Pistol96.glb
+Pistol97	병아리 폭죽 피스톨 HC	pistol	4.99 x 5.68 x 3.39	762	020_weapon/Pistol97.glb
+Pistol98	피우피우 피스톨	pistol	5.55 x 4.08 x 1.91	484	020_weapon/Pistol98.glb
+Pistol99	근두운 피스톨 HC	pistol	5.82 x 4.41 x 3.1	690	020_weapon/Pistol99.glb
+Rifle	연습 라이플	rifle	6.76 x 3.25 x 1.74	429	020_weapon/Rifle.glb
+Rifle1	연습 라이플 L2	rifle	7.01 x 3.81 x 1.9	511	020_weapon/Rifle1.glb
+Rifle10	브루트 라이플 L2	rifle	7.94 x 4.83 x 2.87	580	020_weapon/Rifle10.glb
+Rifle100	펌킨 라이플 HC	rifle	8.05 x 4.41 x 4.08	1510	020_weapon/Rifle100.glb
+Rifle101	너구리 라이플 L1_너구리용	rifle	8.2 x 4.74 x 3.47	664	020_weapon/Rifle101.glb
+Rifle1012	라쿤 라이플 L1-2	rifle	8.2 x 4.74 x 3.47	664	020_weapon/Rifle1012.glb
+Rifle1013	라쿤 라이플 L1-3	rifle	8.2 x 4.74 x 3.47	664	020_weapon/Rifle1013.glb
+Rifle104	너구리 라이플 L1_유저용	rifle	8.44 x 5.85 x 3.47	940	020_weapon/Rifle104.glb
+Rifle105	헥사곤 라이플HC	rifle	7.99 x 4.82 x 3.45	536	020_weapon/Rifle105.glb
+Rifle106	헥사곤 라이플HC	rifle	8.07 x 4.95 x 3.43	772	020_weapon/Rifle106.glb
+Rifle107	팬더린 라이플 L2 HC	rifle	8.19 x 5.6 x 4.09	942	020_weapon/Rifle107.glb
+Rifle108	팬더린 라이플 HC	rifle	8.22 x 5.59 x 4.8	1024	020_weapon/Rifle108.glb
+Rifle109		rifle	8.44 x 5.85 x 3.47	940	020_weapon/Rifle109.glb
+Rifle11	리볼버 라이플 R2	rifle	9.16 x 3.97 x 2.3	828	020_weapon/Rifle11.glb
+Rifle110	퍼피 라이플 HC	rifle	7 x 4.86 x 3.28	1250	020_weapon/Rifle110.glb
+Rifle111	이글아이 라이플 HC	rifle	8.49 x 4.8 x 2.04	1250	020_weapon/Rifle111.glb
+Rifle112	에어윙 라이플 HC	rifle	8.36 x 4.7 x 4.42	1511	020_weapon/Rifle112.glb
+Rifle113	블루프레임 라이플 MC	rifle	8.21 x 3.96 x 2.08	842	020_weapon/Rifle113.glb
+Rifle115	멜로디 미미 라이플 MC	rifle	8.47 x 5.43 x 4.22	1782	020_weapon/Rifle115.glb
+Rifle116	엑스칼리버 라이플HC	rifle	8.1 x 4.92 x 3.7	1312	020_weapon/Rifle116.glb
+Rifle117	트론 라이플HC	rifle	8.06 x 4.66 x 2.3	782	020_weapon/Rifle117.glb
+Rifle118	트리케라 라이플HC	rifle	8.55 x 5.09 x 4.21	937	020_weapon/Rifle118.glb
+Rifle119	삐에로 라이플 HC	rifle	9.22 x 5.19 x 2.47	1438	020_weapon/Rifle119.glb
+Rifle12	코튼 라이플 L2 HC	rifle	8.77 x 4.64 x 2.65	725	020_weapon/Rifle12.glb
+Rifle120	피크닉플라워 라이플 HC	rifle	9.82 x 4.75 x 3.52	1858	020_weapon/Rifle120.glb
+Rifle121	데몬로드 라이플 HC	rifle	8.05 x 4.9 x 3.41	1016	020_weapon/Rifle121.glb
+Rifle122	새우 라이플 HC	rifle	9.07 x 4.18 x 1.92	850	020_weapon/Rifle122.glb
+Rifle123	오동나무 라이플MC	rifle	8.54 x 4.6 x 2.9	1138	020_weapon/Rifle123.glb
+Rifle124	젠틀맨 라이플 HC	rifle	8.42 x 4.41 x 3.21	1172	020_weapon/Rifle124.glb
+Rifle126	우가우가 라이플 HC	rifle	9.16 x 5.81 x 3.4	1292	020_weapon/Rifle126.glb
+Rifle127	페어리테일 라이플	rifle	9.33 x 5.62 x 5.52	1722	020_weapon/Rifle127.glb
+Rifle128	잠수함 라이플	rifle	7.16 x 5.37 x 3.42	2348	020_weapon/Rifle128.glb
+Rifle13		rifle	8.15 x 6.18 x 2.98	651	020_weapon/Rifle13.glb
+Rifle130	블랙소드 라이플HC	rifle	8.45 x 4.66 x 1.82	486	020_weapon/Rifle130.glb
+Rifle131	엔지니어 라이플	rifle	9.45 x 4.69 x 2.67	792	020_weapon/Rifle131.glb
+Rifle132	본드래곤 라이플HC	rifle	9.31 x 4.59 x 3.25	2244	020_weapon/Rifle132.glb
+Rifle133	X-MAS 라이플	rifle	8.43 x 5.22 x 3.97	1368	020_weapon/Rifle133.glb
+Rifle134	펭귄라이플	rifle	8.24 x 4.86 x 3.88	788	020_weapon/Rifle134.glb
+Rifle136	새벽종 라이플HC	rifle	8.95 x 5.24 x 2.64	1894	020_weapon/Rifle136.glb
+Rifle137	애벌레 라이플	rifle	9.54 x 5.51 x 3.42	2124	020_weapon/Rifle137.glb
+Rifle138	스팅거 라이플	rifle	7.92 x 4.68 x 1.42	1346	020_weapon/Rifle138.glb
+Rifle14	래빗 라이플 HC	rifle	8.48 x 6.21 x 4.2	1229	020_weapon/Rifle14.glb
+Rifle140	마이크로폰 라이플HC	rifle	7.97 x 5.44 x 3.23	1238	020_weapon/Rifle140.glb
+Rifle141	괭이 라이플	rifle	7.88 x 5.42 x 3.69	945	020_weapon/Rifle141.glb
+Rifle142	롤리팝 라이플	rifle	8.16 x 4.23 x 1.28	370	020_weapon/Rifle142.glb
+Rifle144	카모 라이플	rifle	8.22 x 4.47 x 1.78	818	020_weapon/Rifle144.glb
+Rifle145	샤크미사일 라이플	rifle	9.13 x 4.73 x 2.93	728	020_weapon/Rifle145.glb
+Rifle147	크리스탈 플라워라이플	rifle	8.1 x 3.89 x 2.2	688	020_weapon/Rifle147.glb
+Rifle148	발키리라이플	rifle	9.22 x 4.51 x 1.85	1106	020_weapon/Rifle148.glb
+Rifle149	머신건라이플HC	rifle	8.55 x 4.73 x 2.48	906	020_weapon/Rifle149.glb
+Rifle15	코튼 라이플 L3	rifle	8.42 x 4.69 x 2.81	922	020_weapon/Rifle15.glb
+Rifle150	캡틴 쉐도우 라이플	rifle	9.23 x 4.66 x 2.21	1630	020_weapon/Rifle150.glb
+Rifle151	버니버니라이플HC	rifle	9.52 x 5.05 x 2.02	801	020_weapon/Rifle151.glb
+Rifle152	로즈골드 라이플	rifle	8.6 x 4.62 x 2.06	1016	020_weapon/Rifle152.glb
+Rifle153	항요장 라이플HC	rifle	9.39 x 5.32 x 2.32	808	020_weapon/Rifle153.glb
+Rifle154	완두콩 라이플	rifle	9.41 x 5.27 x 3.06	972	020_weapon/Rifle154.glb
+Rifle155	블루밍핑크라이플HC	rifle	8.34 x 4.5 x 1.72	506	020_weapon/Rifle155.glb
+Rifle156	웨폰마스터 라이플 L1	rifle	8.81 x 3.9 x 1.94	669	020_weapon/Rifle156.glb
+Rifle157	오동나무 라이플HC	rifle	7.88 x 4.6 x 2.87	1078	020_weapon/Rifle157.glb
+Rifle158	근두운 라이플HC	rifle	9.19 x 5.34 x 3.27	1026	020_weapon/Rifle158.glb
+Rifle159	오큘러스 라이플HC	rifle	9.07 x 4.59 x 2.04	554	020_weapon/Rifle159.glb
+Rifle16	세이버 라이플 S3	rifle	9.6 x 4.98 x 3.93	897	020_weapon/Rifle16.glb
+Rifle160	당근당근 라이플HC	rifle	9.11 x 6.87 x 4.03	1894	020_weapon/Rifle160.glb
+Rifle161	듀란 라이플 HC	rifle	8.03 x 4.75 x 1.74	1152	020_weapon/Rifle161.glb
+Rifle163	코튼 라이플 L4HC	rifle	8.36 x 4.91 x 2.92	1398	020_weapon/Rifle163.glb
+Rifle164	컴뱃 라이플 HC	rifle	8.46 x 4.81 x 1.99	1282	020_weapon/Rifle164.glb
+Rifle165	튤립 라이플 HC	rifle	8.19 x 4.01 x 3.3	856	020_weapon/Rifle165.glb
+Rifle166	클로버 라이플 HC	rifle	8.24 x 5.53 x 1.97	888	020_weapon/Rifle166.glb
+Rifle167	주사기 라이플 HC	rifle	7.97 x 5.11 x 2.07	1102	020_weapon/Rifle167.glb
+Rifle168	코튼 라이플 L4MC	rifle	8.36 x 4.91 x 2.92	1398	020_weapon/Rifle168.glb
+Rifle169	세이버 라이플 L4 HC	rifle	7.49 x 4.51 x 2.49	924	020_weapon/Rifle169.glb
+Rifle17	버스트 라이플 L3	rifle	8.11 x 6.06 x 2.9	680	020_weapon/Rifle17.glb
+Rifle170	세이버 라이플 L4 MC	rifle	7.49 x 4.51 x 2.49	924	020_weapon/Rifle170.glb
+Rifle171	버스트 라이플 L4 HC	rifle	8.51 x 6.08 x 2.86	1398	020_weapon/Rifle171.glb
+Rifle172	버스트 라이플 L4	rifle	8.51 x 6.08 x 2.86	1398	020_weapon/Rifle172.glb
+Rifle173	브루트 라이플 L4 HC	rifle	8.46 x 4.77 x 2.14	914	020_weapon/Rifle173.glb
+Rifle174	브루트 라이플 L4 MC	rifle	8.46 x 4.77 x 2.14	914	020_weapon/Rifle174.glb
+Rifle176	리볼버 라이플 L4 HC	rifle	7.56 x 4.19 x 2.46	1268	020_weapon/Rifle176.glb
+Rifle177	리볼버 라이플 L4 MC	rifle	7.56 x 4.19 x 2.46	1268	020_weapon/Rifle177.glb
+Rifle178	블레이드 라이플 L4HC	rifle	8.38 x 4.59 x 2.81	1632	020_weapon/Rifle178.glb
+Rifle179	소닉스톰 라이플 L4HC	rifle	9.11 x 4.24 x 2.87	968	020_weapon/Rifle179.glb
+Rifle18	브루트 라이플 L3	rifle	8.76 x 4.9 x 2.88	694	020_weapon/Rifle18.glb
+Rifle180	해적침공 너굴단 강력한 라이플	rifle	7.58 x 5.25 x 3.11	1526	020_weapon/Rifle180.glb
+Rifle181	다크비스 라이플 L4(좀비탈출 전용)	rifle	8.45 x 4.93 x 2.25	1554	020_weapon/Rifle181.glb
+Rifle182	연습 라이플 L4	rifle	7.27 x 3.74 x 2.88	912	020_weapon/Rifle182.glb
+Rifle183	슈팅스타 라이플 L4 HC	rifle	8.06 x 3.92 x 2.18	1794	020_weapon/Rifle183.glb
+Rifle184	오리진 라이플 L4 HC	rifle	8.31 x 4.18 x 1.56	2592	020_weapon/Rifle184.glb
+Rifle185	커맨더호크 라이플 L4HC	rifle	9.04 x 4.59 x 2.42	3966	020_weapon/Rifle185.glb
+Rifle186	이탈리안 라이플 L4 HC	rifle	8.38 x 4.56 x 2.17	3040	020_weapon/Rifle186.glb
+Rifle187	슈퍼 세이버 라이플 L4 S	rifle	7.49 x 4.51 x 2.49	924	020_weapon/Rifle187.glb
+Rifle188	코튼 라이플 L4 S	rifle	8.36 x 4.91 x 2.92	1398	020_weapon/Rifle188.glb
+Rifle189	세이버 라이플 L4 S	rifle	7.49 x 4.51 x 2.49	924	020_weapon/Rifle189.glb
+Rifle19	리볼버 라이플 R3	rifle	8.88 x 4.49 x 2.76	1070	020_weapon/Rifle19.glb
+Rifle190	버스트 라이플 L4 S	rifle	8.51 x 6.08 x 2.86	1398	020_weapon/Rifle190.glb
+Rifle191	브루트 라이플 L4 S	rifle	8.46 x 4.77 x 2.14	914	020_weapon/Rifle191.glb
+Rifle192	리볼버 라이플 L4 S	rifle	7.56 x 4.19 x 2.46	1268	020_weapon/Rifle192.glb
+Rifle193	메가샤크 라이플 L4HC	rifle	8.82 x 5.01 x 3.57	1676	020_weapon/Rifle193.glb
+Rifle194	리볼버 라이플 S	rifle	8.88 x 4.49 x 2.76	1070	020_weapon/Rifle194.glb
+Rifle195	코튼 라이플 S	rifle	8.42 x 4.69 x 2.81	922	020_weapon/Rifle195.glb
+Rifle196	브루트 라이플 S	rifle	8.76 x 4.9 x 2.88	694	020_weapon/Rifle196.glb
+Rifle197	세이버 라이플 S	rifle	9.6 x 4.98 x 3.94	897	020_weapon/Rifle197.glb
+Rifle198	버스트 라이플 S	rifle	8.12 x 6.06 x 2.9	680	020_weapon/Rifle198.glb
+Rifle199	아몬라이플 L4HC	rifle	8.96 x 4.2 x 1.79	1406	020_weapon/Rifle199.glb
+Rifle2	밸런스 라이플	rifle	8.32 x 4.66 x 2.83	481	020_weapon/Rifle2.glb
+Rifle20	드래곤 라이플 L1	rifle	8.17 x 4.79 x 3.28	628	020_weapon/Rifle20.glb
+Rifle200	해적침공 유저 라이플 L4 HC	rifle	7.67 x 4.89 x 1.37	48	020_weapon/Rifle200.glb
+Rifle201	너구리 라이플 L1_튜토리얼	rifle	8.2 x 4.74 x 3.47	664	020_weapon/Rifle201.glb
+Rifle202	플래닛 라이플 L4 HC	rifle	7.9 x 4.52 x 2.68	1844	020_weapon/Rifle202.glb
+Rifle203	타임슬립 리볼버 라이플 L4 HC	rifle	8.39 x 4.88 x 3.17	3249	020_weapon/Rifle203.glb
+Rifle204	황금돼지 라이플 L4 HC	rifle	9.46 x 6.23 x 3	1981	020_weapon/Rifle204.glb
+Rifle205	데인저울프 라이플 L4 HC	rifle	8.94 x 5.21 x 3.22	2066	020_weapon/Rifle205.glb
+Rifle206	시티캅 라이플 L4 HC	rifle	8.91 x 4.72 x 3.41	2254	020_weapon/Rifle206.glb
+Rifle208	캡틴옥토 라이플 L4HC	rifle	8.02 x 6.28 x 3.35	3157	020_weapon/Rifle208.glb
+Rifle209	엔틱 보우 라이플 L4HC	rifle	8.65 x 5.35 x 3.06	3316	020_weapon/Rifle209.glb
+Rifle21	코튼 라이플 L1 매력	rifle	8.32 x 4.49 x 2.83	469	020_weapon/Rifle21.glb
+Rifle210	스윔덕 라이플	rifle	7.17 x 5.54 x 3.33	2576	020_weapon/Rifle210.glb
+Rifle211	커맨더다크 라이플 L4HC	rifle	8.28 x 4.5 x 1.96	2196	020_weapon/Rifle211.glb
+Rifle212	폭주기관차 라이플 L4HC	rifle	8.83 x 4.96 x 2.34	3908	020_weapon/Rifle212.glb
+Rifle213	버스트 라이플 L4 HC 레드	rifle	8.5 x 6.08 x 2.86	1398	020_weapon/Rifle213.glb
+Rifle214	버스트 라이플 L4 HC 블루	rifle	8.5 x 6.08 x 2.86	1398	020_weapon/Rifle214.glb
+Rifle215	버스트 라이플 L4 HC 퍼플	rifle	8.5 x 6.08 x 2.86	1398	020_weapon/Rifle215.glb
+Rifle216	리볼버 라이플 L4 HC 레드	rifle	7.56 x 4.18 x 2.46	1268	020_weapon/Rifle216.glb
+Rifle217	리볼버 라이플 L4 HC 블루	rifle	7.56 x 4.18 x 2.46	1268	020_weapon/Rifle217.glb
+Rifle218	리볼버 라이플 L4 HC 퍼플	rifle	7.56 x 4.18 x 2.46	1268	020_weapon/Rifle218.glb
+Rifle219	세이버 라이플 L4 HC 레드	rifle	7.49 x 4.51 x 2.49	924	020_weapon/Rifle219.glb
+Rifle22	버스트 라이플 L1 매력	rifle	8.32 x 4.66 x 2.83	481	020_weapon/Rifle22.glb
+Rifle220	세이버 라이플 L4 HC 블루	rifle	7.49 x 4.51 x 2.49	924	020_weapon/Rifle220.glb
+Rifle221	세이버 라이플 L4 HC 퍼플	rifle	7.49 x 4.51 x 2.49	924	020_weapon/Rifle221.glb
+Rifle222	코튼 라이플 L4 HC 레드	rifle	8.36 x 4.91 x 2.92	1398	020_weapon/Rifle222.glb
+Rifle223	코튼 라이플 L4 HC 블루	rifle	8.36 x 4.91 x 2.92	1398	020_weapon/Rifle223.glb
+Rifle224	코튼 라이플 L4 HC 퍼플	rifle	8.36 x 4.91 x 2.92	1398	020_weapon/Rifle224.glb
+Rifle225	브루트 라이플 L4 HC 레드	rifle	8.46 x 4.77 x 2.14	914	020_weapon/Rifle225.glb
+Rifle226	브루트 라이플 L4 HC 블루	rifle	8.46 x 4.77 x 2.14	914	020_weapon/Rifle226.glb
+Rifle227	브루트 라이플 L4 HC 퍼플	rifle	8.46 x 4.77 x 2.14	914	020_weapon/Rifle227.glb
+Rifle228	패션스쿨 라이플 L4HC	rifle	8.28 x 4.2 x 2.88	1788	020_weapon/Rifle228.glb
+Rifle229	로두마니 라이플 L4HC	rifle	8.53 x 4.39 x 1.78	1486	020_weapon/Rifle229.glb
+Rifle23	세이버 라이플 S1 매력	rifle	8.32 x 4.66 x 2.83	481	020_weapon/Rifle23.glb
+Rifle230	캡틴스컬 라이플 L4HC	rifle	8.91 x 4.75 x 2.37	1504	020_weapon/Rifle230.glb
+Rifle231	다크 랩터 라이플 L4HC	rifle	7.51 x 4.07 x 1.82	637	020_weapon/Rifle231.glb
+Rifle232	코튼 라이플 L5	rifle	8.35 x 5.43 x 2.91	1856	020_weapon/Rifle232.glb
+Rifle233	버스트 라이플 L5	rifle	8.5 x 6.9 x 3.96	1702	020_weapon/Rifle233.glb
+Rifle234	세이버 라이플 L5	rifle	7.82 x 4.98 x 2.54	1370	020_weapon/Rifle234.glb
+Rifle235	브루트 라이플 L5	rifle	8.43 x 4.87 x 2.18	1604	020_weapon/Rifle235.glb
+Rifle24	브루트 라이플 L1 매력	rifle	8.32 x 4.66 x 2.83	481	020_weapon/Rifle24.glb
+Rifle25	랩터 라이플	rifle	7.51 x 4.07 x 1.82	629	020_weapon/Rifle25.glb
+Rifle26	슈페리얼 라이플	rifle	6.91 x 4.07 x 2.76	484	020_weapon/Rifle26.glb
+Rifle27	슈페리얼 라이플 HC	rifle	7.15 x 4.11 x 2.84	638	020_weapon/Rifle27.glb
+Rifle28	듀얼하트 라이플 310R	rifle	7.43 x 4.57 x 3.15	366	020_weapon/Rifle28.glb
+Rifle29	켈베로스 라이플 HC	rifle	7.83 x 4.59 x 3.5	466	020_weapon/Rifle29.glb
+Rifle3	코튼 라이플 L1	rifle	8.32 x 4.66 x 2.83	481	020_weapon/Rifle3.glb
+Rifle30	슈퍼 켈베로스 라이플 HC	rifle	8.01 x 4.64 x 3.62	650	020_weapon/Rifle30.glb
+Rifle304		rifle		282	020_weapon/Rifle304.glb
+Rifle305		rifle		282	020_weapon/Rifle305.glb
+Rifle306		rifle		282	020_weapon/Rifle306.glb
+Rifle309	버스트 라이플 L2 레드	rifle	8.15 x 6.18 x 2.98	651	020_weapon/Rifle309.glb
+Rifle310	버스트 라이플 L2 HC	rifle	8.16 x 6.17 x 2.98	651	020_weapon/Rifle310.glb
+Rifle32	코튼 라이플 L3 HC	rifle	8.42 x 4.69 x 2.81	1018	020_weapon/Rifle32.glb
+Rifle320	터렛 라이플	rifle		282	020_weapon/Rifle320.glb
+Rifle321	하급 타워_좀비PVE	rifle		282	020_weapon/Rifle321.glb
+Rifle322	상급 타워_좀비PVE	rifle		282	020_weapon/Rifle322.glb
+Rifle323	프리즈 타워	rifle		132	020_weapon/Rifle323.glb
+Rifle33	코튼 라이플 L2 HC	rifle	8.77 x 4.64 x 2.65	725	020_weapon/Rifle33.glb
+Rifle34	래빗 라이플 HC	rifle	8.48 x 6.21 x 4.2	1229	020_weapon/Rifle34.glb
+Rifle35	슈페리얼 라이플 HC	rifle	7.15 x 4.11 x 2.84	638	020_weapon/Rifle35.glb
+Rifle36	코튼 라이플 L2 레드	rifle	8.77 x 4.64 x 2.65	745	020_weapon/Rifle36.glb
+Rifle37	코튼 라이플 L2 블루	rifle	8.77 x 4.64 x 2.65	745	020_weapon/Rifle37.glb
+Rifle38	코튼 라이플 L2 골드	rifle	8.77 x 4.64 x 2.65	745	020_weapon/Rifle38.glb
+Rifle39	세이버 라이플 S2 레드	rifle	9.22 x 4.79 x 3.35	685	020_weapon/Rifle39.glb
+Rifle4	버스트 라이플 L1	rifle	7.99 x 6.76 x 2.74	515	020_weapon/Rifle4.glb
+Rifle40	세이버 라이플 S2 블루	rifle	9.22 x 4.79 x 3.35	685	020_weapon/Rifle40.glb
+Rifle41	세이버 라이플 S2 골드	rifle	9.22 x 4.79 x 3.34	689	020_weapon/Rifle41.glb
+Rifle42	세이버 라이플 S2 HC	rifle	9.22 x 4.79 x 3.35	685	020_weapon/Rifle42.glb
+Rifle43	브루트 라이플 L3 HC	rifle	8.78 x 4.9 x 2.88	694	020_weapon/Rifle43.glb
+Rifle44	랩터 라이플	rifle	7.51 x 4.07 x 1.82	629	020_weapon/Rifle44.glb
+Rifle45	버스트 라이플 L3 HC	rifle	8.11 x 6.06 x 2.9	752	020_weapon/Rifle45.glb
+Rifle46	세이버 라이플 S3 HC	rifle	9.6 x 4.97 x 3.93	897	020_weapon/Rifle46.glb
+Rifle47	브루트 라이플 L2 HC	rifle	7.94 x 4.83 x 2.87	580	020_weapon/Rifle47.glb
+Rifle48	드래곤 라이플	rifle	8.23 x 5.18 x 3.51	752	020_weapon/Rifle48.glb
+Rifle49	슈퍼 드래곤 라이플 HC	rifle	8.48 x 5.11 x 3.5	1066	020_weapon/Rifle49.glb
+Rifle5	세이버 라이플 S1	rifle	9.18 x 4.3 x 2.56	551	020_weapon/Rifle5.glb
+Rifle50	슈팅스타 라이플 HC	rifle	8.11 x 4.22 x 3.29	938	020_weapon/Rifle50.glb
+Rifle53	돌핀 라이플 HC	rifle	8.76 x 4.38 x 2.74	1123	020_weapon/Rifle53.glb
+Rifle54	데빌 라이플 HC	rifle	8.32 x 4.69 x 7.25	1122	020_weapon/Rifle54.glb
+Rifle55	블레이드 라이플 HC	rifle	8.82 x 4.41 x 2.03	1188	020_weapon/Rifle55.glb
+Rifle56	스팀 펑크 라이플 HC	rifle	8.32 x 4.46 x 3.53	1094	020_weapon/Rifle56.glb
+Rifle57	라이트닝 라이플 HC	rifle	8.97 x 4.57 x 2.77	619	020_weapon/Rifle57.glb
+Rifle59	코튼 라이플 L3 HC 골드	rifle	8.42 x 4.69 x 2.81	1018	020_weapon/Rifle59.glb
+Rifle6	브루트 라이플 L1	rifle	7.95 x 4.83 x 3.21	523	020_weapon/Rifle6.glb
+Rifle61	버스트 라이플 L3 HC 골드	rifle	8.11 x 6.06 x 2.9	764	020_weapon/Rifle61.glb
+Rifle62	버스트 라이플 L3 MC	rifle	8.12 x 6.06 x 2.9	752	020_weapon/Rifle62.glb
+Rifle63	세이버 라이플 S3 MC	rifle	9.6 x 4.97 x 3.93	897	020_weapon/Rifle63.glb
+Rifle64	브루트 라이플 L3 HC 골드	rifle	8.78 x 4.9 x 2.87	694	020_weapon/Rifle64.glb
+Rifle65	브루트 라이플 L3 MC	rifle	8.78 x 4.9 x 2.87	694	020_weapon/Rifle65.glb
+Rifle66	세이버 라이플 S3 HC 골드	rifle	9.6 x 4.97 x 3.94	897	020_weapon/Rifle66.glb
+Rifle68	코튼 라이플 L3 MC	rifle	8.42 x 4.69 x 2.81	1018	020_weapon/Rifle68.glb
+Rifle69	스네이크 라이플 HC	rifle	8.1 x 4.39 x 2.96	1003	020_weapon/Rifle69.glb
+Rifle7	코튼 라이플 L2	rifle	8.8 x 4.81 x 2.58	597	020_weapon/Rifle7.glb
+Rifle73	리볼버 라이플 R3 HC	rifle	8.88 x 4.49 x 2.76	1070	020_weapon/Rifle73.glb
+Rifle74	리볼버 라이플 R3 MC	rifle	8.88 x 4.49 x 2.76	1070	020_weapon/Rifle74.glb
+Rifle75	리볼버 라이플 R3 HC 골드	rifle	8.88 x 4.49 x 2.76	1070	020_weapon/Rifle75.glb
+Rifle76	엔젤릭 라이플 HC	rifle	8.44 x 5.33 x 4.42	1604	020_weapon/Rifle76.glb
+Rifle77	캡틴스컬 라이플 HC	rifle	8.91 x 4.75 x 2.37	1504	020_weapon/Rifle77.glb
+Rifle78	피라나 라이플 HC	rifle	8.29 x 4.71 x 2.67	847	020_weapon/Rifle78.glb
+Rifle79	제논 라이플 HC	rifle	9.86 x 5.12 x 3.72	784	020_weapon/Rifle79.glb
+Rifle8	버스트 라이플 L2	rifle	8.15 x 6.18 x 2.98	651	020_weapon/Rifle8.glb
+Rifle80	슈퍼 너굴단 라이플 HC	rifle	7.36 x 4.98 x 2.95	1526	020_weapon/Rifle80.glb
+Rifle81	캡틴 크로우 라이플 HC	rifle	10.88 x 5.31 x 2.91	1706	020_weapon/Rifle81.glb
+Rifle82	여왕벌 라이플 HC	rifle	9.38 x 5.78 x 4.69	1238	020_weapon/Rifle82.glb
+Rifle83	팬텀 라이플 HC	rifle	9.07 x 4.39 x 3.57	941	020_weapon/Rifle83.glb
+Rifle84	크로스 라이플 HC	rifle	8.64 x 5.4 x 2.73	962	020_weapon/Rifle84.glb
+Rifle85	연습 라이플 L3	rifle	7.23 x 3.81 x 1.89	527	020_weapon/Rifle85.glb
+Rifle87	페가수스 라이플 HC	rifle	8.51 x 5.01 x 3.02	1320	020_weapon/Rifle87.glb
+Rifle88	포뮬러 라이플 HC	rifle	9.09 x 4.4 x 3.98	752	020_weapon/Rifle88.glb
+Rifle89	쉐도우 라이플 HC	rifle	8.45 x 4.63 x 3.53	911	020_weapon/Rifle89.glb
+Rifle9	세이버 라이플 S2	rifle	9.22 x 4.79 x 3.34	661	020_weapon/Rifle9.glb
+Rifle90	매직스톤 라이플 HC	rifle	7.82 x 4.27 x 2.27	1252	020_weapon/Rifle90.glb
+Rifle91	랩터 라이플 HC	rifle	7.51 x 4.07 x 1.82	637	020_weapon/Rifle91.glb
+Rifle92	골드킹 라이플 HC	rifle	8.44 x 4.61 x 3.85	1450	020_weapon/Rifle92.glb
+Rifle93	플라즈마 라이플 HC	rifle	8.57 x 4.2 x 3.02	1014	020_weapon/Rifle93.glb
+Rifle95	스페이스 라이플 HC	rifle	8.53 x 4.95 x 4.62	1212	020_weapon/Rifle95.glb
+Rifle96	핑크하트 라이플 HC	rifle	8.05 x 4.92 x 2.23	1704	020_weapon/Rifle96.glb
+Rifle97	슈퍼 드래곤 라이플 HC 플래티넘(웨폰마스터)	rifle	8.48 x 5.11 x 3.7	1066	020_weapon/Rifle97.glb
+Rifle98	미스릴석궁 라이플 HC	rifle	8.59 x 4.2 x 4.95	2346	020_weapon/Rifle98.glb
+Rifle99	로두마니 라이플 HC	rifle	8.53 x 4.39 x 1.78	1486	020_weapon/Rifle99.glb
+Shield	방패	shield	7.19 x 14.16 x 14.16	192	020_weapon/Shield.glb
+Shotgun	연습 샷건	shotgun	10.14 x 3.81 x 2.32	468	020_weapon/Shotgun.glb
+Shotgun1	연습 샷건 L2	shotgun	10.71 x 4.48 x 2.8	586	020_weapon/Shotgun1.glb
+Shotgun10	브루트 샷건 L2	shotgun	9.6 x 4.59 x 3.38	822	020_weapon/Shotgun10.glb
+Shotgun100	에어윙 샷건 HC	shotgun	9.59 x 4.9 x 4.51	1575	020_weapon/Shotgun100.glb
+Shotgun101	너구리 샷건 L1	shotgun	9.75 x 4.86 x 3.15	696	020_weapon/Shotgun101.glb
+Shotgun103		shotgun	9.76 x 5.57 x 3.15	980	020_weapon/Shotgun103.glb
+Shotgun104	너굴단 샷건 HC	shotgun	9.76 x 5.57 x 3.15	980	020_weapon/Shotgun104.glb
+Shotgun105	블루프레임 샷건 MC	shotgun	9.85 x 4.72 x 2.72	1046	020_weapon/Shotgun105.glb
+Shotgun106	멜로디미미 샷건 MC	shotgun	9.57 x 5.77 x 3.95	2083	020_weapon/Shotgun106.glb
+Shotgun107	팬더린 샷건 L2.5	shotgun	9.55 x 4.42 x 3.71	1004	020_weapon/Shotgun107.glb
+Shotgun108	팬더린 샷건 HC	shotgun	9.66 x 4.42 x 5.47	1118	020_weapon/Shotgun108.glb
+Shotgun109	퍼피 샷건 HC	shotgun	9.43 x 5.68 x 4.07	1528	020_weapon/Shotgun109.glb
+Shotgun11	리볼버 샷건 R2	shotgun	9.89 x 4.9 x 3.66	1252	020_weapon/Shotgun11.glb
+Shotgun110	엑스칼리버 샷건 HC	shotgun	8.76 x 4.12 x 3.91	1447	020_weapon/Shotgun110.glb
+Shotgun111	트론 샷건 HC	shotgun	9.92 x 6.18 x 2.81	815	020_weapon/Shotgun111.glb
+Shotgun112	트리케라 샷건 HC	shotgun	10.35 x 6.14 x 4.14	1213	020_weapon/Shotgun112.glb
+Shotgun114	피크닉플라워 샷건 HC	shotgun	11.22 x 5.89 x 4.57	2357	020_weapon/Shotgun114.glb
+Shotgun115	알라딘램프 샷건 HC	shotgun	9.62 x 5.44 x 3.75	1214	020_weapon/Shotgun115.glb
+Shotgun116	데몬로드 샷건 HC	shotgun	11.3 x 5.54 x 5.34	1264	020_weapon/Shotgun116.glb
+Shotgun117	오동나무 샷건 MC	shotgun	9.96 x 6.06 x 3.98	1350	020_weapon/Shotgun117.glb
+Shotgun118	젠틀맨 샷건HC	shotgun	10.4 x 4.48 x 3.53	1140	020_weapon/Shotgun118.glb
+Shotgun119	일렉기타 샷건HC	shotgun	10.07 x 4.72 x 1.68	1446	020_weapon/Shotgun119.glb
+Shotgun12	코튼 샷건 L2 HC	shotgun	9.83 x 4.53 x 3.43	754	020_weapon/Shotgun12.glb
+Shotgun120	우가우가 샷건 HC	shotgun	9.82 x 6.2 x 4.1	1377	020_weapon/Shotgun120.glb
+Shotgun121	골든 팔라딘 샷건 HC	shotgun	9.76 x 8.58 x 3.46	744	020_weapon/Shotgun121.glb
+Shotgun123	페어리테일 샷건	shotgun	11.15 x 6.48 x 6.11	2028	020_weapon/Shotgun123.glb
+Shotgun124	잠수함 샷건	shotgun	9.72 x 6.68 x 3.94	1978	020_weapon/Shotgun124.glb
+Shotgun125	범고래 샷건	shotgun	10.61 x 7.24 x 3.6	924	020_weapon/Shotgun125.glb
+Shotgun126	메카트론 샷건	shotgun	9.92 x 5.42 x 2.07	554	020_weapon/Shotgun126.glb
+Shotgun127	엔지니어 샷건	shotgun	9.93 x 5.62 x 2.68	1866	020_weapon/Shotgun127.glb
+Shotgun128	본드래곤 샷건HC	shotgun	9.81 x 5.25 x 3.38	2752	020_weapon/Shotgun128.glb
+Shotgun129	레미콘 샷건HC	shotgun	10.39 x 5.97 x 3.49	2018	020_weapon/Shotgun129.glb
+Shotgun13	래빗 샷건 HC	shotgun	9.72 x 5.17 x 4.2	1184	020_weapon/Shotgun13.glb
+Shotgun130	바로크 샷건HC	shotgun	10.32 x 4.34 x 2.47	2440	020_weapon/Shotgun130.glb
+Shotgun131	새벽종 샷건HC	shotgun	9.46 x 4.99 x 3.3	2038	020_weapon/Shotgun131.glb
+Shotgun132	익스프레스 샷건HC	shotgun	10.96 x 5.95 x 2.75	2212	020_weapon/Shotgun132.glb
+Shotgun133	화룡포 샷건HC	shotgun	9.99 x 5.98 x 3.81	2280	020_weapon/Shotgun133.glb
+Shotgun134	스팅거 샷건	shotgun	9.08 x 4.43 x 1.72	1512	020_weapon/Shotgun134.glb
+Shotgun135	리볼버 샷건 S	shotgun	10.02 x 4.69 x 2.42	1878	020_weapon/Shotgun135.glb
+Shotgun136	코튼 샷건 S	shotgun	9.62 x 4.47 x 3.62	936	020_weapon/Shotgun136.glb
+Shotgun137	브루트 샷건 S	shotgun	10.11 x 4.46 x 3.36	906	020_weapon/Shotgun137.glb
+Shotgun138	세이버 샷건 S	shotgun	10 x 4.79 x 3.73	996	020_weapon/Shotgun138.glb
+Shotgun139	버스트 샷건 S	shotgun	11.06 x 5.97 x 3.43	884	020_weapon/Shotgun139.glb
+Shotgun14	코튼 샷건 L3	shotgun	9.6 x 4.46 x 3.64	936	020_weapon/Shotgun14.glb
+Shotgun140	엠파이어샷건HC	shotgun	9.53 x 4.99 x 5.42	808	020_weapon/Shotgun140.glb
+Shotgun141	디제잉 샷건	shotgun	9.13 x 4.32 x 2.46	477	020_weapon/Shotgun141.glb
+Shotgun142	뉴타입 샷건	shotgun	10.18 x 4.56 x 2.7	890	020_weapon/Shotgun142.glb
+Shotgun143	카모 샷건	shotgun	9.1 x 4.02 x 2.16	476	020_weapon/Shotgun143.glb
+Shotgun145	이볼브 샷건	shotgun	9.79 x 4.33 x 1.83	1048	020_weapon/Shotgun145.glb
+Shotgun146	오카리나 샷건	shotgun	10.35 x 6.08 x 3.56	731	020_weapon/Shotgun146.glb
+Shotgun15	버스트 샷건 L3	shotgun	11.07 x 5.96 x 3.43	884	020_weapon/Shotgun15.glb
+Shotgun150	스파크샷건 HC	shotgun	9.33 x 5.95 x 2.26	1626	020_weapon/Shotgun150.glb
+Shotgun151	머신건 샷건HC	shotgun	9.68 x 5.58 x 4.61	1703	020_weapon/Shotgun151.glb
+Shotgun152	발키리 샷건HC	shotgun	10.29 x 4.92 x 2.23	1160	020_weapon/Shotgun152.glb
+Shotgun153	로즈골드 샷건	shotgun	9.82 x 5.77 x 2.71	1282	020_weapon/Shotgun153.glb
+Shotgun154	엑신 샷건HC	shotgun	9.91 x 5.78 x 2.83	1027	020_weapon/Shotgun154.glb
+Shotgun155	캡틴쉐도우 샷건 HC	shotgun	11.25 x 5.49 x 3.39	2030	020_weapon/Shotgun155.glb
+Shotgun156	해바라기 샷건	shotgun	9.67 x 5.82 x 5.71	1046	020_weapon/Shotgun156.glb
+Shotgun157	웨폰마스터 샷건L1	shotgun	10.76 x 4.53 x 2.42	732	020_weapon/Shotgun157.glb
+Shotgun158	근두운 샷건HC	shotgun	9.31 x 4.63 x 2.17	1046	020_weapon/Shotgun158.glb
+Shotgun159	샤를렌 샷건HC	shotgun	9.76 x 4.16 x 2.12	1015	020_weapon/Shotgun159.glb
+Shotgun16	세이버 샷건 S3	shotgun	9.98 x 4.79 x 3.75	998	020_weapon/Shotgun16.glb
+Shotgun161	코튼 샷건 L4HC	shotgun	9.62 x 4.71 x 3.17	1296	020_weapon/Shotgun161.glb
+Shotgun162	오큘러스 샷건 HC	shotgun	9.62 x 5.19 x 2.68	756	020_weapon/Shotgun162.glb
+Shotgun163	컴뱃 샷건 HC	shotgun	9.45 x 4.7 x 2.07	746	020_weapon/Shotgun163.glb
+Shotgun164	주작 샷건 HC	shotgun	10.48 x 5.41 x 2.31	906	020_weapon/Shotgun164.glb
+Shotgun165	코튼 샷건 L4MC	shotgun	9.62 x 4.71 x 3.17	1296	020_weapon/Shotgun165.glb
+Shotgun166	세이버 샷건 L4 HC	shotgun	10.34 x 4.69 x 3.17	933	020_weapon/Shotgun166.glb
+Shotgun167	세이버 샷건 L4 MC	shotgun	10.34 x 4.69 x 3.17	933	020_weapon/Shotgun167.glb
+Shotgun168	다크비스	shotgun	9.67 x 4.62 x 2.51	1378	020_weapon/Shotgun168.glb
+Shotgun169	버스트 샷건 L4 MC	shotgun	9.67 x 4.62 x 2.51	1378	020_weapon/Shotgun169.glb
+Shotgun17	브루트 샷건 L3	shotgun	10.11 x 4.46 x 3.38	906	020_weapon/Shotgun17.glb
+Shotgun170	브루트 샷건 L4 HC	shotgun	10.37 x 4.62 x 2.69	956	020_weapon/Shotgun170.glb
+Shotgun171	브루트 샷건 L4 MC	shotgun	10.37 x 4.62 x 2.69	956	020_weapon/Shotgun171.glb
+Shotgun172	리볼버 샷건 L4 HC	shotgun	10.56 x 4.92 x 2.1	1828	020_weapon/Shotgun172.glb
+Shotgun173	리볼버 샷건 L4 MC	shotgun	10.56 x 4.92 x 2.1	1828	020_weapon/Shotgun173.glb
+Shotgun174	블레이드 샷건 L4HC	shotgun	9.07 x 4.61 x 3.76	1456	020_weapon/Shotgun174.glb
+Shotgun175	해적침공 너굴단 강력한 샷건	shotgun	10.08 x 5.7 x 3.23	1748	020_weapon/Shotgun175.glb
+shotgun176		shotgun	9.31 x 4.11 x 3.43	948	020_weapon/shotgun176.glb
+Shotgun177	슈팅스타 샷건 L4 HC	shotgun	9.82 x 4.72 x 2.67	1326	020_weapon/Shotgun177.glb
+Shotgun178	블랭크 샷건 L4 HC	shotgun	9.32 x 5.35 x 3.78	1102	020_weapon/Shotgun178.glb
+Shotgun179	오리진 샷건 L4 HC	shotgun	8.86 x 4.05 x 2	2434	020_weapon/Shotgun179.glb
+Shotgun18	리볼버 샷건 R3	shotgun	10.02 x 4.71 x 2.42	1878	020_weapon/Shotgun18.glb
+Shotgun180	이탈리안 샷건 L4 HC	shotgun	9.99 x 4.66 x 2.79	2860	020_weapon/Shotgun180.glb
+Shotgun181	세이버 샷건 L4 S_골드버전	shotgun	10.34 x 4.69 x 3.17	933	020_weapon/Shotgun181.glb
+Shotgun182	코튼 샷건 L4 S	shotgun	9.62 x 4.71 x 3.17	1296	020_weapon/Shotgun182.glb
+Shotgun183	세이버 샷건 S4 S	shotgun	10.34 x 4.69 x 3.17	933	020_weapon/Shotgun183.glb
+Shotgun184	버스트 샷건 L4 S	shotgun	9.67 x 4.62 x 2.51	1378	020_weapon/Shotgun184.glb
+Shotgun185	브루트 샷건 L4 S	shotgun	10.37 x 4.62 x 2.69	956	020_weapon/Shotgun185.glb
+Shotgun186	리볼버 샷건 L4 S	shotgun	10.56 x 4.92 x 2.1	1828	020_weapon/Shotgun186.glb
+Shotgun187	메가샤크 샷건 L4HC	shotgun	9.83 x 5.14 x 3.91	1591	020_weapon/Shotgun187.glb
+Shotgun188	플래닛 샷건 L4 HC	shotgun	9.58 x 4.3 x 3.22	1914	020_weapon/Shotgun188.glb
+Shotgun189	가야금 L4HC	shotgun	9.19 x 4.84 x 2.14	1749	020_weapon/Shotgun189.glb
+Shotgun19	드래곤 샷건 L1	shotgun	8.4 x 4.54 x 3.5	706	020_weapon/Shotgun19.glb
+Shotgun190	타임슬립 리볼버 샷건 L4 HC	shotgun	9.58 x 5.11 x 3.6	3457	020_weapon/Shotgun190.glb
+Shotgun191	초능력전터렛샷건	shotgun		12	020_weapon/Shotgun191.glb
+Shotgun192	커맨더호크 샷건 L4 HC	shotgun	9.82 x 4.95 x 2.85	3314	020_weapon/Shotgun192.glb
+Shotgun193	데인저울프 샷건 L4HC	shotgun	10.67 x 5.61 x 3.73	2448	020_weapon/Shotgun193.glb
+Shotgun194	시티캅 샷건 L4 HC	shotgun	9.77 x 4.93 x 4.1	2474	020_weapon/Shotgun194.glb
+Shotgun196	커맨더옥토 샷건 L4 HC	shotgun	9.08 x 5.69 x 3.48	4287	020_weapon/Shotgun196.glb
+Shotgun197	엔틱 보우 샷건 L4 HC	shotgun	9.32 x 6.28 x 3.59	3250	020_weapon/Shotgun197.glb
+Shotgun198	스윔덕 샷건 L4HC	shotgun	8.95 x 6.17 x 3.83	2694	020_weapon/Shotgun198.glb
+Shotgun199	커맨더다크 샷건	shotgun	9.44 x 5.15 x 3.27	2296	020_weapon/Shotgun199.glb
+Shotgun2	밸런스 샷건	shotgun	10.08 x 4.26 x 3.09	516	020_weapon/Shotgun2.glb
+Shotgun20	코튼 샷건 L1 매력	shotgun	9.25 x 4.43 x 3.46	550	020_weapon/Shotgun20.glb
+Shotgun200	해적침공 유저 샷건 L4 HC	shotgun	9.52 x 4.55 x 2.06	60	020_weapon/Shotgun200.glb
+Shotgun201	코튼 샷건 L4 HC 레드	shotgun	9.62 x 4.71 x 3.17	1296	020_weapon/Shotgun201.glb
+Shotgun202	코튼 샷건 L4 HC 블루	shotgun	9.62 x 4.71 x 3.17	1296	020_weapon/Shotgun202.glb
+Shotgun203	코튼 샷건 L4 HC 퍼플	shotgun	9.62 x 4.71 x 3.17	1296	020_weapon/Shotgun203.glb
+Shotgun204	브루트 샷건 L4 HC 레드	shotgun	10.37 x 4.62 x 2.69	956	020_weapon/Shotgun204.glb
+Shotgun205	브루트 샷건 L4 HC 블루	shotgun	10.37 x 4.62 x 2.69	956	020_weapon/Shotgun205.glb
+Shotgun206	브루트 샷건 L4 HC 퍼플	shotgun	10.37 x 4.62 x 2.69	956	020_weapon/Shotgun206.glb
+Shotgun207	버스트 샷건 L4 HC 레드	shotgun	9.68 x 4.62 x 2.51	1378	020_weapon/Shotgun207.glb
+Shotgun208	버스트 샷건 L4 HC 블루	shotgun	9.68 x 4.62 x 2.51	1378	020_weapon/Shotgun208.glb
+Shotgun209	버스트 샷건 L4 HC 퍼플	shotgun	9.68 x 4.62 x 2.51	1378	020_weapon/Shotgun209.glb
+Shotgun21	버스트 샷건 L1 매력	shotgun	10.08 x 4.26 x 3.09	516	020_weapon/Shotgun21.glb
+Shotgun210	리볼버 샷건 L4 HC 레드	shotgun	10.56 x 4.92 x 2.1	1828	020_weapon/Shotgun210.glb
+Shotgun211	리볼버 샷건 L4 HC 블루	shotgun	10.56 x 4.92 x 2.1	1828	020_weapon/Shotgun211.glb
+Shotgun212	리볼버 샷건 L4 HC 퍼플	shotgun	10.56 x 4.92 x 2.1	1828	020_weapon/Shotgun212.glb
+Shotgun213	세이버 샷건 L4 HC 레드	shotgun	10.34 x 4.69 x 3.17	933	020_weapon/Shotgun213.glb
+Shotgun214	세이버 샷건 L4 HC 블루	shotgun	10.34 x 4.69 x 3.17	933	020_weapon/Shotgun214.glb
+Shotgun215	세이버 샷건 L4 HC 퍼플	shotgun	10.34 x 4.69 x 3.17	933	020_weapon/Shotgun215.glb
+Shotgun216	캡틴스컬 샷건 L4HC	shotgun	10.69 x 5.37 x 3.15	1380	020_weapon/Shotgun216.glb
+Shotgun217	패션스쿨 샷건 L4HC	shotgun	9.51 x 4.43 x 3.8	3054	020_weapon/Shotgun217.glb
+Shotgun218	로두마니 샷건 L4HC	shotgun	9.91 x 5.24 x 2.45	1499	020_weapon/Shotgun218.glb
+Shotgun219	폭주기관차 샷건 L4HC	shotgun	10.1 x 4.98 x 3.43	4126	020_weapon/Shotgun219.glb
+Shotgun22	세이버 샷건 S1 매력	shotgun	10.08 x 4.26 x 3.09	516	020_weapon/Shotgun22.glb
+Shotgun220	다크 랩터 샷건 L4HC	shotgun	9.98 x 4.34 x 2.18	744	020_weapon/Shotgun220.glb
+Shotgun221	코튼 샷건 L5	shotgun	9.62 x 5.79 x 3.17	1836	020_weapon/Shotgun221.glb
+Shotgun222	버스트 샷건 L5	shotgun	9.79 x 5.43 x 5.03	1644	020_weapon/Shotgun222.glb
+Shotgun223	세이버 샷건 L5	shotgun	10.29 x 5.46 x 3.17	1315	020_weapon/Shotgun223.glb
+Shotgun224	브루트 샷건 L5	shotgun	10.28 x 4.91 x 2.86	1372	020_weapon/Shotgun224.glb
+Shotgun23	브루트 샷건 L1 매력	shotgun	10.08 x 4.26 x 3.09	516	020_weapon/Shotgun23.glb
+Shotgun24	랩터 샷건	shotgun	9.98 x 4.34 x 2.18	736	020_weapon/Shotgun24.glb
+Shotgun25	슈페리얼 샷건	shotgun	8.66 x 4.23 x 3.03	454	020_weapon/Shotgun25.glb
+Shotgun26	슈페리얼 샷건 HC	shotgun	9.13 x 4.24 x 3.04	648	020_weapon/Shotgun26.glb
+Shotgun27	코튼 샷건 L3 HC	shotgun	9.6 x 4.46 x 3.64	1022	020_weapon/Shotgun27.glb
+Shotgun28	코튼 샷건 L2 HC	shotgun	9.83 x 4.53 x 3.43	754	020_weapon/Shotgun28.glb
+Shotgun29	래빗 샷건 HC	shotgun	9.72 x 5.17 x 4.2	1184	020_weapon/Shotgun29.glb
+Shotgun3	코튼 샷건 L1	shotgun	9.25 x 4.43 x 3.46	550	020_weapon/Shotgun3.glb
+Shotgun30	슈페리얼 샷건 HC	shotgun	9.13 x 4.24 x 3.04	648	020_weapon/Shotgun30.glb
+Shotgun308	버스트 샷건 L2 레드	shotgun	10.06 x 5.25 x 2.66	704	020_weapon/Shotgun308.glb
+Shotgun309	버스트 샷건 L2 HC	shotgun	10.06 x 5.26 x 2.65	736	020_weapon/Shotgun309.glb
+Shotgun31	코튼 샷건 L2 레드	shotgun	9.81 x 4.53 x 3.43	792	020_weapon/Shotgun31.glb
+Shotgun310	데빌 샷건 HC	shotgun	9.86 x 5.42 x 7.18	1022	020_weapon/Shotgun310.glb
+Shotgun32	코튼 샷건 L2 블루	shotgun	9.83 x 4.53 x 3.43	792	020_weapon/Shotgun32.glb
+Shotgun33	코튼 샷건 L2 골드	shotgun	9.9 x 4.53 x 3.36	754	020_weapon/Shotgun33.glb
+Shotgun34	세이버 샷건 S2 레드	shotgun	9.33 x 4.54 x 3.64	666	020_weapon/Shotgun34.glb
+Shotgun35	세이버 샷건 S2 블루	shotgun	9.33 x 4.54 x 3.64	666	020_weapon/Shotgun35.glb
+Shotgun36	세이버 샷건 S2 골드	shotgun	9.33 x 4.54 x 3.64	666	020_weapon/Shotgun36.glb
+Shotgun37	세이버 샷건 S2 HC	shotgun	9.33 x 4.54 x 3.64	666	020_weapon/Shotgun37.glb
+Shotgun38	브루트 샷건 L3 HC	shotgun	10.1 x 4.46 x 3.38	906	020_weapon/Shotgun38.glb
+Shotgun39	랩터 샷건	shotgun	9.98 x 4.34 x 2.18	736	020_weapon/Shotgun39.glb
+Shotgun4	버스트 샷건 L1	shotgun	10.01 x 4.98 x 2.58	554	020_weapon/Shotgun4.glb
+Shotgun40	버스트 샷건 L3 HC	shotgun	11.06 x 5.96 x 3.48	1156	020_weapon/Shotgun40.glb
+Shotgun41	세이버 샷건 S3 HC	shotgun	9.99 x 4.79 x 3.74	992	020_weapon/Shotgun41.glb
+Shotgun42	브루트 샷건 L2 HC	shotgun	9.6 x 4.59 x 3.4	822	020_weapon/Shotgun42.glb
+Shotgun43	드래곤 샷건	shotgun	8.55 x 4.72 x 3.51	906	020_weapon/Shotgun43.glb
+Shotgun44	슈퍼 드래곤 샷건HC	shotgun	8.82 x 4.85 x 3.87	1206	020_weapon/Shotgun44.glb
+Shotgun45	인더스트 샷건 HC	shotgun	9.59 x 4.19 x 3.95	842	020_weapon/Shotgun45.glb
+Shotgun49	라이트닝 샷건 HC	shotgun	11.1 x 5.46 x 3.39	631	020_weapon/Shotgun49.glb
+Shotgun5	세이버 샷건 S1	shotgun	9.16 x 4.65 x 3.51	535	020_weapon/Shotgun5.glb
+Shotgun50	슈팅스타 샷건 HC	shotgun	9.88 x 4.32 x 3.44	1068	020_weapon/Shotgun50.glb
+Shotgun53	블래스트 샷건 HC	shotgun	8.2 x 4.36 x 1.84	826	020_weapon/Shotgun53.glb
+Shotgun54	사이클론 샷건 HC	shotgun	9.06 x 4.86 x 3.95	765	020_weapon/Shotgun54.glb
+Shotgun55	블레이드 샷건 HC	shotgun	9.8 x 4.53 x 2.39	1370	020_weapon/Shotgun55.glb
+Shotgun59	코튼 샷건 L3 HC 골드	shotgun	9.62 x 4.46 x 3.62	1014	020_weapon/Shotgun59.glb
+Shotgun6	브루트 샷건 L1	shotgun	9.26 x 4.44 x 3.46	648	020_weapon/Shotgun6.glb
+Shotgun61	버스트 샷건 L3 HC 골드	shotgun	11.06 x 5.96 x 3.49	1156	020_weapon/Shotgun61.glb
+Shotgun62	버스트 샷건 L3 MC	shotgun	11.06 x 5.97 x 3.49	1156	020_weapon/Shotgun62.glb
+Shotgun63	세이버 샷건 S3 MC	shotgun	9.99 x 4.79 x 3.74	992	020_weapon/Shotgun63.glb
+Shotgun64	브루트 샷건 L3 HC 골드	shotgun	10.11 x 4.46 x 3.37	906	020_weapon/Shotgun64.glb
+Shotgun65	브루트 샷건 L3 MC	shotgun	10.11 x 4.46 x 3.37	906	020_weapon/Shotgun65.glb
+Shotgun66	세이버 샷건 S3 HC 골드	shotgun	10 x 4.79 x 3.75	996	020_weapon/Shotgun66.glb
+Shotgun68	코튼 샷건 L3 MC	shotgun	9.6 x 4.46 x 3.64	1022	020_weapon/Shotgun68.glb
+Shotgun69	스네이크 샷건 HC	shotgun	10.79 x 5.38 x 4.8	884	020_weapon/Shotgun69.glb
+Shotgun7	코튼 샷건 L2	shotgun	9.83 x 4.5 x 3.51	622	020_weapon/Shotgun7.glb
+Shotgun71	라이언 샷건 HC	shotgun	10.12 x 5.82 x 5.52	929	020_weapon/Shotgun71.glb
+Shotgun72	캡틴 크로우 샷건 HC	shotgun	11.3 x 5.38 x 3.65	1934	020_weapon/Shotgun72.glb
+Shotgun73	리볼버 샷건 R3 HC	shotgun	10.02 x 4.71 x 2.42	1878	020_weapon/Shotgun73.glb
+Shotgun74	리볼버 샷건 R3 MC	shotgun	10.02 x 4.71 x 2.42	1878	020_weapon/Shotgun74.glb
+Shotgun75	리볼버 샷건 R3 HC 골드	shotgun	10.02 x 4.71 x 2.42	1878	020_weapon/Shotgun75.glb
+Shotgun76	제논 샷건 L3 HC	shotgun	9.36 x 4.54 x 3.69	907	020_weapon/Shotgun76.glb
+Shotgun77	슈퍼 너굴단 샷건 HC	shotgun	10.1 x 5.71 x 3.25	1748	020_weapon/Shotgun77.glb
+Shotgun78	돌핀 샷건 HC	shotgun	9.66 x 5.4 x 3.35	1062	020_weapon/Shotgun78.glb
+Shotgun79	팬텀 샷건 HC	shotgun	9.69 x 4.79 x 3.93	1036	020_weapon/Shotgun79.glb
+Shotgun8	버스트 샷건 L2	shotgun	10.06 x 5.27 x 2.66	704	020_weapon/Shotgun8.glb
+Shotgun80	크로스 샷건 HC	shotgun	10.13 x 5.66 x 2.88	1008	020_weapon/Shotgun80.glb
+Shotgun81	연습 샷건 L3	shotgun	10.71 x 4.48 x 2.8	602	020_weapon/Shotgun81.glb
+Shotgun82	페가수스 샷건 HC	shotgun	10.44 x 5.45 x 3.8	1284	020_weapon/Shotgun82.glb
+Shotgun83	캡틴 스컬 샷건 HC	shotgun	10.69 x 5.37 x 3.15	1380	020_weapon/Shotgun83.glb
+Shotgun84	포뮬러 샷건 HC	shotgun	9.8 x 5.11 x 4.02	998	020_weapon/Shotgun84.glb
+Shotgun86	쉐도우 샷건 HC	shotgun	10.61 x 5.02 x 3.12	1104	020_weapon/Shotgun86.glb
+Shotgun87	매직스톤 샷건 HC	shotgun	10.32 x 6.42 x 3.56	1456	020_weapon/Shotgun87.glb
+Shotgun88	랩터 샷건 HC	shotgun	9.98 x 4.34 x 2.18	744	020_weapon/Shotgun88.glb
+Shotgun89	골드킹 샷건 HC	shotgun	9.99 x 5.15 x 4.4	1764	020_weapon/Shotgun89.glb
+Shotgun9	세이버 샷건 S2	shotgun	9.32 x 4.54 x 3.64	634	020_weapon/Shotgun9.glb
+Shotgun90	플라즈마 샷건 HC	shotgun	11.49 x 6.08 x 3.77	1125	020_weapon/Shotgun90.glb
+Shotgun92	스페이스 샷건 HC	shotgun	10.46 x 5.7 x 3.3	1274	020_weapon/Shotgun92.glb
+Shotgun93	핑크하트 샷건 HC	shotgun	10.66 x 5.43 x 3.69	2004	020_weapon/Shotgun93.glb
+Shotgun94	슈퍼 드래곤 샷건HC 플래티넘(웨폰마스터)	shotgun	8.82 x 4.85 x 3.87	1206	020_weapon/Shotgun94.glb
+Shotgun97	로두마니 샷건 HC	shotgun	9.91 x 5.24 x 2.46	1499	020_weapon/Shotgun97.glb
+Shotgun98	펌킨 샷건 HC	shotgun	10.54 x 5.91 x 5.74	1742	020_weapon/Shotgun98.glb
+Shotgun99	이글아이 샷건HC	shotgun	9.88 x 4.77 x 2.14	1406	020_weapon/Shotgun99.glb
+SniperRifle	연습 스나이퍼 라이플	sniper	11.03 x 5.95 x 9.69	1216	020_weapon/SniperRifle.glb
+SniperRifle1	연습 스나이퍼 라이플 L2	sniper	10.85 x 6.01 x 10.59	1736	020_weapon/SniperRifle1.glb
+SniperRifle10	세이버 스나이퍼 라이플 S2	sniper	13.54 x 6.06 x 11.05	1634	020_weapon/SniperRifle10.glb
+SniperRifle100	엑스칼리버 스나이퍼 HC	sniper	12.27 x 6.33 x 11.48	4560	020_weapon/SniperRifle100.glb
+SniperRifle101	트론 스나이퍼HC	sniper	12.37 x 6.87 x 10.89	2296	020_weapon/SniperRifle101.glb
+SniperRifle102	트리케라 스나이퍼HC	sniper	13.45 x 6.39 x 11.38	2960	020_weapon/SniperRifle102.glb
+SniperRifle103	피크닉플라워 스나이퍼HC	sniper	13.85 x 5.87 x 11.09	4412	020_weapon/SniperRifle103.glb
+SniperRifle104	데몬로드 스나이퍼HC	sniper	13.24 x 7.33 x 10.9	3078	020_weapon/SniperRifle104.glb
+SniperRifle105	청새치 스나이퍼HC	sniper	13.59 x 7.03 x 11.66	2298	020_weapon/SniperRifle105.glb
+SniperRifle106	프로토타입 스나이퍼 HC	sniper	11.66 x 6.1 x 11.35	2056	020_weapon/SniperRifle106.glb
+SniperRifle107	팬더린 스나이퍼L2HC	sniper	12.57 x 5.79 x 12.11	2392	020_weapon/SniperRifle107.glb
+SniperRifle108	팬더린 스나이퍼 HC	sniper	11.59 x 6.15 x 10.45	3096	020_weapon/SniperRifle108.glb
+SniperRifle109	오동나무 스나이퍼MC	sniper	13.27 x 5.04 x 9.06	3368	020_weapon/SniperRifle109.glb
+SniperRifle11	리볼버 스나이퍼 라이플 R2	sniper	12.71 x 7.16 x 11.76	2500	020_weapon/SniperRifle11.glb
+SniperRifle110	젠틀맨 스나이퍼HC	sniper	10.93 x 4.59 x 10.71	3276	020_weapon/SniperRifle110.glb
+SniperRifle111	우가우가 스나이퍼HC	sniper	11.5 x 6.17 x 10.5	3184	020_weapon/SniperRifle111.glb
+SniperRifle112	페어리테일 스나이퍼	sniper	13.01 x 6.51 x 11.87	6296	020_weapon/SniperRifle112.glb
+SniperRifle113	잠수함 스나이퍼	sniper	12.06 x 5.58 x 10.05	3284	020_weapon/SniperRifle113.glb
+SniperRifle114	블랙소드 스나이퍼	sniper	11.85 x 5.53 x 10.57	1900	020_weapon/SniperRifle114.glb
+SniperRifle115	클레릭 스나이퍼	sniper	12.08 x 6.13 x 11.24	3132	020_weapon/SniperRifle115.glb
+SniperRifle116	엔지니어 스나이퍼HC	sniper	12.81 x 6.09 x 11.62	4396	020_weapon/SniperRifle116.glb
+SniperRifle117	기린 스나이퍼HC	sniper	13.16 x 6.67 x 10.96	4340	020_weapon/SniperRifle117.glb
+SniperRifle118	본드래곤 스나이퍼HC	sniper	12.85 x 5.41 x 11.23	6544	020_weapon/SniperRifle118.glb
+SniperRifle119	스노우맨 스나이퍼	sniper	10.74 x 6.25 x 9.48	2884	020_weapon/SniperRifle119.glb
+SniperRifle12	브루트 스나이퍼라이플 L2	sniper	13.84 x 6.53 x 12.25	1986	020_weapon/SniperRifle12.glb
+SniperRifle120	바로크 스나이퍼HC	sniper	13.11 x 6.75 x 11.63	5262	020_weapon/SniperRifle120.glb
+SniperRifle121	새벽종 스나이퍼HC	sniper	11.89 x 6.27 x 10.66	5780	020_weapon/SniperRifle121.glb
+SniperRifle122	스팅거 스나이퍼	sniper	11.45 x 6.23 x 10.41	3416	020_weapon/SniperRifle122.glb
+SniperRifle123	리볼버 스나이퍼 S	sniper	12.89 x 6.36 x 12.05	3728	020_weapon/SniperRifle123.glb
+SniperRifle124	코튼 스나이퍼 S	sniper	11.65 x 5.64 x 11.35	3312	020_weapon/SniperRifle124.glb
+SniperRifle125	브루트 스나이퍼라이플 S	sniper	13.81 x 6.58 x 12.35	2168	020_weapon/SniperRifle125.glb
+SniperRifle126	세이버 스나이퍼라이플 S3 S	sniper	13.68 x 6.13 x 11.33	1596	020_weapon/SniperRifle126.glb
+SniperRifle127	버스트 스나이퍼라이플 S	sniper	10.77 x 5.98 x 9.86	1722	020_weapon/SniperRifle127.glb
+SniperRifle128	발키리 스나이퍼 HC	sniper	12.38 x 6.1 x 11.01	2532	020_weapon/SniperRifle128.glb
+SniperRifle129	근위병 스나이퍼HC	sniper	11.74 x 4.98 x 11.41	2524	020_weapon/SniperRifle129.glb
+SniperRifle13	코튼 스나이퍼 L2 HC	sniper	11.39 x 6.3 x 11.27	2108	020_weapon/SniperRifle13.glb
+SniperRifle130	버닝 스나이퍼	sniper	11.54 x 5.87 x 11.25	3574	020_weapon/SniperRifle130.glb
+SniperRifle131	메카트론 스나이퍼 HC	sniper	11.85 x 5.53 x 10.57	1900	020_weapon/SniperRifle131.glb
+SniperRifle132	웨폰마스터 스나이퍼 L1	sniper	11.38 x 4.87 x 9.71	1274	020_weapon/SniperRifle132.glb
+SniperRifle133	근두운 스나이퍼 HC	sniper	11.33 x 5.63 x 11.05	2972	020_weapon/SniperRifle133.glb
+SniperRifle134	용비어천 스나이퍼 HC	sniper	11.9 x 6.35 x 11.06	4568	020_weapon/SniperRifle134.glb
+SniperRifle136	웨딩송 스나이퍼 HC	sniper	11.61 x 6 x 11.09	5468	020_weapon/SniperRifle136.glb
+SniperRifle137	코튼 스나이퍼 L4HC	sniper	11.21 x 5.4 x 11.29	3730	020_weapon/SniperRifle137.glb
+SniperRifle138	캡틴쉐도우 스나이퍼 HC	sniper	12.54 x 5.55 x 10.36	4196	020_weapon/SniperRifle138.glb
+SniperRifle139	컴뱃 스나이퍼 HC	sniper	11.38 x 5.6 x 9.52	2892	020_weapon/SniperRifle139.glb
+SniperRifle14	버스트 스나이퍼라이플 L3	sniper	11.72 x 6.35 x 10.72	1616	020_weapon/SniperRifle14.glb
+SniperRifle140	레스큐 스나이퍼 HC	sniper	12.07 x 5.54 x 10.73	1612	020_weapon/SniperRifle140.glb
+SniperRifle141	코튼 스나이퍼 L4MC	sniper	11.21 x 5.4 x 11.29	3730	020_weapon/SniperRifle141.glb
+SniperRifle142	NPC 강력한 스나이퍼 HC	sniper	12.87 x 5.82 x 11.04	2620	020_weapon/SniperRifle142.glb
+SniperRifle143	세이버 스나이퍼 L4 MC	sniper	12.87 x 5.82 x 11.04	2620	020_weapon/SniperRifle143.glb
+SniperRifle144	버스트 스나이퍼 L4 HC	sniper	11.37 x 5.81 x 11.32	3408	020_weapon/SniperRifle144.glb
+SniperRifle145	버스트 스나이퍼 L4 HC	sniper	11.37 x 5.81 x 11.32	3408	020_weapon/SniperRifle145.glb
+SniperRifle146	브루트 스나이퍼 L4 HC	sniper	12.99 x 6.37 x 12.08	2282	020_weapon/SniperRifle146.glb
+SniperRifle147	브루트 스나이퍼 L4 HC	sniper	12.99 x 6.37 x 12.08	2282	020_weapon/SniperRifle147.glb
+SniperRifle148	리볼버 스나이퍼 L4 HC	sniper	12.41 x 6.2 x 11.27	4116	020_weapon/SniperRifle148.glb
+SniperRifle149	리볼버 스나이퍼 L4 MC	sniper	12.41 x 6.2 x 11.27	4116	020_weapon/SniperRifle149.glb
+SniperRifle15	세이버 스나이퍼라이플 S3	sniper	13.68 x 6.13 x 11.33	1596	020_weapon/SniperRifle15.glb
+SniperRifle150	블레이드 스나이퍼 L4HC	sniper	12 x 6.18 x 12.11	4292	020_weapon/SniperRifle150.glb
+SniperRifle151	연습 스나이퍼 라이플 L4	sniper	11.74 x 5.61 x 10.84	2124	020_weapon/SniperRifle151.glb
+SniperRifle152	슈팅스타 스나이퍼 L4 HC	sniper	11.59 x 5.97 x 10.65	4060	020_weapon/SniperRifle152.glb
+SniperRifle153	인피니티 스나이퍼 L4 HC	sniper	10.91 x 4.93 x 8.6	5132	020_weapon/SniperRifle153.glb
+SniperRifle154	이탈리안 스나이퍼 L4 HC	sniper	10.85 x 5.46 x 10.59	6900	020_weapon/SniperRifle154.glb
+SniperRifle155	슈퍼 세이버 스나이퍼 L4 S	sniper	12.87 x 5.82 x 11.04	2620	020_weapon/SniperRifle155.glb
+SniperRifle156	코튼 스나이퍼 L4 S	sniper	11.21 x 5.4 x 11.29	3730	020_weapon/SniperRifle156.glb
+SniperRifle157	세이버 스나이퍼 L4 S	sniper	12.87 x 5.82 x 11.04	2620	020_weapon/SniperRifle157.glb
+SniperRifle158	버스트 스나이퍼 L4 S	sniper	11.37 x 5.81 x 11.32	3408	020_weapon/SniperRifle158.glb
+SniperRifle159	브루트 스나이퍼 L4 S	sniper	12.99 x 6.37 x 12.08	2282	020_weapon/SniperRifle159.glb
+SniperRifle16	코튼 스나이퍼 라이플 L3	sniper	11.66 x 5.63 x 11.35	3312	020_weapon/SniperRifle16.glb
+SniperRifle160	리볼버 스나이퍼 L4 S	sniper	12.41 x 6.2 x 11.27	4116	020_weapon/SniperRifle160.glb
+SniperRifle161	메가샤크 스나이퍼 L4HC	sniper	10.91 x 5.8 x 9.87	4912	020_weapon/SniperRifle161.glb
+SniperRifle162	플래닛 스나이퍼 L4 HC	sniper	12 x 5.42 x 10.47	5880	020_weapon/SniperRifle162.glb
+SniperRifle163	타임슬립 리볼버 스나이퍼 L4 HC	sniper	11.26 x 5.36 x 10.36	7800	020_weapon/SniperRifle163.glb
+SniperRifle164	데인저울프 스나이퍼 L4 HC	sniper	11.42 x 6.53 x 11.01	5912	020_weapon/SniperRifle164.glb
+SniperRifle165	시티캅 스나이퍼 L4 HC	sniper	11.55 x 5.29 x 10.96	6312	020_weapon/SniperRifle165.glb
+SniperRifle167	커맨더호크 스나이퍼 L4HC	sniper	11.44 x 6.61 x 11.97	9076	020_weapon/SniperRifle167.glb
+SniperRifle168	커맨더옥토 스나이퍼 L4HC	sniper	12.12 x 6.54 x 11.09	7933	020_weapon/SniperRifle168.glb
+SniperRifle169	엔틱 보우 스나이퍼 L4HC	sniper	10.74 x 5.48 x 10.38	9644	020_weapon/SniperRifle169.glb
+SniperRifle17	리볼버 스나이퍼 라이플 R3	sniper	12.89 x 6.36 x 12.05	3728	020_weapon/SniperRifle17.glb
+SniperRifle170	스윔덕 스나이퍼	sniper	11.5 x 6.58 x 10.92	7744	020_weapon/SniperRifle170.glb
+SniperRifle171	폭주기관차 스나이퍼 L4HC	sniper	11.55 x 5.33 x 11.25	7540	020_weapon/SniperRifle171.glb
+SniperRifle172	코튼 스나이퍼 L4 HC 레드	sniper	11.21 x 5.4 x 11.29	3730	020_weapon/SniperRifle172.glb
+SniperRifle173	코튼 스나이퍼 L4 HC 블루	sniper	11.21 x 5.4 x 11.29	3730	020_weapon/SniperRifle173.glb
+SniperRifle174	코튼 스나이퍼 L4 HC 퍼플	sniper	11.21 x 5.4 x 11.29	3730	020_weapon/SniperRifle174.glb
+SniperRifle175	브루트 스나이퍼 L4 HC 레드	sniper	12.99 x 6.37 x 12.08	2282	020_weapon/SniperRifle175.glb
+SniperRifle176	브루트 스나이퍼 L4 HC 블루	sniper	12.99 x 6.37 x 12.08	2282	020_weapon/SniperRifle176.glb
+SniperRifle177	브루트 스나이퍼 L4 HC 퍼플	sniper	12.99 x 6.37 x 12.08	2282	020_weapon/SniperRifle177.glb
+SniperRifle178	버스트 스나이퍼 L4 HC 레드	sniper	11.37 x 5.81 x 11.33	3408	020_weapon/SniperRifle178.glb
+SniperRifle179	버스트 스나이퍼 L4 HC 블루	sniper	11.37 x 5.81 x 11.33	3408	020_weapon/SniperRifle179.glb
+SniperRifle18	브루트 스나이퍼라이플 L3	sniper	13.82 x 6.58 x 12.35	2168	020_weapon/SniperRifle18.glb
+SniperRifle180	버스트 스나이퍼 L4 HC 퍼플	sniper	11.37 x 5.81 x 11.33	3408	020_weapon/SniperRifle180.glb
+SniperRifle181	리볼버 스나이퍼 L4 HC 레드	sniper	12.41 x 6.2 x 11.27	4116	020_weapon/SniperRifle181.glb
+SniperRifle182	리볼버 스나이퍼 L4 HC 블루	sniper	12.41 x 6.2 x 11.27	4116	020_weapon/SniperRifle182.glb
+SniperRifle183	리볼버 스나이퍼 L4 HC 퍼플	sniper	12.41 x 6.2 x 11.27	4116	020_weapon/SniperRifle183.glb
+SniperRifle184	세이버 스나이퍼 L4 HC 레드	sniper	12.87 x 5.82 x 11.04	2620	020_weapon/SniperRifle184.glb
+SniperRifle185	세이버 스나이퍼 L4 HC 블루	sniper	12.87 x 5.82 x 11.04	2620	020_weapon/SniperRifle185.glb
+SniperRifle186	세이버 스나이퍼 L4 HC 퍼플	sniper	12.87 x 5.82 x 11.04	2620	020_weapon/SniperRifle186.glb
+SniperRifle187	메디 스나이퍼 L4HC	sniper	12.07 x 5.54 x 10.73	1612	020_weapon/SniperRifle187.glb
+SniperRifle188	패션스쿨 스나이퍼 L4HC	sniper	11.86 x 5.88 x 11.25	5372	020_weapon/SniperRifle188.glb
+SniperRifle189	로두마니 스나이퍼 L4HC	sniper	11.99 x 6.02 x 11.35	4046	020_weapon/SniperRifle189.glb
+SniperRifle190	캡틴스컬 스나이퍼 L4HC	sniper	12.57 x 6.02 x 11.54	2020	020_weapon/SniperRifle190.glb
+SniperRifle191	다크 랩터 스나이퍼 L4HC	sniper	10.77 x 5.79 x 10.99	1812	020_weapon/SniperRifle191.glb
+SniperRifle192	커맨더다크 스나이퍼 L4HC	sniper	11.69 x 6.7 x 11.98	7976	020_weapon/SniperRifle192.glb
+SniperRifle193	코튼 스나이퍼 L5HC	sniper	11.2 x 5.41 x 11.28	4586	020_weapon/SniperRifle193.glb
+SniperRifle194	버스트 스나이퍼 L5HC	sniper	11.54 x 6.52 x 11.32	4288	020_weapon/SniperRifle194.glb
+SniperRifle195	세이버 스나이퍼 L5HC	sniper	12.82 x 7.49 x 11.08	4004	020_weapon/SniperRifle195.glb
+SniperRifle196	브루트 스나이퍼 L5HC	sniper	12.99 x 6.5 x 12.02	4226	020_weapon/SniperRifle196.glb
+SniperRifle2	밸런스 스나이퍼 라이플	sniper	10.94 x 6.12 x 11.25	1541	020_weapon/SniperRifle2.glb
+SniperRifle20	드래곤 스나이퍼 라이플 L1	sniper	10.81 x 5.5 x 9.64	1876	020_weapon/SniperRifle20.glb
+SniperRifle200	해적침공 유저 스나이퍼 L4 HC	sniper	11.44 x 6.16 x 10.44	216	020_weapon/SniperRifle200.glb
+SniperRifle21	코튼 스나이퍼 L1 매력	sniper	11.13 x 6.13 x 11.2	1784	020_weapon/SniperRifle21.glb
+SniperRifle22	버스트 스나이퍼 L1 매력	sniper	11.11 x 6.09 x 11.19	1784	020_weapon/SniperRifle22.glb
+SniperRifle23	리볼버 스나이퍼 R1 매력	sniper	11.11 x 6.09 x 11.19	1784	020_weapon/SniperRifle23.glb
+SniperRifle24	세이버 스나이퍼 S1 매력	sniper	11.11 x 6.09 x 11.19	1784	020_weapon/SniperRifle24.glb
+SniperRifle25	브루트 스나이퍼L1 매력	sniper	11.11 x 6.09 x 11.19	1784	020_weapon/SniperRifle25.glb
+SniperRifle26	랩터 스나이퍼 라이플	sniper	10.76 x 5.79 x 11	1796	020_weapon/SniperRifle26.glb
+SniperRifle27	슈페리얼 스나이퍼	sniper	12.55 x 6.12 x 11.65	1630	020_weapon/SniperRifle27.glb
+SniperRifle28	슈페리얼 스나이퍼 HC	sniper	13.07 x 5.85 x 9.86	2006	020_weapon/SniperRifle28.glb
+SniperRifle29	너구리-스나이퍼 라이플	sniper	11.63 x 5.93 x 11.53	2012	020_weapon/SniperRifle29.glb
+SniperRifle3	코튼 스나이퍼 라이플 L1	sniper	11.11 x 6.09 x 11.19	1784	020_weapon/SniperRifle3.glb
+SniperRifle309	버스트 스나이퍼 L2 레드	sniper	10.91 x 6.08 x 10.11	1484	020_weapon/SniperRifle309.glb
+SniperRifle31	코튼 스나이퍼 L3 HC	sniper	11.66 x 5.63 x 11.35	3364	020_weapon/SniperRifle31.glb
+SniperRifle310	버스트 스나이퍼 L2 HC	sniper	10.87 x 6.13 x 10.15	1484	020_weapon/SniperRifle310.glb
+SniperRifle32	코튼 스나이퍼 L2 HC	sniper	11.39 x 6.3 x 11.27	2108	020_weapon/SniperRifle32.glb
+SniperRifle33	슈페리얼 스나이퍼 HC	sniper	13.07 x 5.85 x 9.86	2006	020_weapon/SniperRifle33.glb
+SniperRifle34	코튼 스나이퍼 L2 레드	sniper	11.35 x 6.29 x 11.23	2092	020_weapon/SniperRifle34.glb
+SniperRifle35	코튼 스나이퍼 L2 블루	sniper	11.35 x 6.29 x 11.23	2092	020_weapon/SniperRifle35.glb
+SniperRifle36	코튼 스나이퍼 L2 골드	sniper	11.35 x 6.28 x 11.29	2092	020_weapon/SniperRifle36.glb
+SniperRifle37	세이버 스나이퍼 라이플 S2 레드	sniper	13.51 x 6.06 x 11.03	1612	020_weapon/SniperRifle37.glb
+SniperRifle38	세이버 스나이퍼 라이플 S2 블루	sniper	13.51 x 6.06 x 11.03	1612	020_weapon/SniperRifle38.glb
+SniperRifle39	세이버 스나이퍼 라이플 S2 골드	sniper	13.5 x 6.06 x 11.03	1612	020_weapon/SniperRifle39.glb
+SniperRifle4	버스트 스나이퍼 라이플 L1	sniper	11.17 x 6.04 x 10.78	1240	020_weapon/SniperRifle4.glb
+SniperRifle40	세이버 스나이퍼 라이플 S2 HC	sniper	13.5 x 6.06 x 11.03	1644	020_weapon/SniperRifle40.glb
+SniperRifle41	브루트 스나이퍼라이플 L3 HC	sniper	13.8 x 6.58 x 12.38	2184	020_weapon/SniperRifle41.glb
+SniperRifle43	버스트 스나이퍼라이플 L3 HC	sniper	10.77 x 5.98 x 9.86	1722	020_weapon/SniperRifle43.glb
+SniperRifle44	세이버 스나이퍼라이플 S3 HC	sniper	13.67 x 6.13 x 11.34	1696	020_weapon/SniperRifle44.glb
+SniperRifle45	브루트 스나이퍼라이플 L2 HC	sniper	13.84 x 6.53 x 12.25	1986	020_weapon/SniperRifle45.glb
+SniperRifle46	드래곤 스나이퍼 라이플	sniper	10.87 x 5.74 x 9.65	2260	020_weapon/SniperRifle46.glb
+SniperRifle47	슈퍼 드래곤 스나이퍼 라이플 HC	sniper	10.95 x 5.73 x 10.07	3164	020_weapon/SniperRifle47.glb
+SniperRifle5	리볼버 스나이퍼 라이플 R1	sniper	12.93 x 6.09 x 11.32	1624	020_weapon/SniperRifle5.glb
+SniperRifle50	슈팅스타 스나이퍼 HC	sniper	11.12 x 5.49 x 10.57	2754	020_weapon/SniperRifle50.glb
+SniperRifle55	블레이드 스나이퍼 L3 HC	sniper	11.34 x 5.88 x 10.92	3188	020_weapon/SniperRifle55.glb
+SniperRifle56	스팀펑크 스나이퍼 HC	sniper	11.79 x 5.51 x 12.01	3964	020_weapon/SniperRifle56.glb
+SniperRifle57	라이트닝 스나이퍼 HC	sniper	12.53 x 6.3 x 11.04	1598	020_weapon/SniperRifle57.glb
+SniperRifle58	캡틴스컬 스나이퍼 HC	sniper	12.57 x 6.02 x 11.54	2020	020_weapon/SniperRifle58.glb
+SniperRifle59	코튼 스나이퍼 L3 HC 골드	sniper	11.65 x 5.63 x 11.33	3344	020_weapon/SniperRifle59.glb
+SniperRifle6	세이버 스나이퍼 라이플 S1	sniper	12.95 x 6.15 x 11.42	1572	020_weapon/SniperRifle6.glb
+SniperRifle61	버스트 스나이퍼 L3 HC 골드	sniper	10.72 x 6.23 x 9.87	1762	020_weapon/SniperRifle61.glb
+SniperRifle62	버스트 스나이퍼 L3 MC	sniper	10.7 x 6.21 x 9.91	1722	020_weapon/SniperRifle62.glb
+SniperRifle63	세이버 스나이퍼라이플 S3 MC	sniper	13.67 x 6.13 x 11.34	1696	020_weapon/SniperRifle63.glb
+SniperRifle64	브루트 스나이퍼 L3 HC 골드	sniper	13.81 x 6.58 x 12.38	2184	020_weapon/SniperRifle64.glb
+SniperRifle65	브루트 스나이퍼라이플 L3 MC	sniper	13.81 x 6.58 x 12.38	2184	020_weapon/SniperRifle65.glb
+SniperRifle66	세이버 스나이퍼 S3 HC 골드	sniper	13.67 x 6.25 x 11.36	1696	020_weapon/SniperRifle66.glb
+SniperRifle68	코튼 스나이퍼 L3 MC	sniper	11.66 x 5.63 x 11.35	3364	020_weapon/SniperRifle68.glb
+SniperRifle69	스네이크 스나이퍼 HC	sniper	13.18 x 7.22 x 11.4	2432	020_weapon/SniperRifle69.glb
+SniperRifle7	브루트 스나이퍼라이플 L1	sniper	13.48 x 6.56 x 11.66	1420	020_weapon/SniperRifle7.glb
+SniperRifle73	리볼버 스나이퍼 R3 HC	sniper	12.89 x 6.36 x 12.04	3728	020_weapon/SniperRifle73.glb
+SniperRifle74	리볼버 스나이퍼 R3 MC	sniper	12.89 x 6.36 x 12.04	3728	020_weapon/SniperRifle74.glb
+SniperRifle75	리볼버 스나이퍼 R3 HC 골드	sniper	12.87 x 6.35 x 12.03	3728	020_weapon/SniperRifle75.glb
+SniperRifle76	제논 스나이퍼 HC	sniper	12.13 x 5.77 x 11.53	2096	020_weapon/SniperRifle76.glb
+SniperRifle77	돌핀 스나이퍼 HC	sniper	12.44 x 5.92 x 11.6	4070	020_weapon/SniperRifle77.glb
+SniperRifle78	팬텀 스나이퍼 HC	sniper	13.75 x 6.3 x 11.92	2708	020_weapon/SniperRifle78.glb
+SniperRifle79	크로스 스나이퍼 HC	sniper	12.02 x 6.61 x 11.26	2656	020_weapon/SniperRifle79.glb
+SniperRifle8	코튼 스나이퍼 라이플 L2	sniper	11.4 x 6.3 x 11.25	1908	020_weapon/SniperRifle8.glb
+SniperRifle80	연습 스나이퍼 라이플 L3	sniper	10.85 x 6.01 x 10.59	1736	020_weapon/SniperRifle80.glb
+SniperRifle81	페가수스 스나이퍼 HC	sniper	11.91 x 6.24 x 11.08	4172	020_weapon/SniperRifle81.glb
+SniperRifle82	포뮬러 스나이퍼 HC	sniper	11.89 x 6.37 x 11.72	2872	020_weapon/SniperRifle82.glb
+SniperRifle83	쉐도우 스나이퍼 HC	sniper	12.45 x 6.24 x 10.79	3236	020_weapon/SniperRifle83.glb
+SniperRifle84	매직스톤 스나이퍼 HC	sniper	10.8 x 5.42 x 9.73	3824	020_weapon/SniperRifle84.glb
+SniperRifle85	랩터 스나이퍼 HC	sniper	10.77 x 5.79 x 10.99	1812	020_weapon/SniperRifle85.glb
+SniperRifle86	골드킹 스나이퍼 HC	sniper	11.98 x 6.65 x 11.03	4706	020_weapon/SniperRifle86.glb
+SniperRifle87	플라즈마 스나이퍼 HC	sniper		3616	020_weapon/SniperRifle87.glb
+SniperRifle88	캡틴 크로우 스나이퍼HC	sniper	11.16 x 5.73 x 10.38	5232	020_weapon/SniperRifle88.glb
+SniperRifle89	스페이스 스나이퍼 HC	sniper	11.98 x 5.75 x 11.62	4420	020_weapon/SniperRifle89.glb
+SniperRifle9	버스트 스나이퍼 라이플 L2	sniper	10.99 x 6.14 x 10.19	1484	020_weapon/SniperRifle9.glb
+SniperRifle90	핑크하트 스나이퍼 HC	sniper	11.28 x 5.73 x 10.64	4364	020_weapon/SniperRifle90.glb
+SniperRifle91	포세이돈 스나이퍼 HC	sniper	13.15 x 8.24 x 12.2	4890	020_weapon/SniperRifle91.glb
+SniperRifle92	슈퍼 드래곤 스나이퍼 라이플 HC 플래티넘(웨폰마스터)	sniper	10.95 x 5.7 x 10.07	3164	020_weapon/SniperRifle92.glb
+SniperRifle93	로두마니 스나이퍼 HC	sniper	11.99 x 6.02 x 11.34	4046	020_weapon/SniperRifle93.glb
+SniperRifle94	펌킨 스나이퍼 HC	sniper	11.91 x 5.24 x 10.86	4192	020_weapon/SniperRifle94.glb
+SniperRifle96	이글아이 스나이퍼 HC	sniper	12.11 x 6.1 x 11.02	4138	020_weapon/SniperRifle96.glb
+SniperRifle97	에어윙 스나이퍼 HC	sniper	11.88 x 5.79 x 10.34	4446	020_weapon/SniperRifle97.glb
+SniperRifle98	블루프레임 스나이퍼 MC	sniper	12.39 x 6.06 x 11.22	2116	020_weapon/SniperRifle98.glb
+SniperRifle99	멜로디 미미 스나이퍼 MC	sniper	13.65 x 5.96 x 11.83	5428	020_weapon/SniperRifle99.glb
+ZiplineHook		tool	8.25 x 6.4 x 4.62	318	020_weapon/ZiplineHook.glb

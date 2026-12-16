@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>버블파이터 카탈로그 시작 예제</title>
+<style>
+  body { margin: 0; overflow: hidden; background: #8ec6e8; color: #eef; font: 15px/1.5 system-ui, sans-serif; }
+  canvas { display: block; cursor: crosshair; touch-action: none; }
+  header, footer { position: fixed; left: 0; right: 0; padding: 8px 12px; background: #1d2230cc; }
+  header { top: 0; } footer { bottom: 0; font-size: 13px; }
+  select, button { font: inherit; max-width: 190px; margin: 2px 10px 2px 4px; }
+  #aim { position: fixed; left: 50%; top: 50%; width: 14px; height: 14px; margin: -9px; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 3px #000; pointer-events: none; }
+  a { color: #9fd1ff; }
+</style>
+<header>
+  <label>캐릭터<select id="who"></select></label><label>무기<select id="gun"></select></label><label>장신구<select id="acc"></select></label><label>맵<select id="map"></select></label><button id="again">다시 시작</button>
+  <div id="msg">불러오는 중</div>
+</header>
+<div id="aim"></div>
+<footer>W A S D 이동, 스페이스 뛰기, 마우스를 끌어 둘러보기, 누르면 물방울 발사. Lab Track 참가 승인을 받은 창작자만 이용할 수 있습니다. 이용 조건은 <a href="https://github.com/NEXON-REPLAY/Boomhill/blob/main/LICENSE">LICENSE</a> 와 <a href="https://github.com/NEXON-REPLAY/Boomhill/blob/main/NOTICE">NOTICE</a> 를 따릅니다.</footer>
+<script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js" } }</script>
+<script type="module">
+import * as THREE from 'three';
+import { openCatalog } from './catalog.js';
+
+// 모델, 동작, 무기와 장신구 자리, 출발 지점은 모두 카탈로그에서 온다. 이 파일에는 게임 규칙만 있다.
+const ENEMIES = ['Zombie_Kid1__Default', 'Zombie_Kid3__Default', 'Zombie_Kid4__Default'];
+const RUN = 55, ENEMY_RUN = 26, JUMP = 62, GRAVITY = 170, SHOT = 260, STEP = 5, BODY = 4, COOL = 0.22, COUNT = 6;
+const $ = (id) => document.getElementById(id);
+const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
+const UP = V(0, 1, 0);
+
+const cat = await openCatalog('./', { models: new URLSearchParams(location.search).get('models') ?? undefined });
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(60, 1, 1, 12000);
+scene.background = new THREE.Color(0x8ec6e8);
+scene.add(new THREE.HemisphereLight(0xffffff, 0xb0b0b0, 3));
+document.body.prepend(renderer.domElement);
+const fit = () => { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); };
+addEventListener('resize', fit); fit();
+
+// 고르는 칸
+const fill = (id, rows, group) => {
+  const groups = new Map();
+  for (const r of rows) {
+    const g = group(r);
+    if (!groups.has(g)) { const o = document.createElement('optgroup'); o.label = g; groups.set(g, o); $(id).append(o); }
+    groups.get(g).append(new Option(r.name ? `${r.name} (${r.id})` : r.id, r.id));
+  }
+};
+const words = cat.info.words;
+fill('who', cat.find('characters', { kind: 'player' }), () => '플레이어');
+fill('gun', [...cat.weapons.values()].filter((w) => w.hold && !['melee', 'shield'].includes(w.class)), (w) => words.weapon_classes[w.class]);
+$('acc').add(new Option('없음', ''));
+fill('acc', [...cat.accessories.values()].filter((a) => a.fits), (a) => words.slots[a.slots[0]]);
+fill('map', [...cat.maps.values()].filter((m) => m.spawns.length > COUNT && m.triangles < 40000), (m) => m.theme ?? m.mode ?? '그 밖');
+$('who').value = 'Bazzi__Default'; $('gun').value = 'Pistol1'; $('map').value = 'rel_Village05_Playground';
+
+const ray = new THREE.Raycaster();
+const keys = new Set();
+const look = { yaw: 0, pitch: -0.12 };
+const ball = new THREE.SphereGeometry(1, 20, 14);
+const water = new THREE.MeshStandardMaterial({ color: 0x9fe6ff, transparent: true, opacity: 0.45, roughness: 0.1, depthWrite: false });
+let g = null, ticket = 0;
+
+const hit = (from, dir, far, on = g.map.solid) => { ray.set(from, dir); ray.far = far; return ray.intersectObjects(on, false)[0]; };
+const floorAt = (p, far = 60) => hit(p.clone().addScaledVector(UP, STEP), V(0, -1, 0), STEP + far);
+const bubble = (size, at) => { const m = new THREE.Mesh(ball, water); m.scale.setScalar(size); m.position.copy(at); scene.add(m); return m; };
+
+async function start() {
+  const mine = ++ticket;
+  $('msg').textContent = '불러오는 중';
+  const map = await cat.map($('map').value);
+  const hero = await cat.actor($('who').value);
+  await hero.hold($('gun').value);
+  if ($('acc').value) await hero.wear($('acc').value);
+  const enemies = await Promise.all(Array.from({ length: COUNT }, (_, i) => cat.actor(ENEMIES[i % ENEMIES.length])));
+  if (mine !== ticket) return;                          // 그사이 다른 것을 골랐다
+  if (g) scene.remove(g.map.root, g.hero.root, ...g.enemies.map((e) => e.root), ...g.shots.map((s) => s.mesh), ...g.pops.map((s) => s.mesh));
+  scene.add(map.root, hero.root);
+  g = globalThis.game = { map, hero, enemies, shots: [], pops: [], life: 3, safe: 0, cool: 0, fire: false, over: null };
+  const at = map.spawns[0];
+  hero.root.position.copy(at); hero.vy = 0; hero.start = at.clone();
+  // 먼 출발 지점부터 적을 세운다
+  const far = map.spawns.slice(1).sort((a, b) => b.distanceTo(at) - a.distanceTo(at));
+  enemies.forEach((e, i) => { e.root.position.copy(far[Math.floor(i * far.length / COUNT)]); e.vy = 0; e.turn = 0; e.start = e.root.position.clone(); scene.add(e.root); });
+  const c = map.area.getCenter(V()).sub(at);
+  look.yaw = Math.atan2(-c.x, -c.z);                    // 맵 가운데를 보고 시작한다. 모델의 정면은 -Z
+  say();
+}
+const say = () => { $('msg').textContent = g.over ?? `남은 좀비 ${g.enemies.filter((e) => !e.gone).length}, 남은 기회 ${g.life}`; };
+
+// 걷기: 벽에 닿으면 벽을 따라 미끄러지고, 바닥 높이를 따라간다. 막히면 false
+function walk(a, dir, speed, dt) {
+  const p = a.root.position;
+  let free = true;
+  if (speed) {
+    const move = dir.clone();
+    const w = hit(p.clone().addScaledVector(UP, STEP + 1), move, BODY + speed * dt);
+    if (w) {
+      const n = w.face.normal.clone().transformDirection(w.object.matrixWorld).setY(0).normalize();
+      move.addScaledVector(n, -move.dot(n));
+      free = false;
+      if (move.lengthSq() > 0.01 && hit(p.clone().addScaledVector(UP, STEP + 1), move.clone().normalize(), BODY + speed * dt)) move.set(0, 0, 0);
+    }
+    p.addScaledVector(move, speed * dt);
+  }
+  a.vy -= GRAVITY * dt;
+  const f = floorAt(p, Math.max(1, -a.vy * dt + 1));
+  a.ground = !!f && a.vy <= 0 && p.y + a.vy * dt <= f.point.y + 0.5;
+  if (a.ground) { p.y = f.point.y; a.vy = 0; } else p.y += a.vy * dt;
+  if (p.y < g.map.area.min.y - 150) { p.copy(a.start); a.vy = 0; }   // 맵 밖으로 떨어지면 출발 지점으로
+  return free;
+}
+
+const WAYS = { '0,-1': 'forward', '1,-1': 'forward_right', '1,0': 'right', '1,1': 'back_right', '0,1': 'back', '-1,1': 'back_left', '-1,0': 'left', '-1,-1': 'forward_left' };
+const body = (a) => a.root.position.clone().addScaledVector(UP, a.info.height / 2);
+
+function update(dt) {
+  const h = g.hero;
+  const x = keys.has('KeyD') - keys.has('KeyA'), z = keys.has('KeyS') - keys.has('KeyW');
+  const going = !g.over && (x || z);
+  h.root.rotation.y = look.yaw;
+  if (!g.over && keys.has('Space') && h.ground) { h.vy = JUMP; h.play('jump', { restart: true }); }
+  walk(h, V(x, 0, z).normalize().applyAxisAngle(UP, look.yaw), going ? RUN : 0, dt);
+  if (g.over) h.play(g.over === WIN ? 'taunt' : 'one_hit_down');
+  else if (h.ground) h.play(going ? 'run_' + WAYS[`${x},${z}`] : 'idle');
+  h.update(dt);
+
+  // 카메라: 오른쪽 어깨 뒤. 벽에 가리면 당긴다
+  const aim = V(0, 0, -1).applyEuler(new THREE.Euler(look.pitch, look.yaw, 0, 'YXZ'));
+  const eye = h.root.position.clone().addScaledVector(UP, 19).addScaledVector(V(1, 0, 0).applyAxisAngle(UP, look.yaw), 9);
+  const back = aim.clone().negate(), wall = hit(eye, back, 38, g.map.seen);
+  camera.position.copy(eye).addScaledVector(back, wall ? Math.max(3, wall.distance - 2) : 38);
+  camera.lookAt(eye.clone().addScaledVector(aim, 100));
+
+  // 발사: 화면 가운데가 가리키는 곳으로 총구에서 쏜다
+  g.cool -= dt;
+  if (g.fire && g.cool <= 0 && !g.over) {
+    g.cool = COOL;
+    const from = h.muzzle();
+    const far = hit(eye, aim, 1500, g.map.seen)?.distance ?? 1500;
+    const foe = g.enemies.filter((e) => !e.gone).map((e) => { const to = body(e).sub(eye), d = to.dot(aim); return { d, off: to.addScaledVector(aim, -d).length() }; })
+      .filter((t) => t.d > 0 && t.d < far && t.off < 9).sort((a, b) => a.d - b.d)[0];
+    const dir = eye.clone().addScaledVector(aim, foe?.d ?? far).sub(from).normalize();
+    g.shots.push({ mesh: bubble(1.6, from), dir, life: 2.5 });
+  }
+  g.shots = g.shots.filter((s) => {
+    const p = s.mesh.position, w = hit(p, s.dir, SHOT * dt, g.map.seen);
+    p.addScaledVector(s.dir, SHOT * dt);
+    const e = g.enemies.find((o) => !o.gone && body(o).distanceTo(p) < o.info.height * 0.6);
+    if (e) trap(e);
+    const keep = !w && !e && (s.life -= dt) > 0;
+    if (!keep) scene.remove(s.mesh);
+    return keep;
+  });
+
+  for (const e of g.enemies) {
+    if (e.gone) continue;
+    const to = h.root.position.clone().sub(e.root.position); to.y = 0;
+    const dist = to.length(), near = dist < 320 && !g.over;
+    e.turn = Math.max(0, e.turn - dt);
+    if (!e.turn) e.yaw = near ? Math.atan2(-to.x, -to.z) : e.yaw ?? Math.random() * 6.28;
+    if (!walk(e, V(0, 0, -1).applyAxisAngle(UP, e.yaw), ENEMY_RUN, dt) && !e.turn) { e.yaw += 1 + Math.random() * 2; e.turn = 0.8; }  // 막히면 잠깐 돌아간다
+    e.root.rotation.y = e.yaw;
+    e.play('run_forward') ?? e.play('idle');
+    e.update(dt);
+    if (near && dist < 10 && Math.abs(e.root.position.y - h.root.position.y) < 12 && g.safe <= 0) {
+      g.safe = 1.5; g.life--; h.vy = 40;
+      if (!g.life) g.over = '붙잡혔습니다. 다시 시작을 누르세요.';
+      say();
+    }
+  }
+  g.safe -= dt;
+  h.model.visible = g.safe <= 0 || !!g.over || Math.floor(g.safe * 10) % 2 === 0;   // 부딪힌 뒤에는 깜박인다
+
+  // 물방울에 갇힌 좀비는 떠오르다 터진다
+  g.pops = g.pops.filter((p) => {
+    p.t += dt;
+    p.e.root.position.y += 14 * dt; p.mesh.position.copy(body(p.e));
+    p.mesh.scale.setScalar(p.e.info.height * 0.62 * Math.min(1, p.t * 5) * (p.t > 1.5 ? 1 + (p.t - 1.5) * 3 : 1));
+    if (p.t < 1.6) return true;
+    scene.remove(p.mesh, p.e.root);
+    return false;
+  });
+}
+const WIN = '이겼습니다!';
+function trap(e) {
+  e.gone = true; e.play('idle');
+  g.pops.push({ e, t: 0, mesh: bubble(0.1, body(e)) });
+  if (g.enemies.every((o) => o.gone)) g.over = WIN;
+  say();
+}
+
+const el = renderer.domElement;
+addEventListener('keydown', (ev) => { if (ev.target.tagName !== 'SELECT') { keys.add(ev.code); if (ev.code === 'Space') ev.preventDefault(); } });
+addEventListener('keyup', (ev) => keys.delete(ev.code));
+addEventListener('blur', () => { keys.clear(); if (g) g.fire = false; });
+el.addEventListener('pointerdown', (ev) => { document.activeElement?.blur(); el.setPointerCapture(ev.pointerId); if (g) g.fire = true; });
+el.addEventListener('pointerup', () => { if (g) g.fire = false; });
+el.addEventListener('pointermove', (ev) => {
+  if (!ev.buttons) return;
+  look.yaw -= ev.movementX * 0.005;
+  look.pitch = THREE.MathUtils.clamp(look.pitch - ev.movementY * 0.004, -1.1, 0.9);
+});
+const restart = () => start().catch((err) => { $('msg').textContent = '불러오지 못했습니다: ' + err.message; });
+for (const id of ['who', 'map']) $(id).onchange = (ev) => { ev.target.blur(); restart(); };
+$('again').onclick = (ev) => { ev.target.blur(); restart(); };
+$('gun').onchange = (ev) => { ev.target.blur(); g?.hero.hold(ev.target.value); };
+$('acc').onchange = async (ev) => {
+  ev.target.blur();
+  if (!g) return;
+  for (const s of Object.keys(words.slots)) g.hero.remove(s);
+  if (ev.target.value) await g.hero.wear(ev.target.value);
+};
+
+await restart();
+const clock = new THREE.Clock();
+renderer.setAnimationLoop(() => {
+  const dt = Math.min(0.05, clock.getDelta());
+  if (!g) return;
+  update(dt);
+  renderer.render(scene, camera);
+});
+</script>
+</html>

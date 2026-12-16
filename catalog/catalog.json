@@ -1,0 +1,135 @@
+{
+ "schema": "boomhill-open-assets/catalog/v1",
+ "game": "bubblefighter",
+ "title": "버블파이터",
+ "models_base": "../3d/",
+ "files": [
+  "characters.json",
+  "weapons.json",
+  "accessories.json",
+  "npcs.json",
+  "props.json",
+  "maps.json"
+ ],
+ "units": {
+  "up": "+Y",
+  "front": "-Z",
+  "player_height": 15,
+  "map_scale": 100,
+  "note": "맵 파일만 100배 작다. 맵을 100배 키우거나 나머지를 0.01배로 줄이면 크기가 맞는다."
+ },
+ "map_parts": {
+  "sky": {
+   "node": "^Skydome$",
+   "text": "하늘"
+  },
+  "zombie_sky": {
+   "node": "^Skydome_zombie$",
+   "text": "좀비 모드의 하늘. 평소에는 감춘다"
+  },
+  "start_gate": {
+   "material": "spwanaround(?!_goal)|ready_?bar",
+   "text": "시작 전에 출발 지점을 막는 울타리. 시작하면 치운다"
+  },
+  "invisible_wall": {
+   "material": "^alpha_(checker|cover)",
+   "text": "보이지 않는 벽. 그리지 않고 막기만 한다"
+  }
+ },
+ "words": {
+  "actions": {
+   "idle": "서 있기",
+   "idle_still": "멈춰 서 있기",
+   "run_*": "달리기(8방향)",
+   "roll_*": "구르기(8방향). _1 은 앞부분, _2 는 일어나는 부분",
+   "dash": "질주",
+   "jump": "뛰기",
+   "fall": "떨어지기",
+   "land": "내려서기",
+   "climb_up": "사다리 오르기",
+   "climb_down": "사다리 내려가기",
+   "zipline_*": "줄타기",
+   "weapon_change": "무기 바꾸기",
+   "weapon_draw": "무기 꺼내기",
+   "weapon_put": "무기 넣기",
+   "bomb_setup": "폭탄 설치",
+   "shocked": "감전되거나 놀람",
+   "slip": "미끄러짐",
+   "snow_slip": "눈에서 미끄러짐",
+   "one_hit_down": "한 번에 쓰러짐",
+   "respawn": "다시 나타남",
+   "enter_stage": "등장",
+   "exit_stage": "퇴장",
+   "taunt": "물방울에 갇힌 상대를 놀림",
+   "bubbled_*": "물방울에 갇힌 동안",
+   "emote_*": "감정 표현",
+   "result_*": "결과 화면(win 이김, lose 짐, draw 비김)",
+   "lobby_*": "로비에서 움직이기"
+  },
+  "slots": {
+   "kHeadUC": "머리 위",
+   "kHeadBC": "뒤통수",
+   "kEarR": "귀",
+   "kFaceU": "이마",
+   "kMask": "얼굴 전체",
+   "kEye": "눈",
+   "kMouth": "코와 입",
+   "kNeck": "목",
+   "kElbowR": "오른팔",
+   "kWristL": "왼손목",
+   "kBodyF": "가슴",
+   "kBodyB": "등",
+   "kPelvic": "허리",
+   "kPelvicB": "허리 뒤",
+   "kLowerFL": "허리 왼쪽 앞",
+   "kLowerBR": "허리 오른쪽 뒤",
+   "kTail": "꼬리 자리",
+   "kTail2": "꼬리"
+  },
+  "weapon_classes": {
+   "sniper": "저격총",
+   "machinegun": "기관총",
+   "shotgun": "샷건",
+   "rifle": "라이플",
+   "pistol": "피스톨",
+   "melee": "손에 들고 휘두르는 무기",
+   "throw": "던지는 무기",
+   "launcher": "바주카",
+   "shield": "방패",
+   "tool": "도구"
+  },
+  "map_markers": {
+   "spawn": "출발 지점",
+   "ic": "아이템 자리",
+   "ib": "아이템 자리",
+   "sniper": "저격 자리",
+   "zombie": "좀비 자리",
+   "eff": "효과 자리",
+   "effect": "효과 자리",
+   "camera": "카메라 자리",
+   "resultscenecharacter": "결과 화면 캐릭터 자리"
+  },
+  "character_kinds": {
+   "player": "플레이어 캐릭터",
+   "pet": "펫",
+   "transform": "변신한 모습",
+   "zombie": "좀비전 캐릭터",
+   "npc": "그 밖의 캐릭터와 설치물"
+  },
+  "accessory_kinds": {
+   "accessory": "붙이는 장신구",
+   "costume_part": "몸 부위를 바꾸는 의상 조각",
+   "object": "그 밖의 물건"
+  },
+  "clip_sets": {
+   "pis": "공용과 피스톨",
+   "ri": "라이플",
+   "sg": "샷건",
+   "sni": "저격총",
+   "ba": "바주카",
+   "ham": "휘두르는 무기",
+   "bub": "던지는 무기",
+   "shi": "방패"
+  }
+ }
+}

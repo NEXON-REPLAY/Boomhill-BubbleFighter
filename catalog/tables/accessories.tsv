@@ -1,0 +1,393 @@
+id	name	kind	slots	file
+100000_100017	초보파이터	accessory	kHeadBC	030_item/100000_100017.glb
+100000_100019	해바라기 머리핀	accessory	kHeadUC	030_item/100000_100019.glb
+100000_100020	플라시드 라운디드 헤드셋	accessory	kEarR	030_item/100000_100020.glb
+100000_100022	완장	accessory	kElbowR	030_item/100000_100022.glb
+100000_100024	챔피언 벨트	accessory	kPelvic	030_item/100000_100024.glb
+100000_100026	배찌마스크	accessory	kMask	030_item/100000_100026.glb
+100000_100027	루돌프 목에 다는 종	accessory	kNeck	030_item/100000_100027.glb
+100000_100028	루돌프 코	accessory	kMouth	030_item/100000_100028.glb
+100000_100029	루돌프 머리띠	accessory	kHeadUC	030_item/100000_100029.glb
+100000_100032	코주부 안경	accessory	kEye	030_item/100000_100032.glb
+100000_100033	루시드 경기용 고글	accessory	kEye	030_item/100000_100033.glb
+100000_100043	루시드 아이즈 그린	accessory	kEye	030_item/100000_100043.glb
+100000_100044	루시드 아이즈 핑크	accessory	kEye	030_item/100000_100044.glb
+100000_100046	플레인 보조 물통 500ml	accessory	kLowerBR, kPelvic	030_item/100000_100046.glb
+100000_100050	플로럴 봄나비 날개	accessory	kBodyB	030_item/100000_100050.glb
+100000_100051	플로럴 해바라기 목걸이	accessory	kNeck	030_item/100000_100051.glb
+100000_100056	루시드 디지털스코프	accessory	kEye, kHeadUC	030_item/100000_100056.glb
+100000_100057	거북이 등딱지 S1	accessory	kBodyB	030_item/100000_100057.glb
+100000_100058	7일까지누적되는완장	accessory	kElbowR	030_item/100000_100058.glb
+100000_100062	알바트로스	accessory	kBodyB	030_item/100000_100062.glb
+100000_100063	럭키아이템 팬던트	accessory	kBodyF, kNeck	030_item/100000_100063.glb
+100000_100068	고스트 비전 고글	accessory	kEye	030_item/100000_100068.glb
+100000_100071	아쿠아 제트팩 T01	accessory	kBodyB	030_item/100000_100071.glb
+100000_100076	다홍색 불가사리	accessory	kHeadUC	030_item/100000_100076.glb
+100000_100077	스마일 옥토	accessory	kHeadUC	030_item/100000_100077.glb
+100000_100078	스프린터 스노클 물안경	accessory	kEye	030_item/100000_100078.glb
+100000_100085	크리티컬 쉴드 팬던트	accessory	kNeck	030_item/100000_100085.glb
+100000_100086	하트플러스 완장	accessory	kElbowR	030_item/100000_100086.glb
+100000_100092	스쿨스타 썬캡	accessory	kFaceU	030_item/100000_100092.glb
+100000_100093	아쿠아 제트팩 T01	accessory	kBodyB	030_item/100000_100093.glb
+100000_100094	패스트리스폰 손목시계	accessory	kWristL	030_item/100000_100094.glb
+100000_100095	버블 메디팩	accessory	kTail	030_item/100000_100095.glb
+100100_100100	좀비마스크	accessory	kMask	030_item/100100_100100.glb
+100100_100110	할로윈 해골 마스크	accessory	kMask	030_item/100100_100110.glb
+100100_100111	플레인 보조 물통 1L	accessory	kLowerBR, kPelvic	030_item/100100_100111.glb
+100100_100112	전방위 헬프 주사바늘	accessory	kHeadBC	030_item/100100_100112.glb
+100100_100140	아쿠아 제트팩 P01	accessory	kBodyB	030_item/100100_100140.glb
+100100_100141	버블 메디팩 M1	accessory	kLowerFL, kTail	030_item/100100_100141.glb
+100100_100142	패스트리스폰 손목시계	accessory	kWristL	030_item/100100_100142.glb
+100100_100143	헬프맨의 완장	accessory	kElbowR	030_item/100100_100143.glb
+100100_100144	알바트로스 손목보호대	accessory	kWristL	030_item/100100_100144.glb
+100100_100145	커버맨의 펜던트	accessory	kNeck	030_item/100100_100145.glb
+100100_100156	호랑이 가면	accessory	kMask	030_item/100100_100156.glb
+100100_100157	하트브레이커 완장	accessory	kElbowR	030_item/100100_100157.glb
+100100_100158	보조 제트팩 P01-S1	accessory	kPelvicB	030_item/100100_100158.glb
+100100_100159	BF1주년 기념 고깔 모자	accessory	kHeadUC	030_item/100100_100159.glb
+100100_100164	루시드 아이즈 퍼플	accessory	kEye	030_item/100100_100164.glb
+100100_100171	프론탈 점핑 팔찌	accessory	kWristL	030_item/100100_100171.glb
+100100_100172	보조 제트팩 P01-S2	accessory	kPelvicB	030_item/100100_100172.glb
+100100_100181	빨간 악마뿔 머리띠	accessory	kHeadUC	030_item/100100_100181.glb
+100100_100182	바나나 리벤지뱅	accessory	kLowerBR	030_item/100100_100182.glb
+100200_100220	버클러 쉴드 S1	accessory	kWristL	030_item/100200_100220.glb
+100200_100221	루시드 아이즈 HBS	accessory	kEye	030_item/100200_100221.glb
+100200_100222	아쿠아 로켓부스터 T1	accessory	kBodyB	030_item/100200_100222.glb
+100200_100224	프론탈 점핑 팔찌	accessory	kWristL	030_item/100200_100224.glb
+100200_100225	한가위 복주머니	accessory	kLowerFL	030_item/100200_100225.glb
+100200_100241	패스트리스폰 타이머	accessory	kNeck	030_item/100200_100241.glb
+100200_100242	플레인 보조 물폭탄 포켓	accessory	kLowerFL	030_item/100200_100242.glb
+100200_100250	루돌프 사슴코	accessory	kMouth	030_item/100200_100250.glb
+100200_100253	버스트맨의 완장	accessory	kElbowR	030_item/100200_100253.glb
+100200_100254	보조 제트팩 T01-S2	accessory	kPelvicB	030_item/100200_100254.glb
+100200_100255	고스트 체인지 손목장치	accessory	kWristL	030_item/100200_100255.glb
+100200_100257	달콤한 초콜릿 상자	accessory	kLowerFL	030_item/100200_100257.glb
+100200_100258	고스트 체인지 손목장치	accessory	kWristL	030_item/100200_100258.glb
+100200_100259	체인지 손목장치	accessory	kWristL	030_item/100200_100259.glb
+100200_100270	귀여운 팬더찡 모자	costume_part		030_item/100200_100270.glb
+100200_100271	귀여운 팬더찡 몸통	costume_part		030_item/100200_100271.glb
+100200_100272	귀여운 팬더찡 다리통	costume_part		030_item/100200_100272.glb
+100200_100273	귀여운 팬더찡 귀염 손	costume_part		030_item/100200_100273.glb
+100200_100274	귀여운 팬더찡 귀염 발	costume_part		030_item/100200_100274.glb
+100200_100278	붐힐 프리덤 헤어	costume_part		030_item/100200_100278.glb
+100200_100279	붐힐 프리덤 상의	costume_part		030_item/100200_100279.glb
+100200_100280	붐힐 프리덤 하의	costume_part		030_item/100200_100280.glb
+100200_100281	붐힐 프리덤 장갑	costume_part		030_item/100200_100281.glb
+100200_100282	붐힐 프리덤 신발	costume_part		030_item/100200_100282.glb
+100200_100283	버파 스쿨짱 헤어	costume_part		030_item/100200_100283.glb
+100200_100284	버파 스쿨짱 상의	costume_part		030_item/100200_100284.glb
+100200_100285	버파 스쿨짱 하의	costume_part		030_item/100200_100285.glb
+100200_100286	버파 스쿨짱 장갑	costume_part		030_item/100200_100286.glb
+100200_100287	버파 스쿨짱 신발	costume_part		030_item/100200_100287.glb
+100200_100288	붐힐 스타 선글라스	accessory	kEye	030_item/100200_100288.glb
+100200_100289	붐힐 하트 선글라스	accessory	kEye	030_item/100200_100289.glb
+100200_100290	붐힐 탐험왕 모자	costume_part		030_item/100200_100290.glb
+100200_100291	붐힐 탐험왕 상의	costume_part		030_item/100200_100291.glb
+100200_100292	붐힐 탐험왕 하의	costume_part		030_item/100200_100292.glb
+100200_100293	붐힐 탐험왕 장갑	costume_part		030_item/100200_100293.glb
+100200_100294	붐힐 탐험왕 신발	costume_part		030_item/100200_100294.glb
+100200_100295	낭만야옹이 만우절 모자	costume_part		030_item/100200_100295.glb
+100200_100296	낭만야옹이 만우절 상의	costume_part		030_item/100200_100296.glb
+100200_100297	낭만야옹이 만우절 하의	costume_part		030_item/100200_100297.glb
+100200_100298	낭만야옹이 만우절 장갑	costume_part		030_item/100200_100298.glb
+100200_100299	낭만야옹이 만우절 신발	costume_part		030_item/100200_100299.glb
+100300_100310	버파 스쿨짱 제트팩	accessory	kBodyB	030_item/100300_100310.glb
+100300_100311	버파 스쿨짱 보조 제트팩	accessory	kPelvicB	030_item/100300_100311.glb
+100300_100312	전방위 헬프 몽당연필	accessory	kHeadBC	030_item/100300_100312.glb
+100300_100313		accessory	kEye	030_item/100300_100313.glb
+100300_100319	좀비니 로켓부스터 좀비대전G	accessory	kBodyB	030_item/100300_100319.glb
+100300_100342	슈퍼스타 블랙 선글라스	accessory	kEye	030_item/100300_100342.glb
+100300_100343	슈퍼스타 핑크 선글라스	accessory	kEye	030_item/100300_100343.glb
+100300_100356	너구리 가면	accessory	kMask	030_item/100300_100356.glb
+100300_100357	해군 안경	accessory	kMask	030_item/100300_100357.glb
+100300_100398	A 장비 파워팩	accessory	kHeadBC	030_item/100300_100398.glb
+100400_100412	슈퍼팡 파워팩	accessory	kHeadBC	030_item/100400_100412.glb
+100400_100423	버블팡 파워팩	accessory	kHeadBC	030_item/100400_100423.glb
+100400_100424	2011 추석 복주머니	accessory	kLowerFL	030_item/100400_100424.glb
+100400_100431	알바트로스파워팩	accessory	kHeadBC	030_item/100400_100431.glb
+100400_100432	슈페리얼 파워팩	accessory	kHeadBC	030_item/100400_100432.glb
+100400_100486	버블 메디팩 M1	accessory	kLowerFL, kTail	030_item/100400_100486.glb
+100500_100506	드래곤 전사 목걸이	accessory	kNeck	030_item/100500_100506.glb
+100500_100535	럭셔리 선글라스	accessory	kEye	030_item/100500_100535.glb
+100500_100546	몬스터 파워팩	accessory	kHeadBC	030_item/100500_100546.glb
+100500_100593	금메달 목걸이	accessory	kNeck	030_item/100500_100593.glb
+100500_100594	은메달 목걸이	accessory	kNeck	030_item/100500_100594.glb
+100500_100595	동메달 목걸이	accessory	kNeck	030_item/100500_100595.glb
+100500_100596	데빌 로켓 부스터	accessory	kBodyB	030_item/100500_100596.glb
+100500_100597	데빌 보조 제트팩	accessory	kPelvicB	030_item/100500_100597.glb
+100600_100620	스팀펑크 로켓 부스터	accessory	kBodyB	030_item/100600_100620.glb
+100600_100621	스팀펑크 보조 제트팩	accessory	kPelvicB	030_item/100600_100621.glb
+100600_100642	스팀펑크 고글	accessory	kEye	030_item/100600_100642.glb
+100600_100651	좀비킹 변신 목걸이	accessory	kNeck	030_item/100600_100651.glb
+100600_100653	슈퍼 스프린터 스노클물안경	accessory	kEye	030_item/100600_100653.glb
+100600_100654	하트 선글라스	accessory	kEye	030_item/100600_100654.glb
+100600_100668	보드용 고글	accessory	kEye	030_item/100600_100668.glb
+100600_100677	패스트리스폰 타이머	accessory	kNeck	030_item/100600_100677.glb
+100600_100679	크리스마스 파워팩	accessory	kHeadBC	030_item/100600_100679.glb
+100600_100697	선풍기 로켓 부스터	accessory	kBodyB	030_item/100600_100697.glb
+100600_100698	선풍기 보조 제트팩	accessory	kPelvicB	030_item/100600_100698.glb
+100600_100699	캡틴크로우 썬캡	accessory	kFaceU	030_item/100600_100699.glb
+100700_100700	라비 날개	accessory	kBodyB	030_item/100700_100700.glb
+100700_100701	망토	accessory	kBodyB	030_item/100700_100701.glb
+100700_100727	남고 럭셔리 안경	accessory	kEye	030_item/100700_100727.glb
+100700_100728	러블리 교사 안경	accessory	kEye	030_item/100700_100728.glb
+100800_100815	서바이벌 고글	accessory	kEye	030_item/100800_100815.glb
+100800_100817	크리스마스 루돌프 머리띠	accessory	kHeadUC	030_item/100800_100817.glb
+100800_100818	고양이귀 머리띠	accessory	kHeadUC	030_item/100800_100818.glb
+100800_100845	여왕벌 부스터 B1	accessory	kBodyB	030_item/100800_100845.glb
+100800_100846	여왕벌 보조부스터B1-S2	accessory	kPelvicB	030_item/100800_100846.glb
+100800_100867	플레인 리벤지 포켓	accessory	kLowerFL	030_item/100800_100867.glb
+100800_100868	블루 파티용 가면	accessory	kEye	030_item/100800_100868.glb
+100800_100869	핑크 파티용 가면	accessory	kEye	030_item/100800_100869.glb
+100800_100875	아쿠아 제트팩 P01 골드	accessory	kBodyB	030_item/100800_100875.glb
+100800_100876	보조 제트팩 P01-S1 골드	accessory	kPelvicB	030_item/100800_100876.glb
+100800_100883	럭셔리캣 선글라스	accessory	kEye	030_item/100800_100883.glb
+100900_100924	염소자리 티아라	accessory	kFaceU	030_item/100900_100924.glb
+100900_100925	물병자리 티아라	accessory	kFaceU	030_item/100900_100925.glb
+100900_100926	물고기자리 티아라	accessory	kFaceU	030_item/100900_100926.glb
+100900_100927	양자리 티아라	accessory	kFaceU	030_item/100900_100927.glb
+100900_100928	황소자리 티아라	accessory	kFaceU	030_item/100900_100928.glb
+100900_100929	쌍둥이자리 티아라	accessory	kFaceU	030_item/100900_100929.glb
+100900_100930	게자리 티아라	accessory	kFaceU	030_item/100900_100930.glb
+100900_100931	사자자리 티아라	accessory	kFaceU	030_item/100900_100931.glb
+100900_100932	처녀자리 티아라	accessory	kFaceU	030_item/100900_100932.glb
+100900_100933	천칭자리 티아라	accessory	kFaceU	030_item/100900_100933.glb
+100900_100934	전갈자리 티아라	accessory	kFaceU	030_item/100900_100934.glb
+100900_100935	사수자리 티아라	accessory	kFaceU	030_item/100900_100935.glb
+100900_100977	배찌 스카우터	accessory	kEye	030_item/100900_100977.glb
+100900_100978	빅토리 스포츠 고글	accessory	kEye	030_item/100900_100978.glb
+100900_100986	슈퍼 몬스터 파워팩	accessory	kHeadBC	030_item/100900_100986.glb
+101000_101022	럭셔리 스타 선글라스	accessory	kEye	030_item/101000_101022.glb
+101000_101046	슈퍼 알바트로스 파워팩	accessory	kHeadBC	030_item/101000_101046.glb
+101000_101064	럭셔리 프론탈 점핑 팔찌	accessory	kWristL	030_item/101000_101064.glb
+101000_101065	럭셔리 보조 물통 1.5L	accessory	kLowerBR, kPelvic	030_item/101000_101065.glb
+101000_101066	럭셔리 보조 물폭탄 포켓	accessory	kLowerFL	030_item/101000_101066.glb
+101000_101067	럭셔리 제트팩 P01	accessory	kBodyB	030_item/101000_101067.glb
+101000_101068	럭셔리 보조 제트팩 P01-S2	accessory	kPelvicB	030_item/101000_101068.glb
+101000_101069	럭셔리 알바트로스파워팩	accessory	kHeadBC	030_item/101000_101069.glb
+101000_101081	캡틴크로우 선글라스	accessory	kEye	030_item/101000_101081.glb
+101000_101092	골든드래곤 패스트 리스폰	accessory	kNeck	030_item/101000_101092.glb
+101000_101093	골든드래곤 제트팩	accessory	kBodyB	030_item/101000_101093.glb
+101000_101094	골든드래곤 보조 제트팩	accessory	kPelvicB	030_item/101000_101094.glb
+101100_101100	토끼귀 머리띠	accessory	kHeadUC	030_item/101100_101100.glb
+101100_101151	관우 가면	accessory	kMask	030_item/101100_101151.glb
+101100_101152	장비 가면	accessory	kMask	030_item/101100_101152.glb
+101100_101161	하트 프로텍터 팔찌	accessory	kWristL	030_item/101100_101161.glb
+101100_101162	퍼플화이트 오페라 가면	accessory	kMask	030_item/101100_101162.glb
+101100_101163	핑크블랙 오페라 가면	accessory	kMask	030_item/101100_101163.glb
+101100_101180	모범생 돋보기 안경	accessory	kEye	030_item/101100_101180.glb
+101200_101206	크리스마스 별안경	accessory	kEye	030_item/101200_101206.glb
+101200_101207	크리스마스 프론탈	accessory	kWristL	030_item/101200_101207.glb
+101200_101208	크리스마스 목걸이	accessory	kNeck	030_item/101200_101208.glb
+101200_101229	엔젤링	accessory	kHeadUC	030_item/101200_101229.glb
+101300_101341	6주년 케이크 머리장식	accessory	kHeadUC	030_item/101300_101341.glb
+101300_101342	하트 팔찌	accessory	kWristL	030_item/101300_101342.glb
+101300_101343	구름양 헤드셋	accessory	kEarR	030_item/101300_101343.glb
+101300_101355	골든팔라딘 날개부스터	accessory	kBodyB	030_item/101300_101355.glb
+101300_101383	방통이 VE 안경	accessory	kEye	030_item/101300_101383.glb
+101300_101394	신통이 LO 안경	accessory	kEye	030_item/101300_101394.glb
+101400_101476	버블팡 파워팩 MC	accessory	kHeadBC	030_item/101400_101476.glb
+101400_101477	슈퍼팡 파워팩 MC	accessory	kHeadBC	030_item/101400_101477.glb
+101400_101478	알바트로스파워팩 MC	accessory	kHeadBC	030_item/101400_101478.glb
+101400_101479	슈퍼몬스터 파워팩 MC	accessory	kHeadBC	030_item/101400_101479.glb
+101500_101552	플라즈마 부스터	accessory	kBodyB	030_item/101500_101552.glb
+101500_101558	히어로 고글	accessory	kEye	030_item/101500_101558.glb
+101500_101562	앰프 부스터	accessory	kBodyB	030_item/101500_101562.glb
+101500_101563	블루프레임 부스터	accessory	kBodyB	030_item/101500_101563.glb
+101500_101564	로두마니 헤드셋	accessory	kEarR	030_item/101500_101564.glb
+101600_101607	매드 사이언티스트 마스크	accessory	kMask	030_item/101600_101607.glb
+101600_101618	스쿠버 물안경	accessory	kEye	030_item/101600_101618.glb
+101700_100181	빨간 악마뿔 머리띠	accessory	kHeadUC	030_item/101700_100181.glb
+101700_101773	손오공 긴고아	accessory	kFaceU	030_item/101700_101773.glb
+101700_101785	썬샤인 선글라스	accessory	kEye	030_item/101700_101785.glb
+101700_101790	파란 악마뿔 머리띠	accessory	kHeadUC	030_item/101700_101790.glb
+101800_101860	프로토타입 손목보호대	accessory	kWristL	030_item/101800_101860.glb
+101800_101868	열혈 헬프맨의 완장	accessory	kElbowR	030_item/101800_101868.glb
+101800_101869	열혈 고글	accessory	kEye	030_item/101800_101869.glb
+101900_101900	캣츠 헤드셋	accessory	kEarR	030_item/101900_101900.glb
+101900_101901	캣츠 부스터	accessory	kBodyB	030_item/101900_101901.glb
+101900_101910	럭셔리 라비 날개 부스터	accessory	kBodyB	030_item/101900_101910.glb
+101900_101919	원숭이 헤드셋	accessory	kEarR	030_item/101900_101919.glb
+101900_101923	메디 파워팩	accessory	kHeadBC	030_item/101900_101923.glb
+101900_101924	슈퍼굴렁 손목보호대	accessory	kWristL	030_item/101900_101924.glb
+101900_101955	프로토타입 파워팩	accessory	kHeadBC	030_item/101900_101955.glb
+101900_101982	크러쉬 스타 부스터	accessory	kBodyB	030_item/101900_101982.glb
+101900_101988	헬프 파워팩	accessory	kHeadBC	030_item/101900_101988.glb
+101900_101989		accessory	kBodyB	030_item/101900_101989.glb
+101900_101998	영혼오검 부스터	accessory	kBodyB	030_item/101900_101998.glb
+102000_102011	곰인형가방 부스터	accessory	kBodyB	030_item/102000_102011.glb
+102000_102023	캡틴크로우 헤드셋	accessory	kEarR	030_item/102000_102023.glb
+102000_102057	스쿠버 부스터	accessory	kBodyB	030_item/102000_102057.glb
+102000_102073	데몬Z부스터	accessory	kBodyB	030_item/102000_102073.glb
+102000_102088	곤룡포 망토	accessory	kBodyB	030_item/102000_102088.glb
+102100_102106	발키리윙 부스터	accessory	kBodyB	030_item/102100_102106.glb
+102100_102107	발키리의 긍지	accessory	kHeadUC	030_item/102100_102107.glb
+102100_102108	발키리의 명예	accessory	kFaceU	030_item/102100_102108.glb
+102100_102114	무당이 부스터	accessory	kBodyB	030_item/102100_102114.glb
+102100_102116	달토끼 파워팩	accessory	kHeadBC	030_item/102100_102116.glb
+102100_102147	스마트 리시버	accessory	kEarR	030_item/102100_102147.glb
+102100_102172	골든 라이언 배틀고글	accessory	kEye	030_item/102100_102172.glb
+102100_102174	럭셔리 다크부스터	accessory	kBodyB	030_item/102100_102174.glb
+102100_102176	버파 서포터즈 썬캡	accessory	kFaceU	030_item/102100_102176.glb
+102200_102204	레드 머플러	accessory	kBodyB	030_item/102200_102204.glb
+102200_102205	매드독 마스크	accessory	kMask	030_item/102200_102205.glb
+102200_102206	입막음 마스크	accessory	kMask	030_item/102200_102206.glb
+102200_102212	재크 캐논부스터	accessory	kBodyB	030_item/102200_102212.glb
+102200_102213	재크의 안대	accessory	kEye	030_item/102200_102213.glb
+102200_102264	산타썰매 부스터	accessory	kBodyB	030_item/102200_102264.glb
+102200_102280	꼬꼬 패스트리스폰 타이머	accessory	kNeck	030_item/102200_102280.glb
+102300_102311	로두마니 선글라스	accessory	kEye	030_item/102300_102311.glb
+102300_102351	불여우 마스크	accessory	kMask	030_item/102300_102351.glb
+102300_102354	피니 가면	accessory	kMask	030_item/102300_102354.glb
+102300_102355	로미 가면	accessory	kMask	030_item/102300_102355.glb
+102300_102358	제천대성 선글라스	accessory	kEye	030_item/102300_102358.glb
+102300_102359	근두운 백팩부스터	accessory	kBodyB	030_item/102300_102359.glb
+102300_102368	블루 스노클 물안경	accessory	kEye	030_item/102300_102368.glb
+102300_102369	레이싱 부스터	accessory	kBodyB	030_item/102300_102369.glb
+102400_102431	리틀버니 머리띠	accessory	kHeadUC	030_item/102400_102431.glb
+102400_102438	듀오 플레인 보조 물통 1.5L	accessory	kLowerBR, kPelvic	030_item/102400_102438.glb
+102400_102439	네오트론 썬캡	accessory	kFaceU	030_item/102400_102439.glb
+102400_102441	아기천사 날개부스터	accessory	kBodyB	030_item/102400_102441.glb
+102400_102485	가이아 썬캡	accessory	kFaceU	030_item/102400_102485.glb
+102400_102486	가이아 헤드셋	accessory	kEarR	030_item/102400_102486.glb
+102400_102488	아이스 펭귄 썬캡	accessory	kFaceU	030_item/102400_102488.glb
+102400_102494	엔젤 날개 부스터	accessory	kBodyB	030_item/102400_102494.glb
+102500_102565	스키드 고글	accessory	kEye	030_item/102500_102565.glb
+102500_102566	2차 버파서포터즈 썬캡	accessory	kFaceU	030_item/102500_102566.glb
+102500_102574	딸기봉봉 가방 부스터	accessory	kBodyB	030_item/102500_102574.glb
+102500_102592	푸푸	accessory	kHeadUC	030_item/102500_102592.glb
+102600_102608	블래키 스노클 물안경	accessory	kEye	030_item/102600_102608.glb
+102600_102611	슈퍼 헬프파워팩	accessory	kHeadBC	030_item/102600_102611.glb
+102600_102612	캡틴쉐도우 선글라스	accessory	kEye	030_item/102600_102612.glb
+102600_102640	라이트 쉴드 손목보호대	accessory	kWristL	030_item/102600_102640.glb
+102600_102641	하트프로텍터 완장	accessory	kElbowR	030_item/102600_102641.glb
+102600_102642	항해사 루크의 안대	accessory	kEye	030_item/102600_102642.glb
+102600_102647	패스트리스폰 타이머 MC	accessory	kNeck	030_item/102600_102647.glb
+102600_102668	블랙마스크	accessory	kMask	030_item/102600_102668.glb
+102600_102674	골든퍼피 헤드셋	accessory	kEarR	030_item/102600_102674.glb
+102600_102675	골든퍼피 부스터	accessory	kBodyB	030_item/102600_102675.glb
+102700_102772	카이저울프 배틀고글	accessory	kEye	030_item/102700_102772.glb
+102700_102787	골든퍼피 머리띠	accessory	kHeadUC	030_item/102700_102787.glb
+102800_102819	버블컵 레전드(SSS) 썬캡	accessory	kFaceU	030_item/102800_102819.glb
+102800_102820	버블컵 챔피언(SS) 썬캡	accessory	kFaceU	030_item/102800_102820.glb
+102800_102821	버블컵 에이스(S) 썬캡	accessory	kFaceU	030_item/102800_102821.glb
+102900_102926	봄도리 안대	accessory	kEye	030_item/102900_102926.glb
+102900_102927	봄보미 안대	accessory	kEye	030_item/102900_102927.glb
+102900_102933	웨폰부스터	accessory	kBodyB	030_item/102900_102933.glb
+102900_102934	벚꽃 티아라	accessory	kFaceU	030_item/102900_102934.glb
+102900_102945	버스터 부스터	accessory	kBodyB	030_item/102900_102945.glb
+102900_102946	별먹기 썬캡	accessory	kFaceU	030_item/102900_102946.glb
+102900_102947	별먹기 헤드셋	accessory	kEarR	030_item/102900_102947.glb
+102900_102948	버블컵 레전드(SSS) 망토	accessory	kBodyB	030_item/102900_102948.glb
+102900_102949	버블컵 챔피언(SS) 망토	accessory	kBodyB	030_item/102900_102949.glb
+102900_102950	버블컵 에이스(S) 망토	accessory	kBodyB	030_item/102900_102950.glb
+102900_102971	사이보그 마스크	accessory	kMask	030_item/102900_102971.glb
+102900_102997	사과농사의 치명적인 목걸이	accessory	kNeck	030_item/102900_102997.glb
+103000_103009	센티널 팔라딘 날개 부스터	accessory	kBodyB	030_item/103000_103009.glb
+103000_103021	블랙 방독 마스크	accessory	kMask	030_item/103000_103021.glb
+103000_103040	3차 버파서포터즈 썬캡	accessory	kFaceU	030_item/103000_103040.glb
+103000_103041	프로듀스 버파 썬캡	accessory	kFaceU	030_item/103000_103041.glb
+103200_103217	버블컵 레전드(SSS) 썬캡	accessory	kFaceU	030_item/103200_103217.glb
+103200_103218	버블컵 챔피언(SS) 썬캡	accessory	kFaceU	030_item/103200_103218.glb
+103200_103219	버블컵 에이스(S) 썬캡	accessory	kFaceU	030_item/103200_103219.glb
+103200_103261	슈퍼 스노클 물안경	accessory	kEye	030_item/103200_103261.glb
+103200_103262	버블컵 레전드(SSS) 망토	accessory	kBodyB	030_item/103200_103262.glb
+103200_103263	버블컵 챔피언(SS) 망토	accessory	kBodyB	030_item/103200_103263.glb
+103200_103264	버블컵 에이스(S) 망토	accessory	kBodyB	030_item/103200_103264.glb
+103200_103274	버파레인저 고글	accessory	kEye	030_item/103200_103274.glb
+103200_103289	뽀송산타 리본 부스터	accessory	kBodyB	030_item/103200_103289.glb
+103200_103290	몽당연필 헬프 파워팩	accessory	kHeadBC	030_item/103200_103290.glb
+103300_103304	10주년 기념 고깔모자	accessory	kHeadUC	030_item/103300_103304.glb
+103300_103305	10주년 슈퍼 알바트로스 파워팩	accessory	kHeadBC	030_item/103300_103305.glb
+103300_103306	10주년 프론탈 점핑 팔찌	accessory	kWristL	030_item/103300_103306.glb
+103300_103307	10주년 플레인 보조 물통 1.5L	accessory	kLowerBR, kPelvic	030_item/103300_103307.glb
+103300_103308	10주년 호른 부스터	accessory	kBodyB	030_item/103300_103308.glb
+103300_103309	10주년 투명 패스트리스폰 타이머	accessory	kNeck	030_item/103300_103309.glb
+103300_103310	사이오닉 헤드셋	accessory	kEarR	030_item/103300_103310.glb
+103300_103369	클래식 웨폰부스터 1단계	accessory	kBodyB	030_item/103300_103369.glb
+103300_103370	클래식 웨폰부스터 2단계	accessory	kBodyB	030_item/103300_103370.glb
+103300_103371	클래식 웨폰부스터 3단계	accessory	kBodyB	030_item/103300_103371.glb
+103300_103372	버블팡 파워팩 레드	accessory	kHeadBC	030_item/103300_103372.glb
+103300_103373	메디 파워팩 레드	accessory	kHeadBC	030_item/103300_103373.glb
+103300_103374	알바트로스파워팩 레드	accessory	kHeadBC	030_item/103300_103374.glb
+103300_103375	슈퍼 몬스터 파워팩 레드	accessory	kHeadBC	030_item/103300_103375.glb
+103300_103376	헬프 파워팩 레드	accessory	kHeadBC	030_item/103300_103376.glb
+103300_103377	프론탈 점핑 팔찌 레드	accessory	kWristL	030_item/103300_103377.glb
+103300_103378	플레인 보조 물통 1.5L 레드	accessory	kLowerBR	030_item/103300_103378.glb
+103300_103379	보조 물폭탄 포켓 레드	accessory	kLowerFL	030_item/103300_103379.glb
+103300_103380	레드부스터	accessory	kBodyB	030_item/103300_103380.glb
+103400_103443	명예의 썬캡	accessory	kFaceU	030_item/103400_103443.glb
+103400_103444	데빌 날개 부스터	accessory	kBodyB	030_item/103400_103444.glb
+103400_103451	큐티뽀짝 꼬리	accessory	kTail2	030_item/103400_103451.glb
+103400_103452	만우절 투탑 부스터	accessory	kBodyB	030_item/103400_103452.glb
+103400_103453	만우절 럭셔리 라비 부스터	accessory	kBodyB	030_item/103400_103453.glb
+103400_103454	만우절 케피 부스터	accessory	kBodyB	030_item/103400_103454.glb
+103500_103547	시티캅 부스터	accessory	kBodyB	030_item/103500_103547.glb
+103600_103612	애옹이 꼬리	accessory	kTail2	030_item/103600_103612.glb
+103600_103671	웰시코기 꼬리	accessory	kTail2	030_item/103600_103671.glb
+103600_103675	로열 골드 크라운	accessory	kFaceU	030_item/103600_103675.glb
+103600_103676	골든스컬 마스크	accessory	kMask	030_item/103600_103676.glb
+103600_103677	카모 부스터	accessory	kBodyB	030_item/103600_103677.glb
+103700_103702	로열 실버 크라운	accessory	kFaceU	030_item/103700_103702.glb
+103700_103706	캡틴쉐도우 썬캡	accessory	kFaceU	030_item/103700_103706.glb
+103700_103707	캡틴쉐도우 헤드셋	accessory	kEarR	030_item/103700_103707.glb
+104000_104085	패션스쿨 퍼플 리본	accessory	kHeadBC	030_item/104000_104085.glb
+104000_104086	패션스쿨 레드 리본	accessory	kHeadBC	030_item/104000_104086.glb
+104000_104087	패션스쿨 옐로우 리본	accessory	kHeadBC	030_item/104000_104087.glb
+104100_104112	12주년 티아라	accessory	kFaceU	030_item/104100_104112.glb
+104100_104113	12주년 헤드셋	accessory	kEarR	030_item/104100_104113.glb
+104100_104114	12주년 윙 부스터	accessory	kBodyB	030_item/104100_104114.glb
+104100_104149	아이돌한복 두루마기	accessory	kBodyB	030_item/104100_104149.glb
+104100_104150	260 만렙 썬캡	accessory	kFaceU	030_item/104100_104150.glb
+104100_104154	13주년 기념 썬캡	accessory	kFaceU	030_item/104100_104154.glb
+104100_104155	흑호 가면	accessory	kMask	030_item/104100_104155.glb
+110000_110074	캡틴 스컬 헤드셋	accessory	kEarR	030_item/110000_110074.glb
+110100_110140	아쿠아 제트팩 P01 골드	accessory	kBodyB, kPelvicB	030_item/110100_110140.glb
+110100_110172	보조 제트팩 P01-S1 골드	accessory	kBodyB, kPelvicB	030_item/110100_110172.glb
+110200_110280	하트LOVE 목걸이	accessory	kNeck	030_item/110200_110280.glb
+110200_110282	골든 팔라딘 벨트	accessory	kPelvic	030_item/110200_110282.glb
+120500_120572	꽃까치날개 부스터	accessory	kBodyB	030_item/120500_120572.glb
+120500_120577	아레스 윙 부스터	accessory	kBodyB	030_item/120500_120577.glb
+120600_120626	레전드 알바트로스 파워팩	accessory	kHeadBC	030_item/120600_120626.glb
+120600_120629	시티캅 선글라스	accessory	kEye	030_item/120600_120629.glb
+190000_190021	보조 제트팩 P01-S2	accessory	kPelvicB	030_item/190000_190021.glb
+190000_190022	패스트리스폰 타이머	accessory	kNeck	030_item/190000_190022.glb
+190000_190023	고스트 체인지 손목장치	accessory	kWristL	030_item/190000_190023.glb
+190000_190024	플레인 보조 물통 1.5L	accessory	kLowerBR, kPelvic	030_item/190000_190024.glb
+190000_190025	플레인 보조 물폭탄 포켓	accessory	kLowerFL	030_item/190000_190025.glb
+190000_190027	하트브레이커 완장	accessory	kElbowR	030_item/190000_190027.glb
+190000_190028	슈퍼팡 파워팩	accessory	kHeadBC	030_item/190000_190028.glb
+190000_190029	버블팡 파워팩	accessory	kHeadBC	030_item/190000_190029.glb
+190000_190068	버파 히어로 망토	accessory	kBodyB	030_item/190000_190068.glb
+190000_190072	버파 히어로 머플러	accessory	kBodyB	030_item/190000_190072.glb
+190000_190080	부릉부릉 오토바이	accessory	kPelvic	030_item/190000_190080.glb
+190000_190081	크리스마스 선물상자	object		030_item/190000_190081.glb
+190000_190082	낚시대	object		030_item/190000_190082.glb
+190100_190135	사오정 물갈퀴 망토	accessory	kBodyB	030_item/190100_190135.glb
+190100_190136	뱀파이어 망토	accessory	kBodyB	030_item/190100_190136.glb
+190100_190142	고스트와쳐 선글라스	accessory	kEye	030_item/190100_190142.glb
+190100_190146	입막음 마스크	accessory	kMask	030_item/190100_190146.glb
+190100_190147	알없는 안경	accessory	kEye	030_item/190100_190147.glb
+190100_190150	고스트스위퍼 고글	accessory	kEye	030_item/190100_190150.glb
+190100_190161	뱅 스카우터	accessory	kEye	030_item/190100_190161.glb
+190100_190163	스턴시간 감소 팔찌	accessory	kWristL	030_item/190100_190163.glb
+190100_190172	워터멜론 썬캡	accessory	kFaceU	030_item/190100_190172.glb
+190100_190173	로두마니 썬캡	accessory	kFaceU	030_item/190100_190173.glb
+190100_190174	똑똑이 안경	accessory	kEye	030_item/190100_190174.glb
+190100_190179	캡틴스컬 선글라스	accessory	kEye	030_item/190100_190179.glb
+190100_190184	패션물안경	accessory	kEye	030_item/190100_190184.glb
+190200_190200	할로윈 선글라스	accessory	kEye	030_item/190200_190200.glb
+190200_190222	슈퍼 달토끼 파워팩	accessory	kHeadBC	030_item/190200_190222.glb
+190200_190237	드라큘라 망토	accessory	kBodyB	030_item/190200_190237.glb
+190400_190448	베이비두두 부스터	accessory	kBodyB	030_item/190400_190448.glb
+190400_190458	그레인 보조 물통 1.5L	accessory	kLowerBR	030_item/190400_190458.glb
+600000_600001	명예의 파워팩 1단계	accessory	kHeadBC	030_item/600000_600001.glb
+600000_600002	명예의 파워팩 2단계	accessory	kHeadBC	030_item/600000_600002.glb
+600000_600003	명예의 파워팩 3단계	accessory	kHeadBC	030_item/600000_600003.glb
+600000_600005	카모 파워팩 스킨	accessory	kHeadBC	030_item/600000_600005.glb
+600000_600006	투명 안경 스킨	accessory	kEye	030_item/600000_600006.glb
+600000_600007	투명 팔찌 스킨	accessory	kWristL	030_item/600000_600007.glb
+600000_600008	투명 목걸이 스킨	accessory	kNeck	030_item/600000_600008.glb
+600000_600009	투명 물폭탄 포켓 스킨	accessory	kLowerFL	030_item/600000_600009.glb
+600000_600010	투명 보조 물통 스킨	accessory	kLowerBR	030_item/600000_600010.glb
+600000_600011	투명 완장 스킨	accessory	kElbowR	030_item/600000_600011.glb

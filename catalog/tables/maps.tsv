@@ -1,0 +1,124 @@
+id	theme	mode	triangles	spawn_count	file
+rel_Cemetery01	묘지		21241	32	060_map/rel_Cemetery01.glb
+rel_Cemetery02_Altar	묘지		28350	32	060_map/rel_Cemetery02_Altar.glb
+rel_Cemetery03_Vampire	묘지		19472	28	060_map/rel_Cemetery03_Vampire.glb
+rel_Cemetery04_BlackCompany	묘지		24642	24	060_map/rel_Cemetery04_BlackCompany.glb
+rel_CP01_SquareStadium	경기장	점령	22616	12	060_map/rel_CP01_SquareStadium.glb
+rel_CP02_Ruins		점령	34038	12	060_map/rel_CP02_Ruins.glb
+rel_cp03_hotSprings		점령	33964	12	060_map/rel_cp03_hotSprings.glb
+rel_cp04_train		점령	19786	12	060_map/rel_cp04_train.glb
+rel_Desert00_beguy	사막		370848	39	060_map/rel_Desert00_beguy.glb
+rel_Desert01_Oneway	사막		17485	32	060_map/rel_Desert01_Oneway.glb
+rel_Desert02_Castle	사막		22813	34	060_map/rel_Desert02_Castle.glb
+rel_Desert02_CastleNPC2	사막		18880	26	060_map/rel_Desert02_CastleNPC2.glb
+rel_Desert03_Temple	사막		22386	0	060_map/rel_Desert03_Temple.glb
+rel_Desert04_Pharaoh	사막		16970	40	060_map/rel_Desert04_Pharaoh.glb
+rel_Desert05_mummy	사막		17334	41	060_map/rel_Desert05_mummy.glb
+rel_Desert06_Market	사막		25250	40	060_map/rel_Desert06_Market.glb
+rel_Desert07_Garden	사막		17068	28	060_map/rel_Desert07_Garden.glb
+rel_fairytale01_Beanstalk	동화		30670	32	060_map/rel_fairytale01_Beanstalk.glb
+rel_fairytale02_AliceGarden	동화		26831	32	060_map/rel_fairytale02_AliceGarden.glb
+rel_fairytale03_Oz	동화		25266	32	060_map/rel_fairytale03_Oz.glb
+rel_fairytale04_Pig	동화		20199	32	060_map/rel_fairytale04_Pig.glb
+rel_fairytale05_Woodcutter	동화		36145	24	060_map/rel_fairytale05_Woodcutter.glb
+rel_Forest00_floopy	숲		326821	39	060_map/rel_Forest00_floopy.glb
+rel_Forest01_Hill	숲		29535	79	060_map/rel_Forest01_Hill.glb
+rel_Forest02_Ravine	숲		20992	44	060_map/rel_Forest02_Ravine.glb
+rel_Forest03_Waterfall	숲		19812	40	060_map/rel_Forest03_Waterfall.glb
+rel_Forest04_PeterPan	숲		21757	32	060_map/rel_Forest04_PeterPan.glb
+rel_Forest05_CaveTemple	숲		15635	32	060_map/rel_Forest05_CaveTemple.glb
+rel_Forest06_Bootcamp	숲		25515	32	060_map/rel_Forest06_Bootcamp.glb
+rel_Forest07_ruin	숲		30291	28	060_map/rel_Forest07_ruin.glb
+rel_Gravity01_SpaceShip	우주		27189	40	060_map/rel_Gravity01_SpaceShip.glb
+rel_Gravity02_SpaceStation	우주		30095	0	060_map/rel_Gravity02_SpaceStation.glb
+rel_Gravity03_SpaceGarage	우주		26541	32	060_map/rel_Gravity03_SpaceGarage.glb
+rel_Ice01_Cave	얼음 나라		20720	0	060_map/rel_Ice01_Cave.glb
+rel_Ice02_Icepit	얼음 나라		24948	36	060_map/rel_Ice02_Icepit.glb
+rel_Ice03_Valley	얼음 나라		20071	32	060_map/rel_Ice03_Valley.glb
+rel_Ice04_Twist	얼음 나라		19804	40	060_map/rel_Ice04_Twist.glb
+rel_Ice05_Twobridge	얼음 나라		20072	32	060_map/rel_Ice05_Twobridge.glb
+rel_Ice06_Container	얼음 나라		25759	40	060_map/rel_Ice06_Container.glb
+rel_Ice07_Santavillage	마을		32034	28	060_map/rel_Ice07_Santavillage.glb
+rel_Ice08_roof	얼음 나라		40824	24	060_map/rel_Ice08_roof.glb
+rel_jump01_Oneway		점프	17583	68	060_map/rel_jump01_Oneway.glb
+rel_jump02_rooftop		점프	24216	32	060_map/rel_jump02_rooftop.glb
+rel_jump03_pangpang		점프	18005	40	060_map/rel_jump03_pangpang.glb
+rel_laboratory01	연구소		2917	16	060_map/rel_laboratory01.glb
+rel_laboratory02	연구소		6184	12	060_map/rel_laboratory02.glb
+rel_mission_bubble_bomb		연습 과제	20778	16	060_map/rel_mission_bubble_bomb.glb
+rel_mission_bubble_rifle		연습 과제	20710	16	060_map/rel_mission_bubble_rifle.glb
+rel_mission_bubble_shotgun		연습 과제	20451	16	060_map/rel_mission_bubble_shotgun.glb
+rel_mission_bubble_sniper		연습 과제	20381	16	060_map/rel_mission_bubble_sniper.glb
+rel_mission_help		연습 과제	20691	16	060_map/rel_mission_help.glb
+rel_mission_pang		연습 과제	20627	16	060_map/rel_mission_pang.glb
+rel_mission_roll		연습 과제	19550	16	060_map/rel_mission_roll.glb
+rel_mission_roll_lv1		연습 과제	13816	16	060_map/rel_mission_roll_lv1.glb
+rel_mission_supang_sniper		연습 과제	19444	17	060_map/rel_mission_supang_sniper.glb
+rel_mission_wall		연습 과제	9602	16	060_map/rel_mission_wall.glb
+rel_NPCpirateclassic01_Pharaoh	사막	몬스터 상대	19052	40	060_map/rel_NPCpirateclassic01_Pharaoh.glb
+rel_NPCpirateclassic02_portVillage	마을	몬스터 상대	53232	8	060_map/rel_NPCpirateclassic02_portVillage.glb
+rel_pirate01_tear	해적		24574	32	060_map/rel_pirate01_tear.glb
+rel_pirate02_frontal	해적		29599	71	060_map/rel_pirate02_frontal.glb
+rel_pirate03_prison	해적		16869	16	060_map/rel_pirate03_prison.glb
+rel_pirate04_Secret	해적		19931	40	060_map/rel_pirate04_Secret.glb
+rel_pirate05_Dock	해적		22944	32	060_map/rel_pirate05_Dock.glb
+rel_pirate06_Navalbattle	해적		16355	32	060_map/rel_pirate06_Navalbattle.glb
+rel_pirate07_Treasure	해적		34261	32	060_map/rel_pirate07_Treasure.glb
+rel_pirate08_island	해적		182301	0	060_map/rel_pirate08_island.glb
+rel_prologue_01		이야기	20477	17	060_map/rel_prologue_01.glb
+rel_Racing01_Extreme		경주	56424	60	060_map/rel_Racing01_Extreme.glb
+rel_Racing02_Extreme		경주	72520	60	060_map/rel_Racing02_Extreme.glb
+rel_Space01_Spaceship	우주		26648	40	060_map/rel_Space01_Spaceship.glb
+rel_Space01_Spaceship_Lavi	우주		24637	16	060_map/rel_Space01_Spaceship_Lavi.glb
+rel_Space02_Station	우주		29909	0	060_map/rel_Space02_Station.glb
+rel_Space03_Garage	우주		26660	32	060_map/rel_Space03_Garage.glb
+rel_space04_64room	우주		187077	192	060_map/rel_space04_64room.glb
+rel_Stadium01_Pangpang	경기장		18055	40	060_map/rel_Stadium01_Pangpang.glb
+rel_Stadium02_Dome	경기장		22486	42	060_map/rel_Stadium02_Dome.glb
+rel_Stadium03_StardustArena	경기장		26274	32	060_map/rel_Stadium03_StardustArena.glb
+rel_Stadium04_Extreme	경기장		22904	32	060_map/rel_Stadium04_Extreme.glb
+rel_Stadium05_hill	경기장		12642	64	060_map/rel_Stadium05_hill.glb
+rel_Stadium06_Aqua	경기장		25230	32	060_map/rel_Stadium06_Aqua.glb
+rel_Stadium07_Seven	경기장		28390	0	060_map/rel_Stadium07_Seven.glb
+rel_Stadium08_rollerSkate	경기장		18906	32	060_map/rel_Stadium08_rollerSkate.glb
+rel_Stadium09_beachSkate	경기장		23061	28	060_map/rel_Stadium09_beachSkate.glb
+rel_trainingRoom01		훈련장	18446	1	060_map/rel_trainingRoom01.glb
+rel_Village00_boomhill	마을		443375	55	060_map/rel_Village00_boomhill.glb
+rel_Village01_Byway	마을		25432	75	060_map/rel_Village01_Byway.glb
+rel_Village02_waterPark	마을		22801	32	060_map/rel_Village02_waterPark.glb
+rel_Village03_CityHall	마을		22895	40	060_map/rel_Village03_CityHall.glb
+rel_Village04_Station	마을		23673	32	060_map/rel_Village04_Station.glb
+rel_Village05_Playground	마을		23799	80	060_map/rel_Village05_Playground.glb
+rel_Village06_CirclePark	마을		22323	40	060_map/rel_Village06_CirclePark.glb
+rel_Village07_Easy02	마을		18101	42	060_map/rel_Village07_Easy02.glb
+rel_village08_daohouse	마을		24118	40	060_map/rel_village08_daohouse.glb
+rel_Village09_Parking	마을		25186	32	060_map/rel_Village09_Parking.glb
+rel_Village10_Rooftop	마을		23726	32	060_map/rel_Village10_Rooftop.glb
+rel_Village11_Cafe	마을		22259	32	060_map/rel_Village11_Cafe.glb
+rel_Village12_Pool	마을		27585	32	060_map/rel_Village12_Pool.glb
+rel_Village13_gardenShop	마을		28067	24	060_map/rel_Village13_gardenShop.glb
+rel_zombie02_Twobridge		좀비	14439	12	060_map/rel_zombie02_Twobridge.glb
+rel_zombie03_Circle		좀비	18620	12	060_map/rel_zombie03_Circle.glb
+rel_zombie03_Circle_bomb		좀비	21129	16	060_map/rel_zombie03_Circle_bomb.glb
+rel_zombie04_1_Oneway		좀비	19503	14	060_map/rel_zombie04_1_Oneway.glb
+rel_zombie04_Oneway		좀비	19503	14	060_map/rel_zombie04_Oneway.glb
+rel_zombie05_Tear		좀비	18275	8	060_map/rel_zombie05_Tear.glb
+rel_zombie06_Frontal		좀비	26168	12	060_map/rel_zombie06_Frontal.glb
+rel_zombie07_Bootcamp	숲	좀비	23163	16	060_map/rel_zombie07_Bootcamp.glb
+rel_zombie08_AnubisTomb	사막	좀비	28947	20	060_map/rel_zombie08_AnubisTomb.glb
+rel_zombie09_backStreet		좀비	33652	20	060_map/rel_zombie09_backStreet.glb
+rel_zombie10_cave		좀비	23833	20	060_map/rel_zombie10_cave.glb
+rel_zombie_01		좀비	20940	20	060_map/rel_zombie_01.glb
+rel_zombie_01_bomb		좀비	22066	16	060_map/rel_zombie_01_bomb.glb
+rel_zombieEscape01_pyramid	사막	좀비 탈출	145239	32	060_map/rel_zombieEscape01_pyramid.glb
+rel_zombieEscape02_village	마을	좀비 탈출	84117	20	060_map/rel_zombieEscape02_village.glb
+rel_zombieSpeed01_ruin		좀비 달리기	30299	28	060_map/rel_zombieSpeed01_ruin.glb
+rel_zombieSpeed02_beanstalk	동화	좀비 달리기	30870	32	060_map/rel_zombieSpeed02_beanstalk.glb
+rel_zombieSpeed03_AnubisTomb	사막	좀비 달리기	33827	20	060_map/rel_zombieSpeed03_AnubisTomb.glb
+rel_zombieSpeed04_backStreet		좀비 달리기	38532	20	060_map/rel_zombieSpeed04_backStreet.glb
+rel_zombieSpeed05_cave		좀비 달리기	28713	20	060_map/rel_zombieSpeed05_cave.glb
+rel_zombieSpeed06_station		좀비 달리기	29914	0	060_map/rel_zombieSpeed06_station.glb
+rel_zombieSpeed07_garage	우주	좀비 달리기	26667	32	060_map/rel_zombieSpeed07_garage.glb
+rel_zombieSpeed08_castle		좀비 달리기	22825	34	060_map/rel_zombieSpeed08_castle.glb
+rel_zombieSpeed09_cave		좀비 달리기	20753	0	060_map/rel_zombieSpeed09_cave.glb
+rel_zombieSpeed10_frontal		좀비 달리기	32329	20	060_map/rel_zombieSpeed10_frontal.glb

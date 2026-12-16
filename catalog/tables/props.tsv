@@ -1,0 +1,36 @@
+id	kind	height	file
+Clan	prop	45.41	050_prop/Clan.glb
+Clanbird	prop	25.09	050_prop/Clanbird.glb
+Drone	prop	22.52	050_prop/Drone.glb
+ElectronicField	prop	3230.88	050_prop/ElectronicField.glb
+FishingFloat	prop	1.24	050_prop/FishingFloat.glb
+flyShip	prop	406.16	050_prop/flyShip.glb
+Ladder	prop	35.65	050_prop/Ladder.glb
+Main_Streaming	prop	20.48	050_prop/Main_Streaming.glb
+Multiplayer	prop	64.03	050_prop/Multiplayer.glb
+Notice	prop	12.68	050_prop/Notice.glb
+PasanCat	prop	8.56	050_prop/PasanCat.glb
+Plaza_AppleDrop	prop	4	050_prop/Plaza_AppleDrop.glb
+Plaza_Streaming	prop	104.05	050_prop/Plaza_Streaming.glb
+Practice	prop	25.51	050_prop/Practice.glb
+Quickplay	prop	44.32	050_prop/Quickplay.glb
+Shop	prop	29.87	050_prop/Shop.glb
+levelUp	scene		070_scene/levelUp.glb
+result_Cemetery	scene		070_scene/result_Cemetery.glb
+result_Desert	scene		070_scene/result_Desert.glb
+result_Fairytale	scene		070_scene/result_Fairytale.glb
+result_Forest	scene		070_scene/result_Forest.glb
+result_Forest_Fall	scene		070_scene/result_Forest_Fall.glb
+result_Ice	scene		070_scene/result_Ice.glb
+result_Pirate	scene		070_scene/result_Pirate.glb
+result_Racing	scene		070_scene/result_Racing.glb
+result_Space	scene		070_scene/result_Space.glb
+result_Stadium	scene		070_scene/result_Stadium.glb
+result_Village	scene		070_scene/result_Village.glb
+stage_Clan	scene		070_scene/stage_Clan.glb
+stage_Main2	scene		070_scene/stage_Main2.glb
+stage_Main3	scene		070_scene/stage_Main3.glb
+stage_Plaza3	scene		070_scene/stage_Plaza3.glb
+stage_QuickStart	scene		070_scene/stage_QuickStart.glb
+stage_Room	scene		070_scene/stage_Room.glb
+stage_Tutorial	scene		070_scene/stage_Tutorial.glb

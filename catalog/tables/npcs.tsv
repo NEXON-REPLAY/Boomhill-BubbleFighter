@@ -1,0 +1,12 @@
+id	height	animations
+BossBear	56.89	ack_damaged, ack_noticed, ack_noticed_help, ack_noticed_pang, ack_run_away, anger, bubbled, dash, dash_help, dash_pang, dead, delay, fire_attack, help, jump_attack, jump_attack_end, jump_attack_ready, jump_attack_small, jump_attack_small_end, jump_attack_small_ready, kick, kick_end, kick_fail, knocked, panged, pop_out, rush, rush_end, stand, stun, stun_end, super_popped, wander
+BossBomb	15.55	idle
+NpcBox	43.35	npc_treasure00, woodbox00
+Pig	23.62	ack_damaged, ack_noticed, ack_noticed_help, ack_noticed_pang, ack_run_away, bubbled, dash, dash_help, dash_pang, dead, delay, fire_attack, help, humiliated, humiliating, kick, kick_end, kick_fail, knocked, panged, pop_out, run_away, stand, stun, stun_end, super_popped, wander
+Pig2	64.33	ack_damaged, ack_noticed, ack_noticed_help, ack_noticed_pang, ack_run_away, bubbled, dash, dash_help, dash_pang, dead, delay, fire_attack, help, humiliated, humiliating, kick, kick_end, kick_fail, knocked, panged, pop_out, roll_l, roll_r, run_away, stand, stun, stun_end, super_popped, wander
+PigJump	23.62	ack_damaged, ack_noticed, ack_noticed_help, ack_noticed_pang, ack_run_away, bubbled, dash, dash_help, dash_pang, dead, delay, fire_attack, help, humiliated, humiliating, kick, kick_end, kick_fail, knocked, panged, pop_out, roll_l, roll_r, run_away, stand, stun, stun_end, super_popped, wander
+Squirrel	10.42	ack_damaged, ack_noticed, ack_noticed_help, ack_noticed_pang, bubbled, dash, dash_help, dash_pang, dead, delay, fire_attack, help, kick, kick_end, kick_fail, knocked, panged, pop_out, stand, stun, stun_end, super_popped, wander
+Squirrel2	10.42	ack_damaged, ack_noticed, ack_noticed_help, ack_noticed_pang, bubbled, dash, dash_help, dash_pang, dead, delay, fire_attack, help, kick, kick_end, kick_fail, knocked, panged, pop_out, stand, stun, stun_end, super_popped, wander
+Squirrel3	10.42	ack_damaged, ack_noticed, ack_noticed_help, ack_noticed_pang, bubbled, dash, dash_help, dash_pang, dead, delay, fire_attack, help, kick, kick_end, kick_fail, knocked, melee_attack, melee_failed, melee_ready, melee_success, panged, pop_out, stand, stun, stun_end, super_popped, wander
+Squirrel4	10.42	ack_damaged, ack_noticed, ack_noticed_help, ack_noticed_pang, bubbled, dash, dash_help, dash_pang, dead, delay, fire_attack, help, kick, kick_end, kick_fail, knocked, panged, pop_out, stand, stun, stun_end, super_popped, wander
+Target	11.96	dash, die, escape, hp_zero, humiliated, kicked, knocked-small, run_forward, sensing, idle, stand2, bubbled_idle, bubbled_super_popped, knocked_fly
