@@ -4242,7 +4242,7 @@
    }
   },
   {
-   "bytes": 922636,
+   "bytes": 923056,
    "detail": "010_character/Uni__Default.json",
    "file": "010_character/Uni__Default.glb",
    "id": "Uni__Default",
@@ -4257,14 +4257,14 @@
    "view": {
     "bounds": {
      "max": [
-      12.508,
-      5.599,
-      4.877
+      4.826,
+      12.311,
+      5.197
      ],
      "min": [
-      -0.107,
-      -5.581,
-      -5.443
+      -4.688,
+      -0.021,
+      -4.216
      ]
     },
     "clipAutoplay": "stand$",

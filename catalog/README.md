@@ -68,7 +68,6 @@ me.root.position.copy(map.spawns[0]);
 | `seconds`, `loop` | 길이(초), 되풀이하는 동작인지. `loop` 는 권하는 값입니다 |
 | `moves` | 동작이 끝났을 때 몸이 옮겨 간 거리. 없으면 제자리에서 움직입니다 |
 | `turned` | 이 동작만 몸이 그만큼(도) 돌아가 있습니다. 모델을 반대로 돌려 쓰세요. `catalog.js` 는 알아서 돌립니다 |
-| `reset_nodes` | 캐릭터 항목에 있으면, 적힌 뼈의 위치와 회전을 0으로 되돌린 뒤 동작을 트세요 |
 | `gun_meshes` | 의상에 함께 붙어 있는 총. 다른 무기를 들 때 감추세요 |
 | `release_clips` | 원본 모델(Releases 의 zip)에 든 무기별 동작 수. 앞 글자의 뜻은 `words.clip_sets` 에 있습니다 |
 

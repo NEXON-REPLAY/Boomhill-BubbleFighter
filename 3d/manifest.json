@@ -2036,9 +2036,9 @@
    "sha256": "14ce07e79ab74733ebf57c81e3aa31919f1438373e397035f7cb1ba6f82f762d"
   },
   {
-   "bytes": 922636,
+   "bytes": 923056,
    "path": "010_character/Uni__Default.glb",
-   "sha256": "7fd1059b3b6bbdae245c611c89b5b1135030d66f09fc927c1b7a766e17034a8f"
+   "sha256": "994df18094489c07cc2e2dfe609ba3a5b7bfcfe235e1b56a7396b6520757d548"
   },
   {
    "bytes": 7429,
@@ -2046,9 +2046,9 @@
    "sha256": "42d3d19143437e894cadb87161c8058273609e88114636e74324341599344c90"
   },
   {
-   "bytes": 2154,
+   "bytes": 3018,
    "path": "010_character/Uni__Default.webp",
-   "sha256": "39ab277c112c49abd73ba8c32682bc7a8085e1f837d2689e1d181195d93326f8"
+   "sha256": "5e564387cba0d5e8489551964bc1abb025bdcd6cb8a9167672105a6a0edbc2f9"
   },
   {
    "bytes": 668600,
@@ -2208,7 +2208,7 @@
   {
    "bytes": 91962,
    "path": "010_character/index.json",
-   "sha256": "8b9594816c11e4e98c3173758d56a5987d8f0566ef9a4d73434888fd075b467a"
+   "sha256": "496df718b3f4fa4055db93468677b81af01fc326266766996b4bae943197ebab"
   },
   {
    "bytes": 27052,
@@ -37273,13 +37273,13 @@
   {
    "bytes": 1203,
    "path": "index.json",
-   "sha256": "91ba8dc65b25a39cc6960ca450afcbc80134f5980ac8f8fafaf958349a8bb318"
+   "sha256": "263bcb6cd711a25358baebcd3cc49a00851788f6a7529d80386dee80a49c4c24"
   }
  ],
  "game": "bubblefighter",
  "schema": "boomhill-open-assets/manifest/v1",
  "totals": {
-  "bytes": 258632209,
+  "bytes": 258633493,
   "files": 7456,
   "models": 1637
  }

@@ -60,7 +60,6 @@ export async function openCatalog(base = './', options = {}) {
     const info = ['characters', 'npcs', 'props'].map((k) => cat[k]?.get(id)).find(Boolean);
     if (!info) throw new Error('없는 id: ' + id);
     const { scene, clips } = await cat.load(info.file);
-    for (const n of info.reset_nodes ?? []) { const o = findNode(scene, n); o.position.set(0, 0, 0); o.quaternion.identity(); }
     const mixer = new THREE.AnimationMixer(scene);
     const parts = new Map();
     const me = { info, root: new THREE.Group(), model: scene, mixer, weapon: null, action: null };
