@@ -25,7 +25,7 @@ import { openCatalog } from './catalog.js';
 
 // 모델, 동작, 무기와 장신구 자리, 출발 지점은 모두 카탈로그에서 온다. 이 파일에는 게임 규칙만 있다.
 const ENEMIES = ['Zombie_Kid1__Default', 'Zombie_Kid3__Default', 'Zombie_Kid4__Default'];
-const RUN = 55, ENEMY_RUN = 26, JUMP = 62, GRAVITY = 170, SHOT = 260, STEP = 5, BODY = 4, COOL = 0.22, COUNT = 6;
+const RUN = 55, ENEMY_RUN = 26, JUMP = 62, GRAVITY = 170, SHOT = 260, STEP = 5, BODY = 4, COOL = 0.22, COUNT = 6, AWAY = 300;
 const $ = (id) => document.getElementById(id);
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
 const UP = V(0, 1, 0);
@@ -82,9 +82,12 @@ async function start() {
   g = globalThis.game = { map, hero, enemies, shots: [], pops: [], life: 3, safe: 0, cool: 0, fire: false, over: null };
   const at = map.spawns[0];
   hero.root.position.copy(at); hero.vy = 0; hero.start = at.clone();
-  // 먼 출발 지점부터 적을 세운다
-  const far = map.spawns.slice(1).sort((a, b) => b.distanceTo(at) - a.distanceTo(at));
+  // 먼 출발 지점부터 적을 세운다. 시작하자마자 붙잡히지 않게 AWAY 보다 가까운 곳은 쓰지 않는다.
+  // 그런 곳이 모자란 작은 맵은 먼 순서대로 세우고, 가까운 만큼 적이 서서 기다린다
+  const all = map.spawns.slice(1).sort((a, b) => b.distanceTo(at) - a.distanceTo(at)), away = all.filter((p) => p.distanceTo(at) >= AWAY);
+  const far = away.length < COUNT ? all.slice(0, COUNT) : away;
   enemies.forEach((e, i) => { e.root.position.copy(far[Math.floor(i * far.length / COUNT)]); e.vy = 0; e.turn = 0; e.start = e.root.position.clone(); scene.add(e.root); });
+  g.wait = Math.max(0, AWAY - Math.min(...enemies.map((e) => e.start.distanceTo(at)))) / ENEMY_RUN;
   const c = map.area.getCenter(V()).sub(at);
   look.yaw = Math.atan2(-c.x, -c.z);                    // 맵 가운데를 보고 시작한다. 모델의 정면은 -Z
   say();
@@ -156,8 +159,10 @@ function update(dt) {
     return keep;
   });
 
+  g.wait -= dt;
   for (const e of g.enemies) {
     if (e.gone) continue;
+    if (g.wait > 0) { walk(e, UP, 0, dt); e.play('idle'); e.update(dt); continue; }
     const to = h.root.position.clone().sub(e.root.position); to.y = 0;
     const dist = to.length(), near = dist < 320 && !g.over;
     e.turn = Math.max(0, e.turn - dt);
